@@ -10,7 +10,7 @@ Free · Runs inside Premiere · Nothing uploaded
 
 Pullquote puts Premiere's transcripts to work. **Just paste a script and it finds every line, then builds you a new sequence with your soundbites in script order.** No more hunting manually for selects.
 
-**Paste the script** Exactly as the client sent it. Names, timecodes, links and notes are set aside on their own.
+**Paste the script** As is. Names, timecodes, links and notes are set aside on their own.
 
 **Check the matches** Green was found. Amber says Check: click it to compare your script with what Premiere heard. Click any block to jump the playhead there.
 
