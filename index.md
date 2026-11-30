@@ -14,7 +14,7 @@ $99 · Mac and Windows
 
 ## Pullquote
 
-[Download free](https://figure5media.com/downloads/Pullquote.ccx)
+[Get it free](https://exchange.adobe.com/apps/cc/b470e399)
 
 Paste the script. Get the cut.
 

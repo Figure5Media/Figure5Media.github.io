@@ -1,7 +1,8 @@
 <!doctype html>
 <!-- Pullquote's page, laid out as syncpoint.video's: the name and one line, the demo, what it does, the
-     price, the questions. data-download: "" until the installable file exists (shows "Download opens soon"),
-     "on" once DOWNLOAD below points at it. -->
+     price, the questions. The main buttons go to Pullquote's page on Adobe's marketplace (Michael, 2026-11-30:
+     installs there can be rated, and Creative Cloud keeps them up to date); the file itself is offered in small
+     print. data-download: "" hides the buttons and shows "Download opens soon". -->
 <html lang="en" data-download="on">
 <head>
 <meta charset="utf-8">
@@ -34,6 +35,8 @@
   "operatingSystem": "macOS, Windows",
   "softwareVersion": "1.0.1",
   "downloadUrl": "https://figure5media.com/downloads/Pullquote.ccx",
+  "installUrl": "https://exchange.adobe.com/apps/cc/b470e399",
+  "sameAs": ["https://exchange.adobe.com/apps/cc/b470e399"],
   "image": "https://figure5media.com/og-pullquote.png",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free to use; no account, no subscription" },
   "publisher": { "@type": "Organization", "name": "Figure 5 LLC", "url": "https://figure5media.com/" }
@@ -140,7 +143,7 @@
       <a href="#faq">FAQ</a>
       <a class="opt" href="guides.html">Guides</a>
     </nav>
-    <a class="btn small" href="#pricing" data-dl>Download free</a>
+    <a class="btn small" href="https://exchange.adobe.com/apps/cc/b470e399" data-dl>Get it free</a>
   </div>
 </header>
 
@@ -171,7 +174,7 @@
     </div>
     <div class="hero-buy">
       <div class="cta-row">
-        <a class="btn gold" href="#pricing" data-dl>Download free</a>
+        <a class="btn gold" href="https://exchange.adobe.com/apps/cc/b470e399" data-dl>Get it free</a>
         <span class="soon">Download opens soon</span>
       </div>
       <p class="fine">Free · Runs inside Premiere · Nothing uploaded</p>
@@ -310,9 +313,10 @@
           <li>Builds a new sequence; your original stays as it was</li>
         </ul>
         <div class="cta-row">
-          <a class="btn gold" href="#pricing" data-dl>Download Pullquote</a>
+          <a class="btn gold" href="https://exchange.adobe.com/apps/cc/b470e399" data-dl>Get Pullquote</a>
           <span class="soon">Download opens soon. <a href="mailto:info@figure5media.com?subject=Pullquote">Email us</a> to hear when.</span>
         </div>
+        <p class="fine">From Adobe's marketplace: Creative Cloud installs it and keeps it up to date. Or <a href="/downloads/Pullquote.ccx" download="Pullquote.ccx">download the file</a>.</p>
         <p class="fine">Free under the <a href="pullquote-license.html">license agreement</a>, the same one the panel shows the first time it opens.</p>
         <p class="fine">Pullquote works best on a sequence where the cameras and recorder are already lined up. <a href="https://syncpoint.video/">Syncpoint</a> does that in one click.</p>
       </div>
@@ -326,11 +330,11 @@
         <p>About a minute. You need Premiere 26.0 or later and the Creative Cloud app.</p>
       </div>
       <div class="promises steps">
-        <div class="lit"><b>Open the file</b><span>Double-click Pullquote.ccx. Creative Cloud asks whether to install a plugin from outside its store: click Install.</span></div>
+        <div class="lit"><b>Get it from Adobe</b><span>Press Get it free and install Pullquote from its page on Adobe's marketplace. Creative Cloud does the rest.</span></div>
         <div class="lit"><b>Open the panel</b><span>In Premiere, choose Window &gt; UXP Plugins &gt; Pullquote. If it isn't there yet, restart Premiere.</span></div>
         <div class="lit"><b>Paste a script</b><span>Accept the license the first time it opens, then paste your script and press Find Soundbites.</span></div>
       </div>
-      <p class="fine" style="margin: 18px auto 0; text-align: center;">The panel tells you when there's a new version: download it and open it the same way. To remove Pullquote, use Manage Plugins in the Creative Cloud app.</p>
+      <p class="fine" style="margin: 18px auto 0; text-align: center;">Creative Cloud keeps Pullquote up to date. Rather use the file? <a href="/downloads/Pullquote.ccx" download="Pullquote.ccx">Download Pullquote.ccx</a>, double-click it and click Install when Creative Cloud asks about a plugin from outside its store. To remove Pullquote, use Manage Plugins in the Creative Cloud app.</p>
     </div>
   </section>
 
@@ -366,15 +370,8 @@
 
 <script src="demos.js?v=20261124g"></script>
 <script>
-  /* The download: a lasting address that never changes between versions (each release overwrites the file; a
-     copy named with its version sits beside it). data-download="" on <html> above puts "Download opens soon"
-     back. A press downloads the file and nothing else: the page stays where it is. */
-  var DOWNLOAD = "/downloads/Pullquote.ccx";
-  if (document.documentElement.getAttribute("data-download") === "on" && DOWNLOAD)
-    document.querySelectorAll("[data-dl]").forEach(function (b) {
-      b.href = DOWNLOAD;
-      b.setAttribute("download", "Pullquote.ccx");
-    });
+  /* The file in the small print is a lasting address that never changes between versions (each release
+     overwrites it; a copy named with its version sits beside it). The main buttons go to Adobe's marketplace. */
 </script>
 </body>
 </html>

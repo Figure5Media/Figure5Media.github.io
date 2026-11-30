@@ -4,7 +4,7 @@
 
 Paste the script. Get the cut.
 
-[Download free](https://figure5media.com/downloads/Pullquote.ccx)
+[Get it free](https://exchange.adobe.com/apps/cc/b470e399)
 
 Free · Runs inside Premiere · Nothing uploaded
 
@@ -46,7 +46,9 @@ Premiere 26.0 or later · Mac and Windows
 
 - Builds a new sequence; your original stays as it was
 
-[Download Pullquote](https://figure5media.com/downloads/Pullquote.ccx)
+[Get Pullquote](https://exchange.adobe.com/apps/cc/b470e399)
+
+From Adobe's marketplace: Creative Cloud installs it and keeps it up to date. Or [download the file](https://figure5media.com/downloads/Pullquote.ccx).
 
 Free under the [license agreement](https://figure5media.com/pullquote-license), the same one the panel shows the first time it opens.
 
@@ -56,11 +58,11 @@ Pullquote works best on a sequence where the cameras and recorder are already li
 
 About a minute. You need Premiere 26.0 or later and the Creative Cloud app.
 
-1. **Open the file.** Double-click Pullquote.ccx. Creative Cloud asks whether to install a plugin from outside its store: click Install.
+1. **Get it from Adobe.** Press Get it free and install Pullquote from its page on Adobe's marketplace. Creative Cloud does the rest.
 2. **Open the panel.** In Premiere, choose Window > UXP Plugins > Pullquote. If it isn't there yet, restart Premiere.
 3. **Paste a script.** Accept the license the first time it opens, then paste your script and press Find Soundbites.
 
-The panel tells you when there's a new version: download it and open it the same way. To remove Pullquote, use Manage Plugins in the Creative Cloud app.
+Creative Cloud keeps Pullquote up to date. Rather use the file? [Download Pullquote.ccx](https://figure5media.com/downloads/Pullquote.ccx), double-click it and click Install when Creative Cloud asks about a plugin from outside its store. To remove Pullquote, use Manage Plugins in the Creative Cloud app.
 
 ## Questions
 
