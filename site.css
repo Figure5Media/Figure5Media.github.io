@@ -673,3 +673,39 @@ img, a { -webkit-user-drag: none; }
 .lic ul { margin: 0 0 12px; padding-left: 1.2em; display: grid; gap: 6px; }
 .lic .lic-date { font: 0.875rem var(--mono); color: var(--dim); margin-bottom: 24px; }
 .lic a { color: var(--text-strong); }
+
+/* THE PANEL AS OF 1.0.1 (redrawn 2026-11-29, from the panel's own index.html and ui-kit.css as changed on 2026-11-25
+   and 26). One pill for every button, regular weight, no colour at rest: dim for stepping back or aside (New Script,
+   Back to Script), bright for the next step (Find Soundbites, Build Sequence), which is always bottom right; Premiere's
+   blue only when it is pressed. Links and the takes' arrows grey. A line not found is an empty block: the blocks' edge
+   in grey, dimmer words. The paste box softer. The finished screen gives the new sequence's length and keeps to the
+   panel's text sizes. These rules come last so they win over the older ones above. */
+.pq-edit, .pq-back, #pqMini .pq-edit, #pqMini .pq-back { border: 1px solid #4a4a4a; color: var(--k-dim); font-weight: 400; }
+.pq-foot .sp-btn { border: 1px solid #8a8a8a; color: #e6e6e6; font-weight: 400; margin-left: 6px; transition: background 120ms, transform 120ms, opacity 200ms, color 200ms, border-color 200ms; }
+.pq-foot .sp-btn.build { border-color: #8a8a8a; color: #e6e6e6; opacity: 1; display: none; }
+:is([data-stage="matched"], [data-stage="building"]) .pq-foot .sp-btn.build { display: block; }
+:is([data-stage="matched"], [data-stage="building"], [data-stage="built"]) .pq-foot .sp-btn.findb { display: none; }
+[data-stage="empty"] .pq-foot .sp-btn.findb { border-color: #4a4a4a; color: #777; }      /* nothing to find yet */
+.finding .pq-foot .sp-btn.findb, .press .pq-foot .sp-btn.build { background: #2680eb; border-color: #2680eb; color: #fff; transform: scale(0.95); }
+#pqMini .pq-foot .sp-btn { padding: 2px 8px; font-size: 11.5px; }
+.pq-link, .pq-sp i { color: var(--k-dim); }
+.pq-box { border: 1px solid var(--k-line); border-radius: 6px; background: #0f0f0f; }
+.plain.nf { padding: 4px 24px 5px 8px; border-left: 2px solid transparent; border-radius: 4px; transition: opacity 250ms, border-color 350ms, color 350ms; transition-delay: 0ms, 450ms, 450ms; }
+:is([data-stage="matched"], [data-stage="building"], [data-stage="built"]) .plain.nf { border-left-color: #5e5e5e; color: var(--k-dim); }
+.pd-t { font-size: 13px; }
+.pd-n { margin-top: 2px; }
+.pd-stats { margin-top: 14px; padding: 9px 0; }
+.pd-stats b { font-size: 13px; line-height: 1.6; }
+
+/* SYNCPOINT'S PANEL AS OF 1.0.3 (lifted again from syncpoint.video's demo, 2026-11-29): one button, Sync, bottom
+   right beside Settings - the same grey pill as Pullquote's next step, filled Premiere's blue while pressed, dim
+   during a run; no Preview; an X at the progress bar's end. Last, so it wins over the older rules above. */
+.sp-foot .sp-btn.sync { border: 1px solid #8a8a8a; background: none; color: #e6e6e6; font-weight: 400; transition: background 120ms, transform 120ms, color 200ms, border-color 200ms; }
+.press .sp-foot .sp-btn.sync { background: #2680eb; border-color: #2680eb; color: #fff; transform: scale(0.95); }
+[data-stage="running"] .sp-foot .sp-btn.sync { border-color: #4a4a4a; color: #777; }
+.sp-foot { padding: 6px 14px 8px; }
+.sp-footr { display: flex; align-items: center; gap: 10px; }
+.barrow { display: flex; align-items: center; gap: 9px; }
+.barrow .bar { flex: 1; }
+.barrow svg { flex: none; }
+#spMini .sp-foot .sp-btn.sync { padding: 2px 8px; font-size: 11.5px; }
