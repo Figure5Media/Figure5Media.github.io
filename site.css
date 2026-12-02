@@ -135,11 +135,12 @@ nav.links a:hover { color: var(--gold); }
 .bar { height: 4px; border-radius: 2px; background: #3a3a3f; overflow: hidden; }
 .bar i { display: block; height: 100%; width: 0; background: #2680eb; }
 [data-stage="running"] .bar i { width: 100%; transition: width 1700ms linear; }
-.s-done p { display: flex; align-items: center; gap: 6px; }
+.s-done p { display: flex; align-items: center; gap: 8px; }
 .s-done .ans { font-size: 12.5px; font-weight: 600; color: #ececef; }
-.s-done .sub { margin: 3px 0 0 20px; color: var(--pr-dim); }
-.s-done .det { margin-top: 12px; font-weight: 600; color: #e0e0e4; }
-.s-done .drow { margin-top: 5px; color: #b9b9bf; }
+.s-done .sub { margin: 3px 0 0 22px; color: var(--pr-dim); }
+.s-done .rule { height: 1px; background: #3a3a3f; margin: 10px 0 8px 22px; }   /* the calmer report, 2026-12-02: one thin line, no Details to open */
+.s-done .drow { margin-top: 4px; color: #b9b9bf; }
+  .s-done .ic { width: 14px; flex: none; display: flex; justify-content: center; }
 .tri { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid #4b9cf5; display: inline-block; }
 .tri.r { transform: rotate(-90deg); }
 .sp-foot { display: flex; align-items: center; justify-content: space-between; padding: 8px 14px; color: var(--pr-dim); font-size: 10.5px; }
@@ -252,7 +253,7 @@ nav.links a:hover { color: var(--gold); }
   .clip { font-size: 8px; padding: 1px 3px 0; }
   .mk span { display: none; }
   .sp-main { min-height: 84px; }
-  .s-done .drow { display: none; }
+  .s-done .drow, .s-done .rule { display: none; }
   .pq-doc { height: 268px; }
   .lg:last-child { display: none; }
 }
