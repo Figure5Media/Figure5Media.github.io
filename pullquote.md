@@ -30,7 +30,7 @@ Scripts can be messy and interviews can wander. Pullquote is built for both.
 
 **Trim and reorder** Cross out words you don't want, drag blocks to change the order, and add a soundbite the script left out.
 
-**No surprise jump cuts** A marker goes wherever a cut splits a passage, so you know where to cover.
+**A second pass in seconds** Load the sequence's own transcript, cut what the client asked for, and build again.
 
 ## Free
 

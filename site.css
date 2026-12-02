@@ -709,3 +709,18 @@ img, a { -webkit-user-drag: none; }
 .barrow .bar { flex: 1; }
 .barrow svg { flex: none; }
 #spMini .sp-foot .sp-btn.sync { padding: 2px 8px; font-size: 11.5px; }
+
+/* THE FINISHED SCREEN SINCE PULLQUOTE 1.0.2 (2026-12-02), as the panel draws it: two sizes, one left edge, the tick and
+   the blue triangles in a 14 px column, one thin line. */
+.pd-ans { display: flex; align-items: center; margin-top: 4px; }
+.pd-ans .ic, .pd-ln .ic { width: 14px; flex: none; display: flex; justify-content: center; }
+.pd-ans .t { margin-left: 8px; font-size: 13px; font-weight: 700; color: var(--k-strong); }
+.pd-note { margin: 3px 0 0 22px; font-size: 11px; line-height: 1.5; color: var(--k-dim); }
+.pd-rule { height: 1px; background: var(--k-line); margin: 12px 0 10px 22px; }
+.pd-ln { display: flex; align-items: center; margin: 0 0 4px; font-size: 11px; line-height: 1.5; color: var(--k-text); }
+.pd-ln .t { margin-left: 8px; }
+.pd-amber { color: var(--k-amber); }
+.pd-items { margin: 0 0 8px 22px; font-size: 11px; line-height: 1.5; color: var(--k-dim); }
+.pd-items div { margin: 0 0 3px; }
+.pd-items .pq-link { margin: 2px 0 0; display: inline-block; }
+#pqMini .pd-ans { margin-top: 0; } #pqMini .pd-rule { margin: 8px 0 6px 22px; }
