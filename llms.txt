@@ -33,6 +33,7 @@
 - [Legacy Color: the classic color panel layout for Premiere](https://figure5media.com/legacy-color)
 - [Pullquote: what it does, how it works, questions](https://figure5media.com/pullquote)
 - [Pullquote license agreement](https://figure5media.com/pullquote-license)
+- [Legacy Color license agreement](https://figure5media.com/legacy-color-license)
 - [How to cut an interview to a client's script in Premiere](https://figure5media.com/cut-interview-to-script-premiere)
 - [How to pull selects from a transcript in Premiere](https://figure5media.com/pull-selects-from-transcript-premiere)
 - [Pullquote and Premiere's Paper Edit: what each one does](https://figure5media.com/pullquote-vs-paper-edit)
