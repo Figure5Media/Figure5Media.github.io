@@ -816,3 +816,9 @@ img, a { -webkit-user-drag: none; }
 .tools .tool { display: flex; flex-direction: column; }
 .tools .tool-foot { margin-top: auto; align-items: flex-end; }
 .tools .tool-foot .pill.dl { margin-left: auto; flex: none; }
+
+/* The top menu: each tool's name lights in its own color under the pointer (Michael, 2026-12-09): Syncpoint blue,
+   Pullquote green, Legacy Color magenta. Contact stays gold. */
+nav.links a[href*="syncpoint.video"]:hover, nav.links a[href*="syncpoint.video"]:focus-visible { color: rgb(112, 171, 247); }
+nav.links a[href^="pullquote"]:hover, nav.links a[href^="pullquote"]:focus-visible { color: rgb(98, 219, 168); }
+nav.links a[href^="legacy-color"]:hover, nav.links a[href^="legacy-color"]:focus-visible { color: rgb(233, 123, 222); }
