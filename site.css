@@ -725,3 +725,94 @@ img, a { -webkit-user-drag: none; }
 .pd-items div { margin: 0 0 3px; }
 .pd-items .pq-link { margin: 2px 0 0; display: inline-block; }
 #pqMini .pd-ans { margin-top: 0; } #pqMini .pd-rule { margin: 8px 0 6px 22px; }
+
+/* ===== THE HOME PAGE'S STAGE AND LEGACY COLOR (added 2026-12-08) ===== */
+/* THE HOME PAGE: the stage and the cards (Fable's spec). Depth only on the stage; cards flat; gold the only accent. */
+.stagewrap { padding-block: clamp(10px, 2vw, 22px) clamp(48px, 7vw, 88px); }
+.stage { position: relative; height: clamp(300px, 44vw, 500px); margin: 0 auto; border-radius: 14px; background: #0b0b0c;
+         box-shadow: 0 40px 90px -30px rgba(0,0,0,.85), inset 0 1px 0 rgba(255,255,255,.06); border: 1px solid #222226; overflow: hidden; }
+.slot { position: absolute; inset: 0; display: grid; place-items: center; padding: clamp(10px, 2.4vw, 28px); opacity: 0; transform: translateY(8px) scale(.985);
+        transition: opacity 150ms ease, transform 220ms cubic-bezier(.2,.8,.2,1); pointer-events: none; }
+.slot.on { opacity: 1; transform: none; transition: opacity 220ms ease 120ms, transform 320ms cubic-bezier(.2,.8,.2,1) 120ms; }
+.slot.gone { display: none; }
+.slot > .demo { width: 100%; max-width: 860px; margin: 0; }
+.slot > .demo.mini { max-width: 560px; zoom: 1.45; }
+.slot > .demo.lc { max-width: 820px; font-size: 10px; }
+@media (max-width: 860px) { .slot > .demo.mini { zoom: 1; } }
+.tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-bottom: 18px; }
+.tool { position: relative; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 14px; cursor: pointer;
+        background: radial-gradient(120% 140% at 0% 0%, rgba(var(--glow), .07), transparent 60%);
+        transition: border-color 200ms ease; }
+.tool::before { content: ""; position: absolute; left: 18px; right: 18px; top: -1px; height: 2px; background: rgb(var(--glow)); transform: scaleX(0); transform-origin: left; transition: transform 260ms cubic-bezier(.2,.8,.2,1); }
+/* The card being shown, and the stage, light in that plugin's own color (Fable, 2026-12-08); gold stays for the
+   headline and the buttons. --lift evens out the three colors (blue reads weaker than magenta). */
+.tool { transition: border-color 260ms ease, box-shadow 260ms ease, background 260ms ease; }
+.tool.on { border-color: rgba(var(--glow), calc(.45 + var(--lift, 0)));
+           box-shadow: 0 0 0 1px rgba(var(--glow), .10), 0 10px 36px -14px rgba(var(--glow), calc(.35 + var(--lift, 0)));
+           background: radial-gradient(120% 140% at 0% 0%, rgba(var(--glow), calc(.12 + var(--lift, 0))), transparent 60%); }
+.stage { border-color: rgba(var(--glow), calc(.28 + var(--lift, 0)));
+         box-shadow: 0 0 80px -30px rgba(var(--glow), calc(.30 + var(--lift, 0))), 0 40px 90px -30px rgba(0,0,0,.85), inset 0 1px 0 rgba(255,255,255,.06);
+         transition: border-color 260ms ease, box-shadow 260ms ease; }
+.tool.on::before { transform: scaleX(1); }
+.tool-name { text-decoration: none; display: inline-block; }
+.tool h2 { font-size: 1.35rem; display: flex; align-items: center; gap: 9px; color: var(--dim); transition: color 200ms ease; }
+.tool.on h2, .tool:hover h2 { color: var(--text-strong); }
+.tool h2 svg { width: 0.95em; height: 0.95em; flex: none; }
+.tool-line { margin: 6px 0 14px; color: var(--text); font-size: 0.975rem; }
+.tool-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+@media (max-width: 860px) { .tools { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .stage { position: sticky; top: 60px; z-index: 2; } .tools { grid-template-columns: 1fr; } .tool { padding: 12px 14px; } .tool-line { margin: 2px 0 8px; } }
+@media (prefers-reduced-motion: reduce) { .slot, .slot.on, .tool, .tool::before { transition: none; } }
+
+/* Phone: the header's links give way to the cards just below them (four no longer fit), and Legacy Color's demo
+   keeps its two panes side by side, drawn smaller, so it fits the stage. */
+@media (max-width: 600px) { .home header.top .links a:not(:last-child) { display: none; } }
+@media (max-width: 760px) { .slot > .demo.lc { grid-template-columns: 1.55fr 1fr; zoom: .62; max-width: none; width: 100%; } .slot > .demo.lc .lcp .row { grid-template-columns: 60px 1fr 30px; padding-left: 26px; } }
+/* LEGACY COLOR'S DEMO. The Program monitor and the panel,
+   drawn in Premiere's grays as Pullquote's demo is. The sliders move one after another as an editor's would, and
+   the picture follows. */
+.demo.lc { grid-template-columns: 1.55fr 1fr; }
+.lc .mon { position: relative; flex: 1; background: #000; display: grid; place-items: center; min-height: 0; }
+.lc .mon img { width: 100%; height: auto; display: block; grid-area: 1 / 1; }
+.lc .mon .aft { opacity: var(--mix, 0); transition: opacity 300ms ease; }
+.lc .mon-foot { display: flex; justify-content: space-between; align-items: center; padding: 6px 12px; color: var(--pr-dim); border-top: 1px solid var(--pr-line); font-variant-numeric: tabular-nums; }
+.lc .mon-foot .tcode { color: #4b9cf5; }
+.lcp { padding: 6px 0 10px; overflow: hidden; }
+.lcp .sec { display: flex; align-items: center; gap: 7px; padding: 5px 12px; color: #e6e6e9; font-weight: 600; }
+.lcp .sec .on { width: 10px; height: 10px; border: 1px solid #8d8d93; border-radius: 2px; background: #8d8d93; box-shadow: inset 0 0 0 2px var(--pr-bg); }
+.lcp .tri { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid #b4b4b9; }
+.lcp .tri.shut { border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-left: 5px solid #b4b4b9; border-right: 0; }
+.lcp .field { display: flex; align-items: center; gap: 10px; padding: 3px 12px 3px 30px; }
+.lcp .field .box { flex: 1; height: 20px; border-radius: 3px; background: #161618; border: 1px solid #3a3a3e; padding: 0 8px; display: flex; align-items: center; justify-content: space-between; color: var(--pr-text); }
+.lcp .autorow { display: flex; justify-content: flex-end; padding: 6px 12px 2px; }
+.lcp .auto { border: 1px solid #5a5a5f; border-radius: 3px; padding: 1px 10px; color: var(--pr-text); transition: background 150ms, border-color 150ms; }
+.lcp .auto.press { background: #3a3a3f; border-color: #8d8d93; }
+.lcp .grp { padding: 6px 12px 1px 30px; color: #d6d6da; display: flex; align-items: center; gap: 7px; }
+.lcp .row { display: grid; grid-template-columns: 70px 1fr 34px; align-items: center; gap: 8px; padding: 1.5px 12px 1.5px 42px; }
+.lcp .row .nm { color: var(--pr-text); white-space: nowrap; }
+.lcp .track { position: relative; height: 2px; background: #5a5a5f; border-radius: 1px; }
+.lcp .track.temp { background: linear-gradient(90deg, #3d7dff, #ff9a3c); }
+.lcp .track.tint { background: linear-gradient(90deg, #3fcf4f, #d64fd6); }
+.lcp .thumb { position: absolute; top: 50%; left: var(--at, 50%); width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: #d8d8dc; transition: left 700ms cubic-bezier(.3,.7,.3,1); }
+.lcp .val { text-align: right; color: #4b9cf5; font-variant-numeric: tabular-nums; }
+.lcp .shut-row { padding: 5px 12px; color: #e6e6e9; font-weight: 600; display: flex; align-items: center; gap: 7px; border-top: 1px solid var(--pr-line); }
+@media (max-width: 760px) { .demo.lc:not(.slot > .demo) { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .lcp .thumb, .lc .mon .aft { transition: none; } }
+
+/* LEGACY COLOR'S PAGE */
+/* What's in the panel: the six sections as one list */
+.sections6 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 4px; }
+.readfirst { max-width: 760px; margin: 0 auto; }
+.readfirst li { margin: 0 0 12px 1.1em; }
+.readfirst li b { color: var(--text-strong); font-weight: 600; }
+
+/* Home page cards: Try free / Get it free keep the gold treatment the cards had before the three-card layout
+   (Michael, 2026-12-09): gold outline and words, filling gold under the pointer. */
+.tool-foot .pill.dl { position: relative; z-index: 2; text-decoration: none; cursor: pointer; color: var(--gold); background: transparent; border-color: var(--gold); font-weight: 500; transition: background 160ms, color 160ms; }
+.tool-foot .pill.dl:hover, .tool-foot .pill.dl:focus-visible { background: var(--gold); color: #14110a; }
+
+/* Home page cards: the button sits at the same spot on every card, bottom right, however the words above it wrap
+   (Michael, 2026-12-09). */
+.tools .tool { display: flex; flex-direction: column; }
+.tools .tool-foot { margin-top: auto; align-items: flex-end; }
+.tools .tool-foot .pill.dl { margin-left: auto; flex: none; }

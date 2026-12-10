@@ -22,11 +22,15 @@ Finds every scripted line in your interviews and builds the soundbites into a ne
 
 Free · Mac and Windows
 
-**Inside Premiere** Each tool is a panel in your workspace. No round trips, no XML, no second app.
+## Legacy Color
 
-**Your sequence stays yours** Both build a new sequence beside the original. Nothing you made is changed.
+[Get it free](https://figure5media.com/legacy-color)
 
-**No subscriptions** Syncpoint is $99, once. Pullquote is free.
+The color panel you know, back in Premiere.
+
+The classic color panel layout, back in your workspace: the same six sections and controls, live as you drag. It drives an effect of its own. Not made or endorsed by Adobe.
+
+Free · Mac
 
 ## Contact
 

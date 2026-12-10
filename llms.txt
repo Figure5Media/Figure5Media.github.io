@@ -1,6 +1,6 @@
 # Figure 5
 
-> Figure 5 makes plugins for Adobe Premiere: Syncpoint, which syncs a whole multicam shoot in one press, and Pullquote, a free plugin that turns a client's script into a sequence of soundbites. Both are panels inside Premiere, and both build a new sequence beside the original, which stays untouched. Figure 5 is also a post-production studio in Los Angeles.
+> Figure 5 makes plugins for Adobe Premiere: Syncpoint, which syncs a whole multicam shoot in one press; Pullquote, a free plugin that turns a client's script into a sequence of soundbites; and Legacy Color, a free color panel laid out like the classic Lumetri Color panel that Premiere 27 retired. All three are panels inside Premiere. Syncpoint and Pullquote build a new sequence beside the original, which stays untouched. Figure 5 is also a post-production studio in Los Angeles.
 
 ## Pullquote (free)
 
@@ -15,13 +15,22 @@
 - The same plugin as a file: https://figure5media.com/downloads/Pullquote.ccx (double-click it to install through Creative Cloud).
 - Nested sequences and multicam clips are read like any other clip. Not yet read: clips with a speed change.
 
+## Legacy Color (free)
+
+- A color panel for Adobe Premiere laid out like the Lumetri Color panel that Premiere 27 retired for its new Color Mode: Basic Correction, Creative, Curves, Color Wheels & Match, HSL Secondary and Vignette, with the same controls in the same places.
+- It drives an effect of its own (not Adobe's Lumetri Color). A project graded with it needs Legacy Color installed to show the grade; without it the clips play ungraded and the settings come back once it is installed.
+- Live while dragging (drawn on the graphics card), one undo step per move, Premiere's own LUT folders and the editor's .cube files in Input LUT and Look.
+- Auto, Color Match and Face Detection run on the editor's computer; nothing is uploaded. No account.
+- Mac only for now (Premiere 2026 and later). Free. Not made or endorsed by Adobe. Details: https://figure5media.com/legacy-color
+
 ## Syncpoint ($99, pay once)
 
 - A plugin for Adobe Premiere that syncs a whole timeline of multicam footage in one press, by timecode and audio together, with no XML round trip. Mac and Windows. First 3 syncs free. Its own site has the details: https://syncpoint.video/
 
 ## Pages
 
-- [Figure 5 home: both tools](https://figure5media.com/)
+- [Figure 5 home: all three tools](https://figure5media.com/)
+- [Legacy Color: the classic color panel layout for Premiere](https://figure5media.com/legacy-color)
 - [Pullquote: what it does, how it works, questions](https://figure5media.com/pullquote)
 - [Pullquote license agreement](https://figure5media.com/pullquote-license)
 - [How to cut an interview to a client's script in Premiere](https://figure5media.com/cut-interview-to-script-premiere)
