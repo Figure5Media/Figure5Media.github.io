@@ -21,7 +21,7 @@
 - It drives an effect of its own (not Adobe's Lumetri Color). A project graded with it needs Legacy Color installed to show the grade; without it the clips play ungraded and the settings come back once it is installed.
 - Live while dragging (drawn on the graphics card), one undo step per move, Premiere's own LUT folders and the editor's .cube files in Input LUT and Look.
 - Auto, Color Match and Face Detection run on the editor's computer; nothing is uploaded. No account.
-- Mac only for now (Premiere 2026 and later). Free. Not made or endorsed by Adobe. Details: https://figure5media.com/legacy-color
+- Mac and Windows (Premiere 2026 and later; on Windows, Intel or AMD graphics, NVIDIA not yet tested). Free. Not made or endorsed by Adobe. Details: https://figure5media.com/legacy-color
 
 ## Syncpoint ($99, pay once)
 
