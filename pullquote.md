@@ -1,4 +1,4 @@
-<!-- Pullquote · Turn a script into a soundbite sequence in Premiere · https://figure5media.com/pullquote -->
+<!-- Pullquote · Free Premiere Pro plugin: turn a script into a soundbite sequence (paper edit) · https://figure5media.com/pullquote -->
 
 # Pullquote
 
@@ -65,6 +65,18 @@ About a minute. You need Premiere 26.0 or later and the Creative Cloud app.
 Creative Cloud keeps Pullquote up to date. Rather use the file? [Download Pullquote.ccx](https://figure5media.com/downloads/Pullquote.ccx), double-click it and click Install when Creative Cloud asks about a plugin from outside its store. To remove Pullquote, use Manage Plugins in the Creative Cloud app.
 
 ## Questions
+
+### How do I turn a client's script into a sequence in Premiere Pro?
+Transcribe the interview in Premiere's Text panel, paste the script into Pullquote and press Find Soundbites, check the matches, then press Build Sequence. Pullquote finds where each line was said and builds a new sequence of those soundbites in script order, with every camera angle and the recorder in sync. [The step-by-step guide](https://figure5media.com/cut-interview-to-script-premiere).
+
+### Is there a plugin that finds soundbites from a script in Premiere Pro?
+Yes. Pullquote is a free Premiere Pro plugin that matches a pasted script to the sequence's transcript and builds the soundbites into a new sequence. It reads the transcripts Premiere makes; it does not transcribe.
+
+### How do I make a paper edit from a script in Premiere Pro?
+Paste the written script into Pullquote. It marks every line it found in the transcript (green when found, amber to check), and Build Sequence turns them into a sequence in script order. Cut words, reorder blocks or pick another take first if you want. [Pulling selects from a transcript](https://figure5media.com/pull-selects-from-transcript-premiere).
+
+### Is Pullquote free, and which versions of Premiere Pro does it need?
+Yes, it is free, with no trial, account or subscription. It needs Premiere Pro 26.0 or later, on Mac or Windows, and installs from [Adobe's marketplace](https://exchange.adobe.com/apps/cc/b470e399) or as a file.
 
 ### Does Pullquote change my sequence or my media?
 No. It reads the sequence in front of you and builds a new one beside it, named with "Script 1" at the end. Your original timeline and every media file stay exactly as they were.

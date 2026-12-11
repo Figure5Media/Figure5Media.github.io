@@ -7,13 +7,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Legacy Color · The classic color panel layout for Premiere · Free plugin</title>
-<meta name="description" content="Legacy Color is a free color panel for Adobe Premiere, laid out like the Lumetri Color panel Premiere retired: Basic Correction, Creative, Curves, Color Wheels and Match, HSL Secondary and Vignette, in the same places.">
+<title>Legacy Color · Free color panel for Premiere Pro 26 and 27, laid out like the Lumetri Color panel</title>
+<meta name="description" content="Premiere Pro 27 retired the Lumetri Color panel. Legacy Color is a free panel for Mac and Windows laid out like it: Basic Correction, Creative, Curves, Color Wheels and Match, HSL Secondary and Vignette. For Premiere Pro 2026 and later.">
 <link rel="canonical" href="https://figure5media.com/legacy-color">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://figure5media.com/legacy-color">
-<meta property="og:title" content="Legacy Color · The color panel you know, in Premiere">
-<meta property="og:description" content="A free Premiere plugin with the classic color panel layout: every section, every control, where you left it.">
+<meta property="og:title" content="Legacy Color · Free color panel for Premiere Pro, laid out like the Lumetri Color panel">
+<meta property="og:description" content="Can't find the Lumetri Color panel in Premiere Pro 27? Legacy Color is a free panel with the classic layout: every section, every control, where you left it. Mac and Windows.">
 <meta property="og:site_name" content="Figure 5">
 <meta property="og:image" content="https://figure5media.com/og-legacy-color.png">
 <meta property="og:image:width" content="1200">
@@ -24,16 +24,116 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Legacy Color",
-  "url": "https://figure5media.com/legacy-color",
-  "description": "A free plugin (panel and effect) for Adobe Premiere laid out like the Lumetri Color panel that Premiere retired: Basic Correction, Creative, Curves, Color Wheels and Match, HSL Secondary and Vignette. It drives an effect of its own, not Adobe's. Not made or endorsed by Adobe.",
-  "applicationCategory": "MultimediaApplication",
-  "applicationSubCategory": "Video editing plugin",
-  "softwareRequirements": "Adobe Premiere 2026 (26.5) or later",
-  "operatingSystem": "macOS, Windows 10, Windows 11",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free to use; no account, no subscription" },
-  "publisher": { "@type": "Organization", "name": "Figure 5 LLC", "url": "https://figure5media.com/" }
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://figure5media.com/legacy-color#app",
+      "name": "Legacy Color",
+      "alternateName": "Legacy Color for Premiere Pro",
+      "url": "https://figure5media.com/legacy-color",
+      "image": "https://figure5media.com/og-legacy-color.png",
+      "description": "A free plugin (panel and effect) for Adobe Premiere Pro laid out like the Lumetri Color panel that Premiere Pro 27 retired: Basic Correction, Creative, Curves, Color Wheels and Match, HSL Secondary and Vignette. It drives an effect of its own, not Adobe's. Not made or endorsed by Adobe.",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Video color plugin for Adobe Premiere Pro",
+      "softwareVersion": "1.0.3",
+      "softwareRequirements": "Adobe Premiere Pro 2026 (26.5) or later; Mac, or Windows 10/11 with Intel or AMD graphics",
+      "operatingSystem": "macOS, Windows 10, Windows 11",
+      "featureList": [
+        "Laid out like the Lumetri Color panel: Basic Correction, Creative, Curves, Color Wheels and Match, HSL Secondary, Vignette",
+        "Works in Premiere Pro 2026 and Premiere Pro 27",
+        "Auto, Color Match, Comparison View and Face Detection",
+        "Input LUT and Look menus with Premiere's own LUT folders and any .cube file"
+      ],
+      "downloadUrl": "https://figure5media.com/legacy-color#pricing",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "Free to use; no account, no trial, no subscription"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Figure 5 LLC",
+        "url": "https://figure5media.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Figure 5",
+          "item": "https://figure5media.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Legacy Color",
+          "item": "https://figure5media.com/legacy-color"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- The first six questions on the page, word for word. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What happened to the Lumetri Color panel in Premiere Pro 27?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Adobe retired it in Premiere 27.0. Adobe's announcement says the Lumetri Color effect remains available: clips graded with it keep their adjustments, and you can still change them in Effect Controls. Color work in 27 has moved to Adobe's new Color Mode."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get the Lumetri Color panel back in Premiere Pro 27?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Adobe's panel isn't part of Premiere Pro 27, but you can work in the same layout with Legacy Color: a free panel for Mac and Windows, opened from Window > UXP Plugins > Legacy Color. It has the same sections in the same order: Basic Correction, Creative, Curves, Color Wheels & Match, HSL Secondary and Vignette. It is a look-alike that drives an effect of its own, not Adobe's panel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I'm in Premiere Pro 27 and miss the old Lumetri panel. What should I do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You have three options: learn Adobe's Color Mode, finish your work in Premiere Pro 26, or install Legacy Color to keep the classic layout in Premiere Pro 27. For a project that relies heavily on Lumetri, Adobe suggests finishing it in 26.x before moving it to Color Mode. Legacy Color also runs in Premiere Pro 2026, so the same panel works on both versions; anyone who opens a project graded with it needs it installed to see the grade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a replacement for the Lumetri Color panel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Adobe's own answer is Color Mode. If you want the old panel's layout instead, Legacy Color is a free alternative, made by Figure 5 and not affiliated with Adobe. It drives an effect of its own rather than Adobe's Lumetri Color, and its color is close to Lumetri's (within a shade or two on most controls), not identical, so check your clips before you deliver."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Legacy Color work in Premiere Pro 2026 as well as Premiere Pro 27?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It works in Premiere Pro 2026 (26.5) and later, on Mac and on Windows 10 and 11. On Windows it needs Intel or AMD graphics; NVIDIA cards are not yet tested."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Legacy Color really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. There is no trial, no account and no subscription, and every control is included."
+      }
+    }
+  ]
 }
 </script>
 <meta name="theme-color" content="#09090a">
@@ -311,7 +411,7 @@
       </div>
       <svg class="ptr" viewBox="0 0 16 22" aria-hidden="true"><path d="M1 1v17l4.2-4.1 2.9 6.6 2.6-1.1-2.9-6.5H14z" fill="#111" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg>
     </div>
-    <p class="lede demo-lede"><strong>The same controls, in the same places.</strong></p>
+    <p class="lede demo-lede">Premiere Pro 27 retired the Lumetri Color panel. Legacy Color is a free panel laid out like it, for Premiere Pro 2026 and later on Mac and Windows: <strong>the same controls, in the same places.</strong></p>
   </div>
 
   <section id="first">
@@ -409,6 +509,12 @@
     <div class="wrap faq-grid">
       <h2>Questions</h2>
       <div class="faq">
+        <details><summary>What happened to the Lumetri Color panel in Premiere Pro 27?</summary><p>Adobe retired it in Premiere 27.0. Adobe's announcement says the Lumetri Color effect remains available: clips graded with it keep their adjustments, and you can still change them in Effect Controls. Color work in 27 has moved to Adobe's new Color Mode. <a href="lumetri-color-panel-missing-premiere-pro-27.html">What changed, and your options</a>.</p></details>
+        <details><summary>How do I get the Lumetri Color panel back in Premiere Pro 27?</summary><p>Adobe's panel isn't part of Premiere Pro 27, but you can work in the same layout with Legacy Color: a free panel for Mac and Windows, opened from Window &gt; UXP Plugins &gt; Legacy Color. It has the same sections in the same order: Basic Correction, Creative, Curves, Color Wheels &amp; Match, HSL Secondary and Vignette. It is a look-alike that drives an effect of its own, not Adobe's panel.</p></details>
+        <details><summary>I'm in Premiere Pro 27 and miss the old Lumetri panel. What should I do?</summary><p>You have three options: learn Adobe's Color Mode, finish your work in Premiere Pro 26, or install Legacy Color to keep the classic layout in Premiere Pro 27. For a project that relies heavily on Lumetri, Adobe suggests finishing it in 26.x before moving it to Color Mode. Legacy Color also runs in Premiere Pro 2026, so the same panel works on both versions; anyone who opens a project graded with it needs it installed to see the grade.</p></details>
+        <details><summary>Is there a replacement for the Lumetri Color panel?</summary><p>Adobe's own answer is Color Mode. If you want the old panel's layout instead, Legacy Color is a free alternative, made by Figure 5 and not affiliated with Adobe. It drives an effect of its own rather than Adobe's Lumetri Color, and its color is close to Lumetri's (within a shade or two on most controls), not identical, so check your clips before you deliver.</p></details>
+        <details><summary>Does Legacy Color work in Premiere Pro 2026 as well as Premiere Pro 27?</summary><p>Yes. It works in Premiere Pro 2026 (26.5) and later, on Mac and on Windows 10 and 11. On Windows it needs Intel or AMD graphics; NVIDIA cards are not yet tested.</p></details>
+        <details><summary>Is Legacy Color really free?</summary><p>Yes. There is no trial, no account and no subscription, and every control is included.</p></details>
         <details><summary>Does it use Adobe's Lumetri Color effect?</summary><p>No. It adds an effect of its own. A Lumetri Color already on a clip is left as it is.</p></details>
         <details><summary>Will my grade look the same as it did in Lumetri?</summary><p>Close, not identical: most controls match within a shade or two.</p></details>
         <details><summary>What if I send the project to someone without it?</summary><p>The clips play ungraded until they install it. Nothing is lost. Render the graded clips if they can't.</p></details>

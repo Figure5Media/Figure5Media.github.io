@@ -2,7 +2,8 @@
 
 The color panel you know, back in Premiere. A free plugin for Adobe Premiere (Mac and Windows; Premiere 2026 and later).
 
-The same controls, in the same places: Basic Correction, Creative, Curves, Color Wheels & Match, HSL Secondary and
+Premiere Pro 27 retired the Lumetri Color panel. Legacy Color is a free panel laid out like it, for Premiere Pro 2026
+and later on Mac and Windows. The same controls, in the same places: Basic Correction, Creative, Curves, Color Wheels & Match, HSL Secondary and
 Vignette. It drives an effect of its own, not Adobe's Lumetri Color.
 
 ## Read this first
@@ -46,6 +47,12 @@ Good to know on Windows:
 
 ## Questions
 
+- **What happened to the Lumetri Color panel in Premiere Pro 27?** Adobe retired it in Premiere 27.0. Adobe's announcement says the Lumetri Color effect remains available: clips graded with it keep their adjustments, and you can still change them in Effect Controls. Color work in 27 has moved to Adobe's new Color Mode. [What changed, and your options](https://figure5media.com/lumetri-color-panel-missing-premiere-pro-27).
+- **How do I get the Lumetri Color panel back in Premiere Pro 27?** Adobe's panel isn't part of Premiere Pro 27, but you can work in the same layout with Legacy Color: a free panel for Mac and Windows, opened from Window > UXP Plugins > Legacy Color. It has the same sections in the same order: Basic Correction, Creative, Curves, Color Wheels & Match, HSL Secondary and Vignette. It is a look-alike that drives an effect of its own, not Adobe's panel.
+- **I'm in Premiere Pro 27 and miss the old Lumetri panel. What should I do?** You have three options: learn Adobe's Color Mode, finish your work in Premiere Pro 26, or install Legacy Color to keep the classic layout in Premiere Pro 27. For a project that relies heavily on Lumetri, Adobe suggests finishing it in 26.x before moving it to Color Mode. Legacy Color also runs in Premiere Pro 2026, so the same panel works on both versions; anyone who opens a project graded with it needs it installed to see the grade.
+- **Is there a replacement for the Lumetri Color panel?** Adobe's own answer is Color Mode. If you want the old panel's layout instead, Legacy Color is a free alternative, made by Figure 5 and not affiliated with Adobe. It drives an effect of its own rather than Adobe's Lumetri Color, and its color is close to Lumetri's (within a shade or two on most controls), not identical, so check your clips before you deliver.
+- **Does Legacy Color work in Premiere Pro 2026 as well as Premiere Pro 27?** Yes. It works in Premiere Pro 2026 (26.5) and later, on Mac and on Windows 10 and 11. On Windows it needs Intel or AMD graphics; NVIDIA cards are not yet tested.
+- **Is Legacy Color really free?** Yes. There is no trial, no account and no subscription, and every control is included.
 - **Does it use Adobe's Lumetri Color effect?** No. It adds an effect of its own. A Lumetri Color already on a clip is
   left as it is.
 - **Will my grade look the same as it did in Lumetri?** Close, not identical: most controls match within a shade or two.
