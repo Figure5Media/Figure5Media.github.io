@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Script-based editing in Premiere Pro: cutting a paper edit from a text file · Figure 5</title>
+<meta name="description" content="Premiere Pro has no ScriptSync-style feature that links a script document to your footage. How to cut a producer&#x27;s paper edit from a Word or text file with Premiere&#x27;s transcripts, where that gets slow, and how Pullquote does it from a pasted script.">
+<link rel="canonical" href="https://figure5media.com/script-based-editing-premiere-pro">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://figure5media.com/script-based-editing-premiere-pro">
+<meta property="og:title" content="Script-based editing in Premiere Pro: cutting a paper edit from a text file">
+<meta property="og:description" content="Premiere Pro has no ScriptSync-style feature that links a script document to your footage. How to cut a producer&#x27;s paper edit from a Word or text file with Premiere&#x27;s transcripts, where that gets slow, and how Pullquote does it from a pasted script.">
+<meta property="og:site_name" content="Figure 5">
+<meta property="og:image" content="https://figure5media.com/og-pullquote.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#09090a">
+<link rel="alternate" type="text/markdown" href="https://figure5media.com/script-based-editing-premiere-pro.md">
+<link rel="icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Script-based editing in Premiere Pro: cutting a paper edit from a text file",
+  "description": "Premiere Pro has no ScriptSync-style feature that links a script document to your footage. How to cut a producer's paper edit from a Word or text file with Premiere's transcripts, where that gets slow, and how Pullquote does it from a pasted script.",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "mainEntityOfPage": "https://figure5media.com/script-based-editing-premiere-pro",
+  "author": {
+    "@type": "Organization",
+    "name": "Figure 5",
+    "url": "https://figure5media.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Figure 5 LLC",
+    "url": "https://figure5media.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Pullquote",
+    "url": "https://figure5media.com/pullquote"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Premiere Pro have ScriptSync?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. ScriptSync is an Avid Media Composer option. Premiere's closest tools are its transcripts in the Text panel, text-based editing and Paper Edit (Premiere 26.5 and later), which build a cut from transcript text you select. None of them reads a script document and matches it to the footage for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I turn a paper edit document into a sequence in Premiere Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "By hand: transcribe the sequence, search the transcript for each line of the document, select the best take and add it to a sequence, line by line. With Pullquote, a free panel, you paste the document, check the lines it found, and press Build Sequence to get the soundbites in script order."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I import a Word or text script into Premiere Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Premiere has no import that matches a script document to footage. You can keep the document open beside Premiere and search the transcript line by line, or paste its text into Pullquote, which finds each line in the transcript."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Pullquote transcribe my footage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It reads the transcripts Premiere makes in its Text panel. Clips without a transcript are skipped and named so you know which to transcribe."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="f5-header.css" data-f5-header>
+</head>
+<body class="guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top f5h">
+  <div class="wrap f5h-row">
+    <a class="mark" href="./" aria-label="Figure 5, home">FIGURE<sup>5</sup></a>
+    <nav class="f5h-nav" aria-label="Figure 5 plugins">
+      <a data-p="sp" href="https://syncpoint.video/"><img src="syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
+      <a data-p="pq" href="pullquote.html" aria-current="page"><img src="pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="legacy-color.html"><img src="legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+    </nav>
+    <a class="f5h-contact" href="./#contact">Contact</a>
+  </div>
+</header>
+<main id="main" class="wrap article">
+<nav class="f5-onpage f5-at-top" aria-label="More"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">More</span><a href="guides.html">Guides</a></div></nav>
+
+  <p class="label">Guide</p>
+  <h1>Script-based editing in Premiere Pro: cutting a paper edit from a text file</h1>
+  <p class="fine">Updated December 2026 · Figure 5</p>
+  <p class="lede">Premiere Pro has no built-in feature that takes a script or paper edit document and lines it up with your footage, the way Avid&#x27;s ScriptSync does in Media Composer. What it has is transcripts: you can search them, select lines and build sequences from them, which is enough to cut a paper edit by hand. Here is the manual way, where it gets slow, and how a free panel, Pullquote, does it from a pasted script.</p>
+  <h2>What script-based editing means</h2>
+  <p>In Avid Media Composer, <a href="https://avid.com/products/media-composer-scriptsync-option">ScriptSync</a> links each line of a script or transcript to the clips where it was spoken, so you click a line and get the takes. In documentary, corporate and interview work the same idea shows up as the paper edit: a producer or client reads the transcripts and sends back a document of the lines they want, in order. Your job is to turn that document into a sequence.</p>
+  <h2>What Premiere has instead</h2>
+  <ul style="margin:0 0 14px;padding-left:1.4em"><li><strong>Transcripts in the Text panel</strong> (Window &gt; Text). Premiere transcribes clips or a sequence on your computer, and you can search the transcript and click a word to move the playhead there (<a href="https://helpx.adobe.com/premiere-pro/using/text-based-editing.html">text-based editing</a>).</li><li><strong>Selecting from a source clip's transcript</strong> and adding that stretch to your sequence, so you build the cut from text rather than scrubbing.</li><li><strong>Paper Edit</strong> (Premiere 26.5 and later): select passages anywhere in the transcript and create a new sequence from them (<a href="https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/create-a-sequence-with-paper-edit.html">Adobe Help</a>). More on it: <a href="pullquote-vs-paper-edit.html">Pullquote and Premiere's Paper Edit</a>.</li></ul>
+  <p>None of these reads your document. They start from the transcript and leave the matching to you.</p>
+  <h2>The manual way: from a text file to a sequence</h2>
+  <ol style="margin:0 0 14px;padding-left:1.4em"><li>Sync your cameras and recorder into one sequence first, so every line you pull keeps its angles.</li><li>Transcribe the sequence in the Text panel and wait for it to finish.</li><li>Open the paper edit document beside Premiere. For the first line, pick three or four distinctive words and search the transcript for them.</li><li>Listen to the result. If the line was said more than once, search on and pick the best take.</li><li>Select that passage and add it to your sequence (or mark it for Paper Edit). Then the next line.</li><li>When every line is in, build the sequence and tighten the cuts.</li></ol>
+  <h2>Where the manual way gets slow</h2>
+  <ul style="margin:0 0 14px;padding-left:1.4em"><li><strong>The wording rarely matches.</strong> Producers tidy what people said, so searching for a whole sentence often finds nothing. You search on fragments and listen.</li><li><strong>The order jumps.</strong> The script runs in story order, not the order things were said, so you are moving all over the interview.</li><li><strong>Repeated takes.</strong> A line said three times means three places to compare, and the transcript doesn't group them for you.</li><li><strong>Documents are messy.</strong> Speaker names, timecodes, notes and highlighting have to be read past, line after line.</li></ul>
+  <p>For a few lines that is fine. For a 40-line script against hours of interview, it is an afternoon.</p>
+  <h2>The same job with Pullquote</h2>
+  <p>Pullquote is a free panel from Figure 5, the makers of this site, for Premiere 26.0 and later on Mac and Windows. You paste the paper edit as it is. It finds where each line was said in the sequence's transcript, even when the wording was tidied, and sets aside names, timecodes and notes. Lines it found turn green; lines it is less sure of turn amber and say Check, so you know which to listen to; lines nobody said stay plain. When a line was said more than once, the other takes are listed under it.</p>
+  <p>You can cross out words, drag blocks into another order and add a soundbite the script left out. Build Sequence then makes a new sequence of the soundbites in script order, with every camera angle and the recorder in sync. Your original sequence is not changed, and nothing is uploaded.</p>
+  <h2>What Pullquote does not do</h2>
+  <ul style="margin:0 0 14px;padding-left:1.4em"><li><strong>It does not transcribe.</strong> It reads the transcripts Premiere makes. Clips without one are skipped and named. If you add footage after transcribing, let Premiere finish transcribing it before you press Find Soundbites.</li><li><strong>It can't find what wasn't said.</strong> A scripted line nobody spoke stays plain and is left out of the sequence.</li><li><strong>Very short lines are the hardest to place.</strong> A line of a few words can match in several places, so listen to those. A very short paragraph can also come through joined to the one beside it.</li><li><strong>Clips with a speed change aren't read yet,</strong> and your sequence's own markers don't carry into the new sequence.</li><li><strong>It doesn't replace your judgment.</strong> It builds the assembly; trimming, pacing and the cut itself are still yours.</li></ul>
+  <h2>Which to use</h2>
+  <p>Choosing the lines yourself from the transcript: Premiere's text-based editing or Paper Edit. Handed a document of lines to find: the manual search works for a few; Pullquote does the finding and the assembling when there are many. Step by step for client scripts: <a href="cut-interview-to-script-premiere.html">How to cut an interview to a client's script in Premiere</a>.</p>
+  <h2 id="questions">Questions</h2>
+  <h3>Does Premiere Pro have ScriptSync?</h3>
+  <p>No. ScriptSync is an Avid Media Composer option. Premiere&#x27;s closest tools are its transcripts in the Text panel, text-based editing and Paper Edit (Premiere 26.5 and later), which build a cut from transcript text you select. None of them reads a script document and matches it to the footage for you.</p>
+  <h3>How do I turn a paper edit document into a sequence in Premiere Pro?</h3>
+  <p>By hand: transcribe the sequence, search the transcript for each line of the document, select the best take and add it to a sequence, line by line. With Pullquote, a free panel, you paste the document, check the lines it found, and press Build Sequence to get the soundbites in script order.</p>
+  <h3>Can I import a Word or text script into Premiere Pro?</h3>
+  <p>Premiere has no import that matches a script document to footage. You can keep the document open beside Premiere and search the transcript line by line, or paste its text into Pullquote, which finds each line in the transcript.</p>
+  <h3>Does Pullquote transcribe my footage?</h3>
+  <p>No. It reads the transcripts Premiere makes in its Text panel. Clips without a transcript are skipped and named so you know which to transcribe.</p>
+  <p class="fine">Sources (checked December 2026): <a href="https://avid.com/products/media-composer-scriptsync-option">Avid: Media Composer ScriptSync option</a> · <a href="https://helpx.adobe.com/premiere-pro/using/text-based-editing.html">Adobe Help: Text-Based Editing</a> · <a href="https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/create-a-sequence-with-paper-edit.html">Adobe Help: Create a sequence with Paper Edit</a> · <a href="https://figure5media.com/pullquote">Pullquote</a></p>
+  <aside class="guide-cta">
+    <div><b>Pullquote</b><span>Paste the script. Get the cut. A free panel for Adobe Premiere.</span></div>
+    <a class="btn solid" href="pullquote.html">See Pullquote</a>
+  </aside>
+  <p class="fine">More guides: <a href="cut-interview-to-script-premiere.html">How to cut an interview to a client&#x27;s script in Premiere</a> · <a href="pull-selects-from-transcript-premiere.html">How to pull selects from a transcript in Premiere</a> · <a href="pullquote-vs-paper-edit.html">Pullquote and Premiere&#x27;s Paper Edit: what each one does</a> · <a href="lumetri-color-panel-missing-premiere-pro-27.html">Lumetri Color panel missing in Premiere Pro 27? What changed, and your options</a> · <a href="premiere-pro-27-lumetri-color-alternatives.html">Premiere Pro 27 without the Lumetri Color panel: Color Mode, Legacy Color or Premiere 2026 compared</a> · <a href="open-lumetri-color-premiere-pro-27.html">How to open Lumetri Color in Premiere Pro 27</a> · <a href="go-back-to-premiere-pro-2026.html">Going back to Premiere Pro 2026, and opening a Premiere 27 project in 2026</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <p>© 2026 Figure 5 LLC. Adobe, Premiere and Premiere Pro are trademarks of Adobe. Pullquote is not affiliated with or endorsed by Adobe.</p>
+    <nav aria-label="Footer">
+      <a href="./">Figure 5</a>
+      <a href="pullquote.html">Pullquote</a>
+      <a href="legacy-color.html">Legacy Color</a>
+      <a href="https://syncpoint.video/">Syncpoint</a>
+      <a href="guides.html">Guides</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+<!-- f5-count: page count, no cookies, nothing personal. Sends only this page's path and the NAME of the site the visitor came from to count.syncpoint.video. Not sent under Do Not Track or Global Privacy Control, or with ?nocount in the address (?nocount=always remembers that in this browser; ?nocount=off forgets it). Fails silently and never holds up the page. -->
+<script>
+(function(){try{var n=navigator,l=location,s=l.search,k="f5-nocount",m,r="";
+try{if(/[?&]nocount=always/.test(s))localStorage.setItem(k,"1");if(/[?&]nocount=off/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k))return}catch(e){}
+if(n.doNotTrack=="1"||window.doNotTrack=="1"||n.globalPrivacyControl||n.webdriver||/[?&#]nocount/.test(s+l.hash))return;
+try{r=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+if(!r&&(m=/[?&]utm_source=([a-z0-9.-]{1,60})(&|$)/i.exec(s)))r=m[1];
+var u="https://count.syncpoint.video/hit?p="+encodeURIComponent(l.pathname)+"&r="+encodeURIComponent(r);
+if(n.sendBeacon)n.sendBeacon(u);else if(window.fetch)fetch(u,{method:"POST",keepalive:true,mode:"no-cors"})}catch(e){}})();
+</script>
+</body>
+</html>
