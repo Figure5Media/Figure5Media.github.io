@@ -69,5 +69,5 @@ Good to know on Windows:
 - **Can I use my own LUTs?** Yes. The Input LUT and Look menus list Premiere's own LUT folders and have Browse… to pick
   any .cube file. A LUT you add stays available in the menus.
 
-© 2026 Figure 5 LLC. Adobe, Premiere and Premiere Pro are trademarks of Adobe. Legacy Color is not affiliated with or
+© 2026 Figure 5 LLC. Adobe, Premiere, Premiere Pro and Lumetri are trademarks of Adobe. Legacy Color is not affiliated with or
 endorsed by Adobe.
