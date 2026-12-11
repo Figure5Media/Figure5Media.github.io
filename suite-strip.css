@@ -1,0 +1,57 @@
+/* Figure 5 suite strip: one thin row above every page's own menu on figure5media.com and syncpoint.video,
+   so a visitor can switch between Syncpoint, Pullquote and Legacy Color from anywhere.
+   Plain CSS, no fonts or requests of its own: it borrows each site's fonts and colors where they exist.
+   The page being shown is marked with its plugin's own color (never Figure 5 gold: gold is for buy buttons).
+   Added by apply.py; removed by apply.py --undo. */
+.suite {
+  --suite-h: 32px;
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 11;
+  height: var(--suite-h);
+  background: #060607;
+  border-bottom: 1px solid var(--line, #212125);
+  font: 400 0.78125rem/1 var(--body, "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+/* The row lines up with the page's own .wrap (its width and side margins); these are only the fallback. */
+:where(.suite-row) { padding-inline: 16px; }
+.suite .suite-row { display: flex; align-items: stretch; gap: 22px; height: 100%; }
+.suite .suite-label {
+  display: flex; align-items: center;
+  font: 400 0.6875rem/1 var(--mono, "IBM Plex Mono", ui-monospace, Menlo, monospace);
+  letter-spacing: 0.09em; text-transform: uppercase; color: var(--dim, #84848b);
+  margin-right: 2px; white-space: nowrap;
+}
+.suite a.suite-item {
+  display: inline-flex; align-items: center; gap: 7px;
+  color: var(--dim, #84848b); text-decoration: none; white-space: nowrap;
+  box-shadow: inset 0 -2px 0 transparent;
+  transition: color 160ms, box-shadow 160ms;
+}
+.suite a.suite-item img { width: 16px; height: 16px; display: block; flex: none; border-radius: 4px; }
+.suite a.suite-item:hover { color: var(--text-strong, #f4f4f5); }
+.suite a.suite-item:focus-visible { outline: 2px solid var(--blue, #70abf7); outline-offset: 2px; border-radius: 4px; color: var(--text-strong, #f4f4f5); }
+/* The current plugin: brighter name and a line along the strip's bottom edge in that plugin's color. */
+.suite a.suite-item[aria-current] { color: var(--text-strong, #f4f4f5); font-weight: 500; }
+.suite a.suite-item[data-p="sp"][aria-current] { box-shadow: inset 0 -2px 0 rgb(112, 171, 247); }
+.suite a.suite-item[data-p="pq"][aria-current] { box-shadow: inset 0 -2px 0 rgb(98, 219, 168); }
+.suite a.suite-item[data-p="lc"][aria-current] { box-shadow: inset 0 -2px 0 rgb(233, 123, 222); }
+
+/* Each site's own sticky menu now stops just under the strip, and in-page jumps clear both. */
+.suite ~ header.top { top: calc(env(safe-area-inset-top, 0px) + 32px); }
+html:has(body > .suite) { scroll-padding-top: 44px; }
+html:has(.suite ~ header.top) { scroll-padding-top: 104px; }
+/* figure5media.com's home page keeps its demo stage under the menu on phones. */
+@media (max-width: 600px) { body:has(> .suite) .stage { top: 92px; } }
+
+/* Phones: the label goes; on the narrowest screens the names tighten. */
+@media (max-width: 560px) {
+  .suite .suite-label { display: none; }
+  .suite .suite-row { gap: 18px; }
+}
+@media (max-width: 340px) {
+  .suite .suite-row { gap: 12px; }
+  .suite a.suite-item { gap: 5px; }
+  .suite .suite-long { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .suite a.suite-item { transition: none; } }
+@media print { .suite { display: none; } }
