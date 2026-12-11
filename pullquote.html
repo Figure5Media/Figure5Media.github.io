@@ -357,7 +357,7 @@
           <a class="btn gold" href="https://exchange.adobe.com/apps/cc/b470e399" data-dl>Get Pullquote</a>
           <span class="soon">Download opens soon. <a href="mailto:info@figure5media.com?subject=Pullquote">Email us</a> to hear when.</span>
         </div>
-        <p class="fine">From Adobe's marketplace: Creative Cloud installs it and keeps it up to date. Or <a href="/downloads/Pullquote.ccx" download="Pullquote.ccx">download the file</a>.</p>
+        <p class="fine">From Adobe's marketplace: Creative Cloud installs it and keeps it up to date. Or <a href="https://count.syncpoint.video/dl/pullquote/ccx">download the file</a>.</p>
         <p class="fine">Free under the <a href="pullquote-license.html">license agreement</a>, the same one the panel shows the first time it opens.</p>
         <p class="fine">Pullquote works best on a sequence where the cameras and recorder are already lined up. <a href="https://syncpoint.video/">Syncpoint</a> does that in one click.</p>
       </div>
@@ -375,7 +375,7 @@
         <div class="lit"><b>Open the panel</b><span>In Premiere, choose Window &gt; UXP Plugins &gt; Pullquote. If it isn't there yet, restart Premiere.</span></div>
         <div class="lit"><b>Paste a script</b><span>Accept the license the first time it opens, then paste your script and press Find Soundbites.</span></div>
       </div>
-      <p class="fine" style="margin: 18px auto 0; text-align: center;">Creative Cloud keeps Pullquote up to date. Rather use the file? <a href="/downloads/Pullquote.ccx" download="Pullquote.ccx">Download Pullquote.ccx</a>, double-click it and click Install when Creative Cloud asks about a plugin from outside its store. To remove Pullquote, use Manage Plugins in the Creative Cloud app.</p>
+      <p class="fine" style="margin: 18px auto 0; text-align: center;">Creative Cloud keeps Pullquote up to date. Rather use the file? <a href="https://count.syncpoint.video/dl/pullquote/ccx">Download Pullquote.ccx</a>, double-click it and click Install when Creative Cloud asks about a plugin from outside its store. To remove Pullquote, use Manage Plugins in the Creative Cloud app.</p>
     </div>
   </section>
 
@@ -410,6 +410,7 @@
       <a href="https://syncpoint.video/">Syncpoint</a>
       <a href="legacy-color.html">Legacy Color</a>
       <a href="mailto:info@figure5media.com">Email</a>
+      <a href="privacy.html">Privacy</a>
     </nav>
   </div>
 </footer>
@@ -418,6 +419,16 @@
 <script>
   /* The file in the small print is a lasting address that never changes between versions (each release
      overwrites it; a copy named with its version sits beside it). The main buttons go to Adobe's marketplace. */
+</script>
+<!-- f5-count: page count, no cookies, nothing personal. Sends only this page's path and the NAME of the site the visitor came from to count.syncpoint.video. Not sent under Do Not Track or Global Privacy Control, or with ?nocount in the address (?nocount=always remembers that in this browser; ?nocount=off forgets it). Fails silently and never holds up the page. -->
+<script>
+(function(){try{var n=navigator,l=location,s=l.search,k="f5-nocount",m,r="";
+try{if(/[?&]nocount=always/.test(s))localStorage.setItem(k,"1");if(/[?&]nocount=off/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k))return}catch(e){}
+if(n.doNotTrack=="1"||window.doNotTrack=="1"||n.globalPrivacyControl||n.webdriver||/[?&#]nocount/.test(s+l.hash))return;
+try{r=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+if(!r&&(m=/[?&]utm_source=([a-z0-9.-]{1,60})(&|$)/i.exec(s)))r=m[1];
+var u="https://count.syncpoint.video/hit?p="+encodeURIComponent(l.pathname)+"&r="+encodeURIComponent(r);
+if(n.sendBeacon)n.sendBeacon(u);else if(window.fetch)fetch(u,{method:"POST",keepalive:true,mode:"no-cors"})}catch(e){}})();
 </script>
 </body>
 </html>
