@@ -1,0 +1,36 @@
+/* Language versions of the Legacy Color page and the Lumetri panel guide (added 2026-12-11).
+   The language switcher and support line in the footer, and font fallbacks for Japanese and Korean: the site's own
+   fonts (Archivo, IBM Plex Sans) have no Japanese or Korean letters, so those come from the system's fonts. */
+.lang-switch { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.8125rem; }
+.lang-switch a { color: var(--dim); }
+.lang-switch a[aria-current] { color: var(--text-strong); }
+.lang-support { flex: 1 1 100%; margin: 0; }
+.lang-orig { display: inline-block; margin-top: 4px; font-size: 0.8125rem; }
+
+:root:lang(ja) {
+  --body: "IBM Plex Sans", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", sans-serif;
+  --display: "Archivo", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", sans-serif;
+}
+:root:lang(ko) {
+  --body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --display: "Archivo", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+}
+/* The shared header names its fonts directly; give it the same fallbacks. */
+:lang(ja) .f5h { font-family: var(--body); }
+:lang(ko) .f5h { font-family: var(--body); }
+/* Japanese: strict line breaking (no line starting with small kana or closing marks). Korean: break between words,
+   as Korean is written with spaces. Tight Latin letter-spacing on headings does not suit either script. */
+:lang(ja) body { line-break: strict; }
+/* Chrome and Edge: break Japanese headings and short lines between phrases, not inside words. Others ignore it. */
+:lang(ja) :is(h1, h2, h3, .tagline, .lede, summary, .head p, .install-steps b, .guide-cta span) { word-break: auto-phrase; }
+:lang(ko) body { word-break: keep-all; overflow-wrap: anywhere; }
+:lang(ja) :is(h1, h2, h3, .tagline, .guide-cta b), :lang(ko) :is(h1, h2, h3, .tagline, .guide-cta b) { letter-spacing: 0; }
+/* The demo panel is Legacy Color's own interface, in English, with its own fonts: leave it alone. */
+:lang(ja) #lcDemo, :lang(ko) #lcDemo { line-break: auto; word-break: normal; }
+/* Phones: the translated "Download free" button and "Contact" are longer than the English and would push the button
+   onto a line of its own. As the shared header already does below 350 px, Contact gives way to the button (it is in
+   the footer as Email). Translated pages only; the English pages are untouched by this rule. */
+@media (max-width: 430px) {
+  :root:not(:lang(en)) header.f5h .f5h-row:has(.btn) a.f5h-contact { display: none; }
+  :root:not(:lang(en)) header.f5h .f5h-row:has(.btn) .btn { margin-left: auto; }
+}

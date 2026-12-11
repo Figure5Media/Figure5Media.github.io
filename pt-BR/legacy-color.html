@@ -1,0 +1,903 @@
+<!doctype html>
+<!-- DRAFT (2026-12-08), not published. Legacy Color's page, laid out as Pullquote's: the name and one line, the demo,
+     what it does, read this first, price, install, questions. The demo's two pictures are made-up footage (the demo
+     set), the "after" rendered through the real Legacy Color effect with exactly the values its sliders end on.
+     data-download="" hides the download buttons and shows "Download opens soon"; set it to "on" at release. -->
+<html lang="pt-BR" data-download="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Legacy Color · Painel de cor gratuito para Premiere Pro 26 e 27, com o layout do painel Lumetri Color</title>
+<meta name="description" content="O Premiere Pro 27 descontinuou o painel Cor de Lumetri (Lumetri Color). O Legacy Color é um painel gratuito para Mac e Windows com o mesmo layout: Correção básica, Criação, Curvas, Discos e correspondência de cores, HSL secundário e Vinheta. Para o Premiere Pro 2026 e posteriores.">
+<link rel="canonical" href="https://figure5media.com/pt-BR/legacy-color">
+<link rel="alternate" hreflang="en" href="https://figure5media.com/legacy-color">
+<link rel="alternate" hreflang="de" href="https://figure5media.com/de/legacy-color">
+<link rel="alternate" hreflang="es" href="https://figure5media.com/es/legacy-color">
+<link rel="alternate" hreflang="fr" href="https://figure5media.com/fr/legacy-color">
+<link rel="alternate" hreflang="pt-BR" href="https://figure5media.com/pt-BR/legacy-color">
+<link rel="alternate" hreflang="ja" href="https://figure5media.com/ja/legacy-color">
+<link rel="alternate" hreflang="ko" href="https://figure5media.com/ko/legacy-color">
+<link rel="alternate" hreflang="x-default" href="https://figure5media.com/legacy-color">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://figure5media.com/pt-BR/legacy-color">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Legacy Color · Painel de cor gratuito para Premiere Pro, com o layout do painel Lumetri Color">
+<meta property="og:description" content="Não encontra o painel Cor de Lumetri (Lumetri Color) no Premiere Pro 27? O Legacy Color é um painel gratuito com o layout clássico: cada seção e cada controle onde você os deixou. Mac e Windows.">
+<meta property="og:site_name" content="Figure 5">
+<meta property="og:image" content="https://figure5media.com/og-legacy-color.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Legacy Color: o layout do painel de cor que você conhece, no Premiere. Gratuito.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://figure5media.com/pt-BR/legacy-color#app",
+      "name": "Legacy Color",
+      "alternateName": "Legacy Color for Premiere Pro",
+      "url": "https://figure5media.com/pt-BR/legacy-color",
+      "image": "https://figure5media.com/og-legacy-color.png",
+      "description": "Um plug-in gratuito (painel e efeito) para o Adobe Premiere Pro com o layout do painel Cor de Lumetri (Lumetri Color) que o Premiere Pro 27 descontinuou: Correção básica, Criação, Curvas, Discos e correspondência de cores, HSL secundário e Vinheta. Ele controla um efeito próprio, não o da Adobe. Não é feito nem endossado pela Adobe.",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Plug-in de cor de vídeo para o Adobe Premiere Pro",
+      "softwareVersion": "1.0.3",
+      "softwareRequirements": "Adobe Premiere Pro 2026 (26.5) ou posterior; Mac, ou Windows 10/11 com placa de vídeo Intel ou AMD",
+      "operatingSystem": "macOS, Windows 10, Windows 11",
+      "featureList": [
+        "Com o layout do painel Cor de Lumetri: Correção básica, Criação, Curvas, Discos e correspondência de cores, HSL secundário, Vinheta",
+        "Funciona no Premiere Pro 2026 e no Premiere Pro 27",
+        "Auto, correspondência de cores, exibição de comparação e detecção de face",
+        "Menus Input LUT e Look com as pastas de LUT do próprio Premiere e qualquer arquivo .cube"
+      ],
+      "downloadUrl": "https://figure5media.com/pt-BR/legacy-color#pricing",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "Uso gratuito; sem conta, sem teste, sem assinatura"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Figure 5 LLC",
+        "url": "https://figure5media.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Figure 5",
+          "item": "https://figure5media.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Legacy Color",
+          "item": "https://figure5media.com/pt-BR/legacy-color"
+        }
+      ],
+      "inLanguage": "pt-BR"
+    }
+  ]
+}
+</script>
+<!-- The first six questions on the page, word for word. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que aconteceu com o painel Cor de Lumetri no Premiere Pro 27?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Adobe o descontinuou no Premiere 27.0. Segundo a Adobe, o efeito Cor de Lumetri continua disponível: os clipes corrigidos com ele mantêm os ajustes, e você ainda pode alterá-los no painel Propriedades (guia Efeitos, cartão Cor de Lumetri) ou em Controles de efeitos. No nosso uso do Premiere Pro 27.0, esse cartão mostra apenas controles deslizantes básicos, sem curvas nem discos de cores. O trabalho de cor na versão 27 passou para o novo Modo de cores da Adobe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como trago o painel Cor de Lumetri de volta no Premiere Pro 27?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O painel da Adobe não faz parte do Premiere Pro 27, mas você pode trabalhar com o mesmo layout usando o Legacy Color: um painel gratuito para Mac e Windows, aberto em Janela > Plug-ins UXP > Legacy Color (Window > UXP Plugins > Legacy Color). Ele tem as mesmas seções na mesma ordem: Correção básica, Criação, Curvas, Discos e correspondência de cores, HSL secundário e Vinheta. É um painel de aparência semelhante que controla um efeito próprio; não é o painel da Adobe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Estou no Premiere Pro 27 e sinto falta do antigo painel Lumetri. O que faço?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Você tem três opções: aprender o Modo de cores da Adobe, terminar o seu trabalho no Premiere Pro 26 ou instalar o Legacy Color para manter o layout clássico no Premiere Pro 27. Para um projeto que depende muito do Lumetri, a Adobe sugere terminá-lo na versão 26.x antes de passá-lo para o Modo de cores. O Legacy Color também funciona no Premiere Pro 2026, então o mesmo painel serve nas duas versões; quem abrir um projeto corrigido com ele precisa tê-lo instalado para ver a correção de cor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Existe um substituto para o painel Cor de Lumetri?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A resposta da própria Adobe é o Modo de cores. Se você prefere o layout do painel antigo, o Legacy Color é uma alternativa gratuita, feita pela Figure 5 e sem vínculo com a Adobe. Ele controla um efeito próprio em vez do efeito Cor de Lumetri da Adobe, e a cor dele é próxima à do Lumetri (diferença de um ou dois tons, no máximo, na maioria dos controles), mas não idêntica; por isso, confira os seus clipes antes de entregar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O Legacy Color funciona no Premiere Pro 2026, além do Premiere Pro 27?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Funciona no Premiere Pro 2026 (26.5) e posteriores, no Mac e no Windows 10 e 11. No Windows, precisa de placa de vídeo Intel ou AMD; placas NVIDIA ainda não foram testadas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O Legacy Color é gratuito mesmo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Não há teste, conta nem assinatura, e todos os controles estão incluídos."
+      }
+    }
+  ],
+  "inLanguage": "pt-BR"
+}
+</script>
+<meta name="theme-color" content="#09090a">
+<link rel="icon" href="../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css?v=20261209c">
+<style>
+  /* Download pairs: the visitor's own system's button is filled gold, the other is quiet (the site's ghost look).
+     Same padding, border and height. Unknown systems keep both in gold outline. */
+  .btn.gold.is-primary { background: var(--gold); color: #14110a; }
+  .btn.gold.is-secondary { background: transparent; color: var(--text-strong); border-color: var(--line-2); }
+  .btn.gold.is-secondary:hover, .btn.gold.is-secondary:focus-visible { border-color: #4a4a51; background: var(--surface); color: var(--text-strong); }
+</style>
+<style>
+  /* Install: two cards, Mac left and Windows right. Each: a plain system mark, the name, "3 steps", the download,
+     then the three steps in the open as a numbered line. Windows' notes sit below in a quiet fold. */
+  .install-cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2.4vw, 28px); align-items: stretch; max-width: 1000px; margin: 0 auto; }
+  .install-card { --m: 233, 123, 222; min-width: 0; display: flex; flex-direction: column; border-radius: 20px; padding: clamp(22px, 3vw, 32px);
+    border: 1px solid rgba(var(--m), .22);
+    background: radial-gradient(120% 90% at 0% 0%, rgba(var(--m), .10), transparent 58%), linear-gradient(180deg, #151517, #0e0e10);
+    box-shadow: 0 0 70px -34px rgba(var(--m), .45), 0 30px 60px -36px #000, inset 0 1px 0 rgba(255, 255, 255, .05); }
+  .install-top { display: flex; align-items: center; gap: 14px; }
+  .install-mark { flex: none; width: 48px; height: 48px; border-radius: 13px; display: grid; place-items: center; color: rgb(var(--m));
+    background: rgba(var(--m), .10); border: 1px solid rgba(var(--m), .30); }
+  .install-mark svg { width: 26px; height: 26px; display: block; }
+  .install-name { min-width: 0; flex: 1; display: grid; gap: 7px; }
+  .install-card h3 { font-size: clamp(1.375rem, 2.2vw, 1.625rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.025em; }
+  .install-sum { margin: 0; font: 400 0.75rem/1.2 var(--mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--dim); }
+  .install-top .btn { flex: none; }
+  .install-steps { list-style: none; margin: clamp(22px, 3vw, 30px) 0 0; padding: clamp(22px, 3vw, 28px) 0 0; border-top: 1px solid rgba(255, 255, 255, .07);
+    counter-reset: step; display: grid; }
+  .install-steps li { counter-increment: step; position: relative; display: grid; gap: 4px; align-content: start; min-height: 36px; padding: 5px 0 26px 54px; }
+  .install-steps li:last-child { padding-bottom: 0; }
+  .install-steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 36px; height: 36px; box-sizing: border-box; border-radius: 50%;
+    display: grid; place-items: center; font: 700 0.9375rem/1 var(--display); color: var(--text-strong);
+    background: #121214; border: 1px solid rgba(var(--m), .55); box-shadow: 0 0 18px -6px rgba(var(--m), .7); }
+  .install-steps li::after { content: ""; position: absolute; left: 17.5px; top: 42px; bottom: 6px; width: 1px;
+    background: linear-gradient(180deg, rgba(var(--m), .55), rgba(var(--m), .12)); }
+  .install-steps li:last-child::after { display: none; }
+  .install-steps b { color: var(--text-strong); font-weight: 600; font-size: 1.0625rem; line-height: 1.4; }
+  .install-steps span { font-size: 0.96875rem; line-height: 1.55; text-wrap: pretty; }
+  .install-notes { margin-top: auto; padding-top: clamp(22px, 3vw, 28px); }
+  .install-notes details { border: 1px solid var(--line-2); border-radius: 12px; background: rgba(255, 255, 255, .025); }
+  .install-notes summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 10px; padding: 13px 16px; border-radius: 12px;
+    font-weight: 500; font-size: 0.9375rem; color: var(--text-strong); }
+  .install-notes summary::-webkit-details-marker { display: none; }
+  .install-notes summary small { display: block; margin-top: 2px; font-size: 0.875rem; font-weight: 400; color: var(--dim); }
+  .install-notes summary::after { content: ""; flex: none; margin-left: auto; width: 8px; height: 8px; border-right: 1.5px solid var(--dim); border-bottom: 1.5px solid var(--dim);
+    transform: translateY(-2px) rotate(45deg); transition: transform 180ms; }
+  .install-notes details[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+  .install-notes summary:hover { background: rgba(255, 255, 255, .03); }
+  .install-notes ul { list-style: none; margin: 0; padding: 2px 16px 14px; display: grid; gap: 12px; font-size: 0.9375rem; line-height: 1.55; }
+  .install-notes li { padding-top: 12px; border-top: 1px solid var(--line); }
+  .install-notes li b { color: var(--text-strong); font-weight: 600; }
+  @media (max-width: 860px) { .install-cols { grid-template-columns: 1fr; max-width: 560px; } }
+  @media (max-width: 430px) { .install-top { flex-wrap: wrap; } .install-top .btn { flex: 1 1 100%; } }
+  @media (prefers-reduced-motion: reduce) { .install-notes summary::after { transition: none; } }
+</style>
+<style>
+  /* The real panel's own stylesheet (panel.css), scoped: */
+  #lcDemo .lx-root { background-color: #1D1D1D; color: #B0B0B0;
+    font-family: "Adobe Clean", "Adobe Clean UX", -apple-system, "Segoe UI", sans-serif; font-size: 12px;
+    display: flex; flex-direction: column; overflow: hidden; position: relative; }
+  #lcDemo .lx-top { position: relative; flex: 0 0 126px; height: 126px; margin-left: -1px; margin-right: -1px; }
+  #lcDemo .lx-tab { position: absolute; top: 18px; height: 18px; display: flex; align-items: center; color: #B0B0B0; white-space: nowrap; }
+  #lcDemo .lx-tab.lx-on { color: #D0D0D0; }
+  #lcDemo .lx-tabEdit { left: 19px; }
+  #lcDemo .lx-tabSettings { left: 58.5px; }
+  #lcDemo .lx-tabLine { position: absolute; left: 20px; top: 35px; width: 19px; height: 2px; background-color: #D0D0D0; }
+  #lcDemo .lx-chips { position: absolute; left: 17px; right: 9.5px; top: 54px; height: 24px; display: flex; flex-direction: row; }
+  #lcDemo .lx-chip { position: relative; flex: 0 1 auto; min-width: 0; height: 24px; box-sizing: border-box; margin-right: 4px;
+    border: 1px solid #303030; border-radius: 4px; background-color: #0E0E0E; color: #B0B0B0;
+    display: flex; flex-direction: row; align-items: center; overflow: hidden; }
+  #lcDemo .lx-chip.lx-on { background-color: #4B4B4B; border-color: #4B4B4B; color: #D0D0D0; }
+  #lcDemo .lx-chipicon { flex: 0 0 15px; width: 15px; height: 15px; margin-left: 6px; }
+  #lcDemo .lx-chip.lx-on .lx-chipicon { flex: 0 0 14px; width: 14px; height: 14px; margin-left: 7px; }
+  #lcDemo .lx-chiptext { flex: 0 1 auto; min-width: 0; margin-left: 8px; margin-right: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #lcDemo .lx-chip.lx-on .lx-chiptext { margin-left: 8.5px; margin-right: 11.5px; }
+  #lcDemo .lx-chipcorner { position: absolute; right: 2px; bottom: 2px; width: 4px; height: 4px; }
+  #lcDemo .lx-field { box-sizing: border-box; height: 24px; border: 1px solid #303030; border-radius: 4px; background-color: #0E0E0E;
+    display: flex; flex-direction: row; align-items: center; color: #B0B0B0; }
+  #lcDemo .lx-fieldtext { flex: 1 1 auto; min-width: 0; margin-left: 8px; padding-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #lcDemo .lx-fieldarrow { flex: 0 0 10px; width: 10px; height: 6.5px; margin-right: 9.5px; }
+  #lcDemo .lx-fxField { position: absolute; left: 17px; right: 73px; top: 90px; }
+  #lcDemo .lx-fxMark { position: absolute; right: 50.5px; top: 90px; width: 15px; height: 24px; display: flex; align-items: center; justify-content: flex-end; color: #6A6A6A; font-family: "Adobe Clean UX", "Adobe Clean"; font-weight: 300; font-style: italic; font-size: 18px; }
+  #lcDemo .lx-fxReset { position: absolute; right: 21.5px; top: 96px; width: 15px; height: 12px; }
+  #lcDemo .lx-topLine { position: absolute; left: 1px; right: 0; top: 125px; height: 1px; background-color: #303030; }
+  #lcDemo .lx-sections { flex: 1 1 auto; overflow-x: hidden; overflow-y: auto; margin-left: -1px; margin-right: -1px; }
+  #lcDemo .lx-secwrap { width: calc(100% + 2px); }
+  #lcDemo .lx-sechead { position: relative; height: 40px; margin-bottom: 1px; }
+  #lcDemo .lx-secline { position: absolute; left: 1px; right: 17px; top: 0; height: 1px; background-color: #303030; }
+  #lcDemo .lx-chev { position: absolute; left: 14px; top: 0; width: 10px; height: 40px; display: flex; align-items: center; }
+  #lcDemo .lx-sectitle { position: absolute; left: 31px; top: 1px; height: 40px; display: flex; align-items: center; font-weight: 700; white-space: nowrap; }
+  #lcDemo .lx-switch { position: absolute; right: 35px; top: 14px; width: 23px; height: 12px; border-radius: 6px; background-color: #6A6A6A; border: 0 solid #6A6A6A; }
+  #lcDemo .lx-switch .lx-dot { position: absolute; left: 2px; top: 2px; width: 8px; height: 8px; border-radius: 4px; background-color: #0E0E0E; }
+  #lcDemo .lx-switch.lx-on { background-color: #B0B0B0; }
+  #lcDemo .lx-switch.lx-on .lx-dot { left: 13px; }
+  #lcDemo .lx-secbody { padding-bottom: 4px; }
+  #lcDemo .lx-sec.lx-closed .lx-secbody { display: none; }
+  #lcDemo .lx-row { position: relative; height: 24px; margin-top: 4px; }
+  #lcDemo .lx-lbl { position: absolute; left: 31px; top: 0; height: 24px; display: flex; align-items: center; white-space: nowrap; }
+  #lcDemo .lx-in .lx-lbl { left: 50.5px; }
+  #lcDemo .lx-trk { position: absolute; left: 101px; right: 62.5px; top: 0; height: 24px; }
+  #lcDemo .lx-in .lx-trk { left: 121px; }
+  #lcDemo .lx-line { position: absolute; left: 0; right: 0; top: 11px; height: 2px; background-color: #4B4B4B; }
+  #lcDemo .lx-line.lx-temp { left: 6.5px; right: 6.5px; background-image: url(../images/lc-temp.png); background-size: 100% 100%; }
+  #lcDemo .lx-line.lx-tint { left: 6.5px; right: 6.5px; background-image: url(../images/lc-tint.png); background-size: 100% 100%; }
+  #lcDemo .lx-gap { position: absolute; top: 9px; width: 18px; height: 6px; background-color: #1D1D1D; }
+  #lcDemo .lx-knob { position: absolute; top: 7px; width: 10px; height: 10px; box-sizing: border-box; border: 1.75px solid #B0B0B0; border-radius: 5px; }
+  #lcDemo .lx-val { position: absolute; left: calc(100% - 62px); top: 0; height: 24px; display: flex; align-items: center; color: #4096F3; white-space: nowrap; font-family: "Adobe Clean UX", "Adobe Clean", sans-serif; font-size: 11.5px; }
+  #lcDemo .lx-valbox { width: 44px; height: 18px; margin: 0; padding: 0 2px; font-size: 12px; color: #D0D0D0; background-color: #0E0E0E; border: 1px solid #4096F3; border-radius: 2px; }
+  #lcDemo .lx-offrow .lx-lbl { color: #6A6A6A; }
+  #lcDemo .lx-offrow .lx-knob { border-color: #4B4B4B; }
+  #lcDemo .lx-offrow .lx-val { color: #575757; }
+  #lcDemo .lx-ghead { position: relative; height: 24px; }
+  #lcDemo .lx-gchev { position: absolute; left: 34px; top: 0; width: 10px; height: 24px; display: flex; align-items: center; }
+  #lcDemo .lx-gtitle { position: absolute; left: 51px; top: 0; height: 24px; display: flex; align-items: center; white-space: nowrap; }
+  #lcDemo .lx-group.lx-closed .lx-gbody { display: none; }
+  #lcDemo .lx-frow { position: relative; height: 24px; }
+  #lcDemo .lx-frow .lx-field { position: absolute; right: 27px; top: 0; max-width: 491px; }
+  #lcDemo .lx-brow { position: relative; height: 24px; }
+  #lcDemo .lx-btn { position: absolute; top: 0; height: 24px; box-sizing: border-box; border: 1px solid #303030; border-radius: 4px; }
+  #lcDemo .lx-btn.lx-auto { right: 123px; width: 63px; background-color: #0E0E0E; }
+  #lcDemo .lx-btnicon { position: absolute; left: 7px; top: 3.5px; width: 15px; height: 15px; }
+  #lcDemo .lx-btntext { position: absolute; left: 30px; top: 0; height: 22px; display: flex; align-items: center; white-space: nowrap; }
+  #lcDemo .lx-btn.lx-reset { right: 70px; width: 45px; color: #6A6A6A; display: flex; align-items: center; justify-content: center; }
+  #lcDemo .lx-btn.lx-reset.lx-can { color: #B0B0B0; background-color: #0E0E0E; }
+  #lcDemo .lx-wbdrop { position: absolute; left: 146px; top: 4.5px; width: 15px; height: 15px; }
+  #lcDemo .lx-line.lx-dark { background-image: none; background-color: #4B4B4B; }
+  #lcDemo .lx-status { position: absolute; left: 0; right: 0; bottom: 0; padding: 4px 12px 5px 19px; font-size: 11px; color: #8A8A8A; background-color: #1D1D1D; display: none; }
+  #lcDemo .lx-status.lx-on { display: block; }
+  #lcDemo .lx-dimf .lx-lbl { color: #6A6A6A; }
+  #lcDemo .lx-dimf .lx-field { background-color: #303030; border-color: #303030; color: #6A6A6A; }
+  #lcDemo .lx-check { position: absolute; }
+  #lcDemo .lx-ring { position: absolute; }
+  #lcDemo .lx-wheel { position: absolute; }
+  #lcDemo .lx-wbar { position: absolute; left: 0; top: 0; width: 6px; background-color: #000000; }
+  #lcDemo .lx-wtag { position: absolute; left: 0; width: 10px; height: 8px; }
+  #lcDemo .lx-wpad { position: absolute; }
+  #lcDemo .lx-wcross { position: absolute; width: 13px; height: 13px; }
+  #lcDemo .lx-wline { position: absolute; background-color: #6E6E6E; }
+  #lcDemo .lx-wend { position: absolute; background-color: #FFFFFF; }
+  #lcDemo .lx-wh .lx-wend { top: 0; height: 100%; width: 21%; }
+  #lcDemo .lx-wv .lx-wend { left: 0; width: 100%; height: 21%; }
+  #lcDemo .lx-wh .lx-wend.lx-a { left: 0; }
+  #lcDemo .lx-wh .lx-wend.lx-b { right: 0; }
+  #lcDemo .lx-wv .lx-wend.lx-a { top: 0; }
+  #lcDemo .lx-wv .lx-wend.lx-b { bottom: 0; }
+  #lcDemo .lx-wlev { position: absolute; left: -5px; top: 0; width: 17px; }
+  #lcDemo .lx-wlabel { position: absolute; width: 120px; height: 24px; display: flex; align-items: center; justify-content: center; color: #A3A3A3; white-space: nowrap; }
+  #lcDemo .lx-btn.lx-txt { display: flex; align-items: center; justify-content: center; white-space: nowrap; color: #6A6A6A; }
+  #lcDemo .lx-btn.lx-txt.lx-lit { background-color: #0E0E0E; color: #B0B0B0; }
+  #lcDemo .lx-graph { position: absolute; left: 51px; background-color: #000000; }
+  #lcDemo .lx-look { position: relative; }
+  #lcDemo .lx-lookpic { position: absolute; background-color: #2A2A2A; }
+  #lcDemo .lx-lookarrow { position: absolute; left: 0; width: 20px; height: 30px; background-color: #121212; }
+  #lcDemo .lx-lookimg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  #lcDemo .lx-lookname { position: absolute; left: 22px; right: 22px; bottom: 3px; text-align: center; color: #FFFFFF; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #lcDemo .lx-tintwheels { position: relative; height: 132px; }
+  #lcDemo .lx-tintwheels .lx-wlabel { top: 107px; }
+  #lcDemo .lx-rgbcurve { position: relative; height: 318px; }
+  #lcDemo .lx-chdots { position: absolute; top: 46px; width: 116px; height: 20px; }
+  #lcDemo .lx-rgbcurve .lx-graph { top: 74px; height: 244px; }
+  #lcDemo .lx-huecurve { position: relative; overflow: visible; }
+  #lcDemo .lx-hlabel { position: absolute; left: 50.5px; top: 14px; height: 24px; display: flex; align-items: center; white-space: nowrap; }
+  #lcDemo .lx-hdrop { position: absolute; right: 75.5px; top: 11px; width: 15px; height: 15px; }
+  #lcDemo .lx-huecurve .lx-graph { top: 38px; }
+  #lcDemo .lx-hgrid { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  #lcDemo .lx-hline { position: absolute; left: 0; height: 2px; }
+  #lcDemo .lx-hline.lx-plain { background-color: #F0F0F0; }
+  #lcDemo .lx-hbar { position: absolute; left: 52px; height: 9px; border-radius: 4.5px; background-color: #3F3F3F; }
+  #lcDemo .lx-match { position: relative; height: 98px; }
+  #lcDemo .lx-btn.lx-txt.lx-lay { height: 22px; display: flex; align-items: center; justify-content: center; padding: 0; }
+  #lcDemo .lx-mlabel { position: absolute; height: 24px; display: flex; align-items: center; white-space: nowrap; }
+  #lcDemo .lx-wheels3 { position: relative; height: 272px; }
+  #lcDemo .lx-wheelscover { position: absolute; left: 0; top: 0; right: 0; height: 268px; background: rgba(0, 0, 0, 0.01); }
+  #lcDemo .lx-wheelsnote { position: absolute; left: 0; right: 0; top: 266px; height: 14px; line-height: 14px; text-align: center; color: #8A8A8A; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #lcDemo .lx-hsldrop { position: absolute; top: 4.5px; width: 15px; height: 15px; }
+  #lcDemo .lx-hsldrop.lx-d1 { left: 146px; }
+  #lcDemo .lx-hsldrop.lx-d2 { left: 174px; }
+  #lcDemo .lx-hsldrop.lx-d3 { left: 202px; }
+  #lcDemo .lx-hslkey { position: relative; height: 214px; }
+  #lcDemo .lx-hsldot { position: absolute; top: 17.5px; width: 15px; height: 15px; margin-left: -1px; border-radius: 7.5px; }
+  #lcDemo .lx-hsldotfill { position: absolute; left: 1px; top: 1px; width: 13px; height: 13px; border-radius: 6.5px; }
+  #lcDemo .lx-hsldot.lx-chosen { background-color: #FFFFFF; }
+  #lcDemo .lx-hsldot.lx-chosen .lx-hsldotfill { left: 2px; top: 2px; width: 11px; height: 11px; border-radius: 5.5px; }
+  #lcDemo .lx-hslband { position: absolute; left: 111px; height: 16px; overflow: hidden; }
+  #lcDemo .lx-hslsolid { position: absolute; top: 1px; height: 15px; background-color: #808080; }
+  #lcDemo .lx-hslslope { position: absolute; top: 1px; height: 15px; }
+  #lcDemo .lx-hsloff { position: absolute; left: 0; top: 1px; width: 100%; height: 15px; background-color: #404040; }
+  #lcDemo .lx-hslmid { position: absolute; top: 0; width: 1px; height: 15px; background-color: #FFFFFF; }
+  #lcDemo .lx-hsllabel { position: absolute; left: 66.5px; height: 24px; display: flex; align-items: center; color: #A3A3A3; }
+  #lcDemo .lx-hslstrip { position: absolute; left: 111px; height: 3px; }
+  #lcDemo .lx-hsltri { position: absolute; width: 17px; height: 9px; }
+  #lcDemo .lx-hslstem { position: absolute; width: 1px; height: 15px; background-color: #FFFFFF; }
+  #lcDemo .lx-hslzone { position: absolute; left: 101px; height: 38px; }
+  #lcDemo .lx-hslfield { position: absolute; left: 69px; top: 190px; width: 140px; }
+  #lcDemo .lx-hslinvert { position: absolute; left: 220.5px; top: 196.5px; width: 14.5px; height: 11.5px; }
+  #lcDemo .lx-hslwheel { position: relative; height: 271px; }
+  #lcDemo .lx-hslone { position: absolute; left: 81px; top: 17.5px; width: 8px; height: 8px; border-radius: 4px; background-color: #4096F3; }
+  #lcDemo .lx-hslthree { position: absolute; left: 108px; top: 15px; width: 13px; height: 13px; }
+  /* LEGACY COLOR'S DEMO (2026-12-09 night). The right pane is the real Legacy Color panel: its markup taken out of
+     the running panel in Premiere (642 points wide) and its own stylesheet, every class prefixed "lx-" so the
+     site's styles cannot reach it, drawn at 642 and scaled to fit the pane. A pointer works it and the picture is
+     graded live on a canvas from the "before" still. */
+  #lcDemo.demo.lc { grid-template-columns: 1.15fr 1fr; }
+  #lcDemo .mon canvas { width: 100%; height: auto; display: block; grid-area: 1 / 1; }
+  #lcDemo.live .mon img { visibility: hidden; }
+  #lcDemo .lxv { position: relative; overflow: hidden; height: calc(var(--lxk, .78) * 600px); }
+  #lcDemo .lx-root { position: absolute; left: 0; top: 0; width: 642px; height: 600px; transform: scale(var(--lxk, .78)); transform-origin: 0 0;
+    line-height: normal; font-family: "Adobe Clean", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+  #lcDemo .lx-sections { overflow: hidden; }
+  #lcDemo .lx-secwrap { position: relative; }
+  #lcDemo .lx-sechead { cursor: default; }
+  #lcDemo .lx-hit { filter: brightness(1.25); }
+  @media (max-width: 760px) { #lcDemo.demo.lc { grid-template-columns: 1fr; } }
+  /* The pointer */
+  #lcDemo .ptr { position: absolute; left: 0; top: 0; width: 15px; height: 21px; pointer-events: none; z-index: 5; opacity: 0;
+    transform: translate(var(--px, 0), var(--py, 0)) scale(var(--ps, 1)); transform-origin: 0 0; transition: opacity 250ms ease; filter: drop-shadow(0 1px 2px rgba(0,0,0,.5)); }
+  #lcDemo.ptr-on .ptr { opacity: 1; }
+  /* Legacy Color's magenta, as on the home page's card: a soft glow around the demo */
+  #lcDemo.demo.lc { border-color: rgba(233, 123, 222, .28);
+    box-shadow: 0 0 0 1px rgba(233, 123, 222, .10), 0 0 90px -28px rgba(233, 123, 222, .38), 0 40px 90px -30px rgba(0, 0, 0, .85); }
+  /* The page's text sits in front of the glow, never under it */
+  .hero, .demo-lede { position: relative; z-index: 2; }
+  .demo-wrap { position: relative; z-index: 1; }
+</style>
+<link rel="stylesheet" href="../f5-header.css" data-f5-header>
+<link rel="stylesheet" href="../lang.css">
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="top f5h follow">
+  <div class="wrap f5h-row">
+    <a class="mark" href="../" aria-label="Figure 5, página inicial">FIGURE<sup>5</sup></a>
+    <nav class="f5h-nav" aria-label="Plug-ins da Figure 5">
+      <a data-p="sp" href="https://syncpoint.video/"><img src="../syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
+      <a data-p="pq" href="../pullquote.html"><img src="../pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="legacy-color.html" aria-current="page"><img src="../legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+    </nav>
+    <a class="f5h-contact" href="../#contact">Contato</a>
+    <a class="btn small" href="#pricing" data-dl>Baixar grátis</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <div class="hero-name">
+      <h1><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.00 1.00A15 15 0 0 1 17.26 1.05L16.84 6.04A10 10 0 0 0 16.00 6.00Z" fill="#df3e3e"/><path d="M16.79 1.02A15 15 0 0 1 18.04 1.14L17.36 6.09A10 10 0 0 0 16.52 6.01Z" fill="#df463e"/><path d="M17.57 1.08A15 15 0 0 1 18.81 1.27L17.87 6.18A10 10 0 0 0 17.05 6.05Z" fill="#df4e3e"/><path d="M18.35 1.18A15 15 0 0 1 19.58 1.43L18.39 6.29A10 10 0 0 0 17.56 6.12Z" fill="#df563e"/><path d="M19.12 1.33A15 15 0 0 1 20.34 1.64L18.89 6.43A10 10 0 0 0 18.08 6.22Z" fill="#df5e3e"/><path d="M19.88 1.51A15 15 0 0 1 21.08 1.89L19.39 6.59A10 10 0 0 0 18.59 6.34Z" fill="#df663e"/><path d="M20.64 1.73A15 15 0 0 1 21.81 2.17L19.88 6.78A10 10 0 0 0 19.09 6.49Z" fill="#df6e3e"/><path d="M21.38 2.00A15 15 0 0 1 22.53 2.50L20.35 7.00A10 10 0 0 0 19.58 6.66Z" fill="#df763e"/><path d="M22.10 2.30A15 15 0 0 1 23.23 2.86L20.82 7.24A10 10 0 0 0 20.07 6.86Z" fill="#df7e3e"/><path d="M22.81 2.63A15 15 0 0 1 23.90 3.25L21.27 7.50A10 10 0 0 0 20.54 7.09Z" fill="#df863e"/><path d="M23.50 3.01A15 15 0 0 1 24.56 3.68L21.71 7.79A10 10 0 0 0 21.00 7.34Z" fill="#df8e3e"/><path d="M24.17 3.42A15 15 0 0 1 25.19 4.15L22.13 8.10A10 10 0 0 0 21.45 7.61Z" fill="#df963e"/><path d="M24.82 3.86A15 15 0 0 1 25.80 4.65L22.53 8.43A10 10 0 0 0 21.88 7.91Z" fill="#df9e3e"/><path d="M25.44 4.34A15 15 0 0 1 26.38 5.17L22.92 8.78A10 10 0 0 0 22.29 8.23Z" fill="#dfa73e"/><path d="M26.04 4.85A15 15 0 0 1 26.93 5.73L23.29 9.15A10 10 0 0 0 22.69 8.57Z" fill="#dfaf3e"/><path d="M26.61 5.39A15 15 0 0 1 27.46 6.32L23.64 9.55A10 10 0 0 0 23.07 8.93Z" fill="#dfb73e"/><path d="M27.15 5.96A15 15 0 0 1 27.95 6.93L23.97 9.95A10 10 0 0 0 23.43 9.31Z" fill="#dfbf3e"/><path d="M27.66 6.56A15 15 0 0 1 28.41 7.57L24.27 10.38A10 10 0 0 0 23.77 9.71Z" fill="#dfc73e"/><path d="M28.14 7.18A15 15 0 0 1 28.83 8.23L24.55 10.82A10 10 0 0 0 24.09 10.12Z" fill="#dfcf3e"/><path d="M28.58 7.83A15 15 0 0 1 29.22 8.91L24.81 11.27A10 10 0 0 0 24.39 10.55Z" fill="#dfd73e"/><path d="M28.99 8.50A15 15 0 0 1 29.57 9.61L25.05 11.74A10 10 0 0 0 24.66 11.00Z" fill="#dfdf3e"/><path d="M29.37 9.19A15 15 0 0 1 29.89 10.33L25.26 12.22A10 10 0 0 0 24.91 11.46Z" fill="#d7df3e"/><path d="M29.70 9.90A15 15 0 0 1 30.17 11.07L25.44 12.71A10 10 0 0 0 25.14 11.93Z" fill="#cfdf3e"/><path d="M30.00 10.62A15 15 0 0 1 30.40 11.82L25.60 13.21A10 10 0 0 0 25.34 12.42Z" fill="#c7df3e"/><path d="M30.27 11.36A15 15 0 0 1 30.60 12.57L25.74 13.72A10 10 0 0 0 25.51 12.91Z" fill="#bfdf3e"/><path d="M30.49 12.12A15 15 0 0 1 30.76 13.34L25.84 14.23A10 10 0 0 0 25.66 13.41Z" fill="#b7df3e"/><path d="M30.67 12.88A15 15 0 0 1 30.88 14.12L25.92 14.75A10 10 0 0 0 25.78 13.92Z" fill="#afdf3e"/><path d="M30.82 13.65A15 15 0 0 1 30.96 14.90L25.97 15.27A10 10 0 0 0 25.88 14.44Z" fill="#a7df3e"/><path d="M30.92 14.43A15 15 0 0 1 31.00 15.69L26.00 15.79A10 10 0 0 0 25.95 14.95Z" fill="#9edf3e"/><path d="M30.98 15.21A15 15 0 0 1 30.99 16.47L26.00 16.31A10 10 0 0 0 25.99 15.48Z" fill="#96df3e"/><path d="M31.00 16.00A15 15 0 0 1 30.95 17.26L25.96 16.84A10 10 0 0 0 26.00 16.00Z" fill="#8edf3e"/><path d="M30.98 16.79A15 15 0 0 1 30.86 18.04L25.91 17.36A10 10 0 0 0 25.99 16.52Z" fill="#86df3e"/><path d="M30.92 17.57A15 15 0 0 1 30.73 18.81L25.82 17.87A10 10 0 0 0 25.95 17.05Z" fill="#7edf3e"/><path d="M30.82 18.35A15 15 0 0 1 30.57 19.58L25.71 18.39A10 10 0 0 0 25.88 17.56Z" fill="#76df3e"/><path d="M30.67 19.12A15 15 0 0 1 30.36 20.34L25.57 18.89A10 10 0 0 0 25.78 18.08Z" fill="#6edf3e"/><path d="M30.49 19.88A15 15 0 0 1 30.11 21.08L25.41 19.39A10 10 0 0 0 25.66 18.59Z" fill="#66df3e"/><path d="M30.27 20.64A15 15 0 0 1 29.83 21.81L25.22 19.88A10 10 0 0 0 25.51 19.09Z" fill="#5edf3e"/><path d="M30.00 21.38A15 15 0 0 1 29.50 22.53L25.00 20.35A10 10 0 0 0 25.34 19.58Z" fill="#56df3e"/><path d="M29.70 22.10A15 15 0 0 1 29.14 23.23L24.76 20.82A10 10 0 0 0 25.14 20.07Z" fill="#4edf3e"/><path d="M29.37 22.81A15 15 0 0 1 28.75 23.90L24.50 21.27A10 10 0 0 0 24.91 20.54Z" fill="#46df3e"/><path d="M28.99 23.50A15 15 0 0 1 28.32 24.56L24.21 21.71A10 10 0 0 0 24.66 21.00Z" fill="#3edf3e"/><path d="M28.58 24.17A15 15 0 0 1 27.85 25.19L23.90 22.13A10 10 0 0 0 24.39 21.45Z" fill="#3edf46"/><path d="M28.14 24.82A15 15 0 0 1 27.35 25.80L23.57 22.53A10 10 0 0 0 24.09 21.88Z" fill="#3edf4e"/><path d="M27.66 25.44A15 15 0 0 1 26.83 26.38L23.22 22.92A10 10 0 0 0 23.77 22.29Z" fill="#3edf56"/><path d="M27.15 26.04A15 15 0 0 1 26.27 26.93L22.85 23.29A10 10 0 0 0 23.43 22.69Z" fill="#3edf5e"/><path d="M26.61 26.61A15 15 0 0 1 25.68 27.46L22.45 23.64A10 10 0 0 0 23.07 23.07Z" fill="#3edf66"/><path d="M26.04 27.15A15 15 0 0 1 25.07 27.95L22.05 23.97A10 10 0 0 0 22.69 23.43Z" fill="#3edf6e"/><path d="M25.44 27.66A15 15 0 0 1 24.43 28.41L21.62 24.27A10 10 0 0 0 22.29 23.77Z" fill="#3edf76"/><path d="M24.82 28.14A15 15 0 0 1 23.77 28.83L21.18 24.55A10 10 0 0 0 21.88 24.09Z" fill="#3edf7e"/><path d="M24.17 28.58A15 15 0 0 1 23.09 29.22L20.73 24.81A10 10 0 0 0 21.45 24.39Z" fill="#3edf86"/><path d="M23.50 28.99A15 15 0 0 1 22.39 29.57L20.26 25.05A10 10 0 0 0 21.00 24.66Z" fill="#3edf8e"/><path d="M22.81 29.37A15 15 0 0 1 21.67 29.89L19.78 25.26A10 10 0 0 0 20.54 24.91Z" fill="#3edf96"/><path d="M22.10 29.70A15 15 0 0 1 20.93 30.17L19.29 25.44A10 10 0 0 0 20.07 25.14Z" fill="#3edf9e"/><path d="M21.38 30.00A15 15 0 0 1 20.18 30.40L18.79 25.60A10 10 0 0 0 19.58 25.34Z" fill="#3edfa7"/><path d="M20.64 30.27A15 15 0 0 1 19.43 30.60L18.28 25.74A10 10 0 0 0 19.09 25.51Z" fill="#3edfaf"/><path d="M19.88 30.49A15 15 0 0 1 18.66 30.76L17.77 25.84A10 10 0 0 0 18.59 25.66Z" fill="#3edfb7"/><path d="M19.12 30.67A15 15 0 0 1 17.88 30.88L17.25 25.92A10 10 0 0 0 18.08 25.78Z" fill="#3edfbf"/><path d="M18.35 30.82A15 15 0 0 1 17.10 30.96L16.73 25.97A10 10 0 0 0 17.56 25.88Z" fill="#3edfc7"/><path d="M17.57 30.92A15 15 0 0 1 16.31 31.00L16.21 26.00A10 10 0 0 0 17.05 25.95Z" fill="#3edfcf"/><path d="M16.79 30.98A15 15 0 0 1 15.53 30.99L15.69 26.00A10 10 0 0 0 16.52 25.99Z" fill="#3edfd7"/><path d="M16.00 31.00A15 15 0 0 1 14.74 30.95L15.16 25.96A10 10 0 0 0 16.00 26.00Z" fill="#3edfdf"/><path d="M15.21 30.98A15 15 0 0 1 13.96 30.86L14.64 25.91A10 10 0 0 0 15.48 25.99Z" fill="#3ed7df"/><path d="M14.43 30.92A15 15 0 0 1 13.19 30.73L14.13 25.82A10 10 0 0 0 14.95 25.95Z" fill="#3ecfdf"/><path d="M13.65 30.82A15 15 0 0 1 12.42 30.57L13.61 25.71A10 10 0 0 0 14.44 25.88Z" fill="#3ec7df"/><path d="M12.88 30.67A15 15 0 0 1 11.66 30.36L13.11 25.57A10 10 0 0 0 13.92 25.78Z" fill="#3ebfdf"/><path d="M12.12 30.49A15 15 0 0 1 10.92 30.11L12.61 25.41A10 10 0 0 0 13.41 25.66Z" fill="#3eb7df"/><path d="M11.36 30.27A15 15 0 0 1 10.19 29.83L12.12 25.22A10 10 0 0 0 12.91 25.51Z" fill="#3eafdf"/><path d="M10.62 30.00A15 15 0 0 1 9.47 29.50L11.65 25.00A10 10 0 0 0 12.42 25.34Z" fill="#3ea7df"/><path d="M9.90 29.70A15 15 0 0 1 8.77 29.14L11.18 24.76A10 10 0 0 0 11.93 25.14Z" fill="#3e9edf"/><path d="M9.19 29.37A15 15 0 0 1 8.10 28.75L10.73 24.50A10 10 0 0 0 11.46 24.91Z" fill="#3e96df"/><path d="M8.50 28.99A15 15 0 0 1 7.44 28.32L10.29 24.21A10 10 0 0 0 11.00 24.66Z" fill="#3e8edf"/><path d="M7.83 28.58A15 15 0 0 1 6.81 27.85L9.87 23.90A10 10 0 0 0 10.55 24.39Z" fill="#3e86df"/><path d="M7.18 28.14A15 15 0 0 1 6.20 27.35L9.47 23.57A10 10 0 0 0 10.12 24.09Z" fill="#3e7edf"/><path d="M6.56 27.66A15 15 0 0 1 5.62 26.83L9.08 23.22A10 10 0 0 0 9.71 23.77Z" fill="#3e76df"/><path d="M5.96 27.15A15 15 0 0 1 5.07 26.27L8.71 22.85A10 10 0 0 0 9.31 23.43Z" fill="#3e6edf"/><path d="M5.39 26.61A15 15 0 0 1 4.54 25.68L8.36 22.45A10 10 0 0 0 8.93 23.07Z" fill="#3e66df"/><path d="M4.85 26.04A15 15 0 0 1 4.05 25.07L8.03 22.05A10 10 0 0 0 8.57 22.69Z" fill="#3e5edf"/><path d="M4.34 25.44A15 15 0 0 1 3.59 24.43L7.73 21.62A10 10 0 0 0 8.23 22.29Z" fill="#3e56df"/><path d="M3.86 24.82A15 15 0 0 1 3.17 23.77L7.45 21.18A10 10 0 0 0 7.91 21.88Z" fill="#3e4edf"/><path d="M3.42 24.17A15 15 0 0 1 2.78 23.09L7.19 20.73A10 10 0 0 0 7.61 21.45Z" fill="#3e46df"/><path d="M3.01 23.50A15 15 0 0 1 2.43 22.39L6.95 20.26A10 10 0 0 0 7.34 21.00Z" fill="#3e3edf"/><path d="M2.63 22.81A15 15 0 0 1 2.11 21.67L6.74 19.78A10 10 0 0 0 7.09 20.54Z" fill="#463edf"/><path d="M2.30 22.10A15 15 0 0 1 1.83 20.93L6.56 19.29A10 10 0 0 0 6.86 20.07Z" fill="#4e3edf"/><path d="M2.00 21.38A15 15 0 0 1 1.60 20.18L6.40 18.79A10 10 0 0 0 6.66 19.58Z" fill="#563edf"/><path d="M1.73 20.64A15 15 0 0 1 1.40 19.43L6.26 18.28A10 10 0 0 0 6.49 19.09Z" fill="#5e3edf"/><path d="M1.51 19.88A15 15 0 0 1 1.24 18.66L6.16 17.77A10 10 0 0 0 6.34 18.59Z" fill="#663edf"/><path d="M1.33 19.12A15 15 0 0 1 1.12 17.88L6.08 17.25A10 10 0 0 0 6.22 18.08Z" fill="#6e3edf"/><path d="M1.18 18.35A15 15 0 0 1 1.04 17.10L6.03 16.73A10 10 0 0 0 6.12 17.56Z" fill="#763edf"/><path d="M1.08 17.57A15 15 0 0 1 1.00 16.31L6.00 16.21A10 10 0 0 0 6.05 17.05Z" fill="#7e3edf"/><path d="M1.02 16.79A15 15 0 0 1 1.01 15.53L6.00 15.69A10 10 0 0 0 6.01 16.52Z" fill="#863edf"/><path d="M1.00 16.00A15 15 0 0 1 1.05 14.74L6.04 15.16A10 10 0 0 0 6.00 16.00Z" fill="#8e3edf"/><path d="M1.02 15.21A15 15 0 0 1 1.14 13.96L6.09 14.64A10 10 0 0 0 6.01 15.48Z" fill="#963edf"/><path d="M1.08 14.43A15 15 0 0 1 1.27 13.19L6.18 14.13A10 10 0 0 0 6.05 14.95Z" fill="#9e3edf"/><path d="M1.18 13.65A15 15 0 0 1 1.43 12.42L6.29 13.61A10 10 0 0 0 6.12 14.44Z" fill="#a73edf"/><path d="M1.33 12.88A15 15 0 0 1 1.64 11.66L6.43 13.11A10 10 0 0 0 6.22 13.92Z" fill="#af3edf"/><path d="M1.51 12.12A15 15 0 0 1 1.89 10.92L6.59 12.61A10 10 0 0 0 6.34 13.41Z" fill="#b73edf"/><path d="M1.73 11.36A15 15 0 0 1 2.17 10.19L6.78 12.12A10 10 0 0 0 6.49 12.91Z" fill="#bf3edf"/><path d="M2.00 10.62A15 15 0 0 1 2.50 9.47L7.00 11.65A10 10 0 0 0 6.66 12.42Z" fill="#c73edf"/><path d="M2.30 9.90A15 15 0 0 1 2.86 8.77L7.24 11.18A10 10 0 0 0 6.86 11.93Z" fill="#cf3edf"/><path d="M2.63 9.19A15 15 0 0 1 3.25 8.10L7.50 10.73A10 10 0 0 0 7.09 11.46Z" fill="#d73edf"/><path d="M3.01 8.50A15 15 0 0 1 3.68 7.44L7.79 10.29A10 10 0 0 0 7.34 11.00Z" fill="#df3edf"/><path d="M3.42 7.83A15 15 0 0 1 4.15 6.81L8.10 9.87A10 10 0 0 0 7.61 10.55Z" fill="#df3ed7"/><path d="M3.86 7.18A15 15 0 0 1 4.65 6.20L8.43 9.47A10 10 0 0 0 7.91 10.12Z" fill="#df3ecf"/><path d="M4.34 6.56A15 15 0 0 1 5.17 5.62L8.78 9.08A10 10 0 0 0 8.23 9.71Z" fill="#df3ec7"/><path d="M4.85 5.96A15 15 0 0 1 5.73 5.07L9.15 8.71A10 10 0 0 0 8.57 9.31Z" fill="#df3ebf"/><path d="M5.39 5.39A15 15 0 0 1 6.32 4.54L9.55 8.36A10 10 0 0 0 8.93 8.93Z" fill="#df3eb7"/><path d="M5.96 4.85A15 15 0 0 1 6.93 4.05L9.95 8.03A10 10 0 0 0 9.31 8.57Z" fill="#df3eaf"/><path d="M6.56 4.34A15 15 0 0 1 7.57 3.59L10.38 7.73A10 10 0 0 0 9.71 8.23Z" fill="#df3ea7"/><path d="M7.18 3.86A15 15 0 0 1 8.23 3.17L10.82 7.45A10 10 0 0 0 10.12 7.91Z" fill="#df3e9e"/><path d="M7.83 3.42A15 15 0 0 1 8.91 2.78L11.27 7.19A10 10 0 0 0 10.55 7.61Z" fill="#df3e96"/><path d="M8.50 3.01A15 15 0 0 1 9.61 2.43L11.74 6.95A10 10 0 0 0 11.00 7.34Z" fill="#df3e8e"/><path d="M9.19 2.63A15 15 0 0 1 10.33 2.11L12.22 6.74A10 10 0 0 0 11.46 7.09Z" fill="#df3e86"/><path d="M9.90 2.30A15 15 0 0 1 11.07 1.83L12.71 6.56A10 10 0 0 0 11.93 6.86Z" fill="#df3e7e"/><path d="M10.62 2.00A15 15 0 0 1 11.82 1.60L13.21 6.40A10 10 0 0 0 12.42 6.66Z" fill="#df3e76"/><path d="M11.36 1.73A15 15 0 0 1 12.57 1.40L13.72 6.26A10 10 0 0 0 12.91 6.49Z" fill="#df3e6e"/><path d="M12.12 1.51A15 15 0 0 1 13.34 1.24L14.23 6.16A10 10 0 0 0 13.41 6.34Z" fill="#df3e66"/><path d="M12.88 1.33A15 15 0 0 1 14.12 1.12L14.75 6.08A10 10 0 0 0 13.92 6.22Z" fill="#df3e5e"/><path d="M13.65 1.18A15 15 0 0 1 14.90 1.04L15.27 6.03A10 10 0 0 0 14.44 6.12Z" fill="#df3e56"/><path d="M14.43 1.08A15 15 0 0 1 15.69 1.00L15.79 6.00A10 10 0 0 0 14.95 6.05Z" fill="#df3e4e"/><path d="M15.21 1.02A15 15 0 0 1 16.47 1.01L16.31 6.00A10 10 0 0 0 15.48 6.01Z" fill="#df3e46"/><circle cx="16" cy="16" r="10" fill="#141416"/></svg>Legacy Color</h1>
+      <p class="tagline">O layout do painel de cor que você conhece, no Premiere.</p>
+    </div>
+    <div class="hero-buy">
+      <div class="cta-row">
+        <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/mac" data-dl>Baixar para Mac</a>
+        <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/windows" data-dl>Baixar para Windows</a>
+        <span class="soon">Download disponível em breve</span>
+      </div>
+      <p class="fine">Gratuito · Mac e Windows · Premiere 2026 e posteriores</p>
+      <p class="fine lang-ui">O painel do Legacy Color em si está em inglês.</p>
+    </div>
+  </div>
+  <nav class="wrap f5-onpage f5-under-hero" aria-label="Nesta página"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">Nesta página</span><a href="#first">Leia primeiro</a><a href="#install">Instalar</a><a href="#faq">Perguntas</a></div></nav>
+
+  <div class="wrap demo-wrap">
+    <div class="demo lc" id="lcDemo" aria-label="O painel Legacy Color ao lado do Monitor de programa do Premiere. Uma correção básica rápida, uma curva em S em Curvas, os discos de cores e uma chave HSL; a imagem acompanha cada ajuste.">
+      <div class="pn">
+        <div class="ptabs"><span class="on">Program: Interview <i class="hb">≡</i></span></div>
+        <div class="mon">
+          <img src="../images/legacy-color-before.jpg" alt="" width="1280" height="720">
+          <img class="aft" src="../images/legacy-color-after.jpg" alt="" width="1280" height="720">
+        </div>
+        <div class="mon-foot"><span class="tcode">00:00:12:08</span><span>Fit</span><span>Full</span><span>00:01:04:16</span></div>
+      </div>
+      <div class="pn">
+        <div class="ptabs"><span>Effect Controls</span><span class="on">Legacy Color <i class="hb">≡</i></span></div>
+        <div class="lxv"><div class="lx-root"><div class="lx-top"><div class="lx-tab lx-on lx-tabEdit">Edit</div><div class="lx-tab lx-tabSettings">Settings</div><div class="lx-tabLine"></div><div class="lx-chips"><div class="lx-chip lx-chipSource"><div class="lx-chipicon lx-chipSourceIcon"><svg width="15" height="15" viewBox="0 0 15 15"><rect x="0.5" y="0.5" width="10.5" height="10" fill="#B0B0B0"></rect><rect x="3.6" y="1.7" width="4.3" height="3" fill="#0E0E0E"></rect><rect x="1.4" y="1.9" width="1.2" height="1.4" fill="#0E0E0E"></rect><rect x="8.9" y="1.9" width="1.2" height="1.4" fill="#0E0E0E"></rect><rect x="1.4" y="4.4" width="1.2" height="1.4" fill="#0E0E0E"></rect><rect x="8.9" y="4.4" width="1.2" height="1.4" fill="#0E0E0E"></rect><rect x="1.4" y="6.9" width="1.2" height="1.4" fill="#0E0E0E"></rect><rect x="8.9" y="6.9" width="1.2" height="1.4" fill="#0E0E0E"></rect><rect x="4.4" y="7" width="10.1" height="7.5" fill="#0E0E0E" stroke="#B0B0B0" stroke-width="1"></rect><path d="M5.7 10.8L6.7 9.2L7.8 12.4L8.9 9L10 12.6L11.1 9.3L12.2 12L13.1 10.8" stroke="#B0B0B0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-chiptext lx-chipSourceText">Source • Interview.mp4</div></div><div class="lx-chip lx-on lx-chipSeq"><div class="lx-chipicon lx-chipSeqIcon"><svg width="14" height="14" viewBox="0 0 14 14"><rect x="5.6" y="0.4" width="2.8" height="2.6" fill="#D0D0D0"></rect><path d="M7 2V13.4" stroke="#D0D0D0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><rect x="1.2" y="4.9" width="4.4" height="1.9" fill="#D0D0D0"></rect><rect x="8.4" y="4.9" width="5" height="1.9" fill="#D0D0D0"></rect><rect x="0.2" y="7.9" width="5.4" height="1.9" fill="#D0D0D0"></rect><rect x="8.4" y="7.9" width="2.8" height="1.9" fill="#D0D0D0"></rect><rect x="1.8" y="10.9" width="3.8" height="1.9" fill="#D0D0D0"></rect><rect x="8.4" y="10.9" width="5" height="1.9" fill="#D0D0D0"></rect></svg></div><div class="lx-chiptext lx-chipSeqText">Interview • Interview.mp4</div><div class="lx-chipcorner lx-chipSeqCorner"><svg width="4" height="4" viewBox="0 0 4 4"><polygon points="4,0 4,4 0,4" fill="#D0D0D0"></polygon></svg></div></div></div><div class="lx-field lx-fxField"><div class="lx-fieldtext">Legacy Color</div><div class="lx-fieldarrow lx-fxArrow"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.3 1.3L5 5L8.7 1.3" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div><div class="lx-fxMark" style="color: #B0B0B0;">fx</div><div class="lx-fxReset"><svg width="15" height="12" viewBox="0 0 15 12"><path d="M0.8 10.9H14.2" stroke="#B0B0B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M4.4 4.2C8.6 1.6 13.4 3.4 13.7 8" stroke="#B0B0B0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><polygon points="0.4,5.4 5.9,1.2 5.3,7.6" fill="#B0B0B0"></polygon></svg></div><div class="lx-topLine"></div></div><div class="lx-sections"><div class="lx-secwrap"><div class="lx-sec lx-open" data-s="basic"><div class="lx-sechead"><div class="lx-chev"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.1 1.1L5 5.3L8.9 1.1" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-sectitle">Basic Correction</div><div class="lx-switch lx-on"><div class="lx-dot"></div></div></div><div class="lx-secbody"><div class="lx-frow" style="margin-top: 0px;"><div class="lx-lbl">Input LUT</div><div class="lx-field" style="left: 90px;"><div class="lx-fieldtext">None</div><div class="lx-fieldarrow"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.3 1.3L5 5L8.7 1.3" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-brow" style="margin-top: 27px;"><div class="lx-btn lx-auto"><div class="lx-btnicon"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M1.2 13.6L8.8 6" stroke="#B0B0B0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><polygon points="4.30,1.20 5.06,3.14 7.00,3.90 5.06,4.66 4.30,6.60 3.54,4.66 1.60,3.90 3.54,3.14" fill="#B0B0B0"></polygon><polygon points="12.00,0.60 12.64,2.26 14.30,2.90 12.64,3.54 12.00,5.20 11.36,3.54 9.70,2.90 11.36,2.26" fill="#B0B0B0"></polygon><polygon points="12.90,6.80 13.35,7.95 14.50,8.40 13.35,8.85 12.90,10.00 12.45,8.85 11.30,8.40 12.45,7.95" fill="#B0B0B0"></polygon></svg></div><div class="lx-btntext">Auto</div></div><div class="lx-btn lx-reset">Reset</div></div><div class="lx-row lx-offrow" style="margin-top: 12px;"><div class="lx-lbl">Intensity</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">50.0</div></div><div class="lx-group"><div class="lx-ghead" style="margin-top: 10px;"><div class="lx-gchev"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.1 1.1L5 5.3L8.9 1.1" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-gtitle">Color</div></div><div class="lx-gbody"><div class="lx-row lx-in" style="margin-top: 7px;"><div class="lx-lbl">White Balance</div><div class="lx-wbdrop"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M0.9 13.9L1.6 11.1L7.9 4.8L10 6.9L3.7 13.2Z" stroke="#B0B0B0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M7.4 3.4L11.4 7.4" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11.8" cy="2.9" r="2.5" fill="#B0B0B0"></circle></svg></div></div><div class="lx-row lx-in" style="margin-top: 12px;"><div class="lx-lbl">Temperature</div><div class="lx-trk"><div class="lx-line lx-temp"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Tint</div><div class="lx-trk"><div class="lx-line lx-tint"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Saturation</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">100.0</div></div></div></div><div class="lx-group"><div class="lx-ghead" style="margin-top: 10px;"><div class="lx-gchev"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.1 1.1L5 5.3L8.9 1.1" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-gtitle">Light</div></div><div class="lx-gbody"><div class="lx-row lx-in" style="margin-top: 7px;"><div class="lx-lbl">Exposure</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Contrast</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Highlights</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Midtones</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Shadows</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Whites</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Blacks</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div></div></div></div></div><div class="lx-sec lx-closed" data-s="creative"><div class="lx-sechead"><div class="lx-chev"><svg width="6.5" height="10" viewBox="0 0 6.5 10"><path d="M1.1 1.1L5.3 5L1.1 8.9" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-sectitle">Creative</div><div class="lx-switch lx-on"><div class="lx-dot"></div></div><div class="lx-secline"></div></div><div class="lx-secbody"><div class="lx-frow" style="margin-top: 0px;"><div class="lx-lbl">Look</div><div class="lx-field" style="left: 67px;"><div class="lx-fieldtext">None</div><div class="lx-fieldarrow"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.3 1.3L5 5L8.7 1.3" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-look"><div class="lx-lookpic"><img alt="" class="lx-lookimg" style="display: none;"><div class="lx-lookname"></div><div class="lx-lookarrow"><svg width="20" height="30" viewBox="0 0 20 30"><path d="M14 5L4.6 15L14 25" stroke="#656565" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-lookarrow"><svg width="20" height="30" viewBox="0 0 20 30"><path d="M6 5L15.4 15L6 25" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-row" style="margin-top: 0px;"><div class="lx-lbl">Intensity</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">100.0</div></div><div class="lx-group"><div class="lx-ghead" style="margin-top: 10px;"><div class="lx-gchev"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.1 1.1L5 5.3L8.9 1.1" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-gtitle">Adjustments</div></div><div class="lx-gbody"><div class="lx-row lx-in" style="margin-top: 7px;"><div class="lx-lbl">Faded Film</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(0% + -3.5px);"></div><div class="lx-knob" style="left: calc(0% + 0.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Sharpen</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Vibrance</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Saturation</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">100.0</div></div><div class="lx-tintwheels"><img alt="" class="lx-ring" src="../images/lc-wheel.png" style="top: 15px; width: 95px; height: 95px;"><img alt="" class="lx-ring" src="../images/lc-wheel.png" style="top: 15px; width: 95px; height: 95px;"><div class="lx-wlabel">Shadow Tint</div><div class="lx-wlabel">Highlight Tint</div><div class="lx-wpad" style="top: 15px; width: 95px; height: 95px;"><img alt="" class="lx-ring" src="../images/lc-wheel-full.png" style="display: none; height: 95px; top: 0px; left: 0px; width: 95px;"><div class="lx-wline lx-wh" style="display: none; height: 1px; top: 47px; left: 0px; width: 95px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wline lx-wv" style="display: none; height: 95px; top: 0px; left: 47px; width: 1px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wcross" style="top: 41px; display: none; left: 41px;"><svg width="13" height="13" viewBox="0 0 13 13"><path d="M6.5 1.2V11.8M1.2 6.5H11.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div><div class="lx-wpad" style="top: 15px; width: 95px; height: 95px;"><img alt="" class="lx-ring" src="../images/lc-wheel-full.png" style="display: none; height: 95px; top: 0px; left: 0px; width: 95px;"><div class="lx-wline lx-wh" style="display: none; height: 1px; top: 47px; left: 0px; width: 95px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wline lx-wv" style="display: none; height: 95px; top: 0px; left: 47px; width: 1px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wcross" style="top: 41px; display: none; left: 41px;"><svg width="13" height="13" viewBox="0 0 13 13"><path d="M6.5 1.2V11.8M1.2 6.5H11.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-row lx-in"><div class="lx-lbl">Tint Balance</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div></div></div></div></div><div class="lx-sec lx-closed" data-s="curves"><div class="lx-sechead"><div class="lx-chev"><svg width="6.5" height="10" viewBox="0 0 6.5 10"><path d="M1.1 1.1L5.3 5L1.1 8.9" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-sectitle">Curves</div><div class="lx-switch lx-on"><div class="lx-dot"></div></div><div class="lx-secline"></div></div><div class="lx-secbody"><div class="lx-group"><div class="lx-ghead" style="margin-top: 7px;"><div class="lx-gchev"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.1 1.1L5 5.3L8.9 1.1" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-gtitle">RGB Curves</div></div><div class="lx-gbody"><div class="lx-rgbcurve"><div class="lx-check" style="top: 13px; height: 12px; right: 51px; width: 12px;"><svg width="12" height="12" viewBox="0 0 12 12"><rect width="12" height="12" rx="2" fill="#B0B0B0"></rect><path d="M2.8 6.3L5 8.5L9.2 3.5" stroke="#141414" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-chdots" style="left: calc(50% - 41px);"><svg width="116" height="20" viewBox="0 0 116 20"><circle cx="10" cy="10" r="9" fill="none" stroke="#4096F3" stroke-width="2"></circle><circle cx="10" cy="10" r="8" fill="#EDEEEF"></circle><circle cx="42" cy="10" r="8" fill="#760000"></circle><circle cx="74" cy="10" r="8" fill="#007600"></circle><circle cx="106" cy="10" r="8" fill="#00009C"></circle></svg></div><div class="lx-graph" style="width: calc(100% - 98px);"><svg width="100%" height="100%" viewBox="0 0 546 244" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><rect x="0" y="0" width="546" height="244" fill="#000000"></rect><rect x="137" y="0" width="1" height="244" fill="#1A1A1A"></rect><rect x="0" y="61" width="546" height="1" fill="#1A1A1A"></rect><rect x="273.5" y="0" width="1" height="244" fill="#1A1A1A"></rect><rect x="0" y="122" width="546" height="1" fill="#1A1A1A"></rect><rect x="410" y="0" width="1" height="244" fill="#1A1A1A"></rect><rect x="0" y="183" width="546" height="1" fill="#1A1A1A"></rect><path d="M0.00 244.00L2.00 243.11L4.00 242.21L6.00 241.32L8.00 240.42L10.00 239.53L12.00 238.64L14.00 237.74L16.00 236.85L18.00 235.96L20.00 235.06L22.00 234.17L24.00 233.27L26.00 232.38L28.00 231.49L30.00 230.59L32.00 229.70L34.00 228.81L36.00 227.91L38.00 227.02L40.00 226.12L42.00 225.23L44.00 224.34L46.00 223.44L48.00 222.55L50.00 221.66L52.00 220.76L54.00 219.87L56.00 218.97L58.00 218.08L60.00 217.19L62.00 216.29L64.00 215.40L66.00 214.51L68.00 213.61L70.00 212.72L72.00 211.82L74.00 210.93L76.00 210.04L78.00 209.14L80.00 208.25L82.00 207.36L84.00 206.46L86.00 205.57L88.00 204.67L90.00 203.78L92.00 202.89L94.00 201.99L96.00 201.10L98.00 200.21L100.00 199.31L102.00 198.42L104.00 197.52L106.00 196.63L108.00 195.74L110.00 194.84L112.00 193.95L114.00 193.05L116.00 192.16L118.00 191.27L120.00 190.37L122.00 189.48L124.00 188.59L126.00 187.69L128.00 186.80L130.00 185.90L132.00 185.01L134.00 184.12L136.00 183.22L138.00 182.33L140.00 181.44L142.00 180.54L144.00 179.65L146.00 178.75L148.00 177.86L150.00 176.97L152.00 176.07L154.00 175.18L156.00 174.29L158.00 173.39L160.00 172.50L162.00 171.60L164.00 170.71L166.00 169.82L168.00 168.92L170.00 168.03L172.00 167.14L174.00 166.24L176.00 165.35L178.00 164.45L180.00 163.56L182.00 162.67L184.00 161.77L186.00 160.88L188.00 159.99L190.00 159.09L192.00 158.20L194.00 157.30L196.00 156.41L198.00 155.52L200.00 154.62L202.00 153.73L204.00 152.84L206.00 151.94L208.00 151.05L210.00 150.15L212.00 149.26L214.00 148.37L216.00 147.47L218.00 146.58L220.00 145.68L222.00 144.79L224.00 143.90L226.00 143.00L228.00 142.11L230.00 141.22L232.00 140.32L234.00 139.43L236.00 138.53L238.00 137.64L240.00 136.75L242.00 135.85L244.00 134.96L246.00 134.07L248.00 133.17L250.00 132.28L252.00 131.38L254.00 130.49L256.00 129.60L258.00 128.70L260.00 127.81L262.00 126.92L264.00 126.02L266.00 125.13L268.00 124.23L270.00 123.34L272.00 122.45L274.00 121.55L276.00 120.66L278.00 119.77L280.00 118.87L282.00 117.98L284.00 117.08L286.00 116.19L288.00 115.30L290.00 114.40L292.00 113.51L294.00 112.62L296.00 111.72L298.00 110.83L300.00 109.93L302.00 109.04L304.00 108.15L306.00 107.25L308.00 106.36L310.00 105.47L312.00 104.57L314.00 103.68L316.00 102.78L318.00 101.89L320.00 101.00L322.00 100.10L324.00 99.21L326.00 98.32L328.00 97.42L330.00 96.53L332.00 95.63L334.00 94.74L336.00 93.85L338.00 92.95L340.00 92.06L342.00 91.16L344.00 90.27L346.00 89.38L348.00 88.48L350.00 87.59L352.00 86.70L354.00 85.80L356.00 84.91L358.00 84.01L360.00 83.12L362.00 82.23L364.00 81.33L366.00 80.44L368.00 79.55L370.00 78.65L372.00 77.76L374.00 76.86L376.00 75.97L378.00 75.08L380.00 74.18L382.00 73.29L384.00 72.40L386.00 71.50L388.00 70.61L390.00 69.71L392.00 68.82L394.00 67.93L396.00 67.03L398.00 66.14L400.00 65.25L402.00 64.35L404.00 63.46L406.00 62.56L408.00 61.67L410.00 60.78L412.00 59.88L414.00 58.99L416.00 58.10L418.00 57.20L420.00 56.31L422.00 55.41L424.00 54.52L426.00 53.63L428.00 52.73L430.00 51.84L432.00 50.95L434.00 50.05L436.00 49.16L438.00 48.26L440.00 47.37L442.00 46.48L444.00 45.58L446.00 44.69L448.00 43.79L450.00 42.90L452.00 42.01L454.00 41.11L456.00 40.22L458.00 39.33L460.00 38.43L462.00 37.54L464.00 36.64L466.00 35.75L468.00 34.86L470.00 33.96L472.00 33.07L474.00 32.18L476.00 31.28L478.00 30.39L480.00 29.49L482.00 28.60L484.00 27.71L486.00 26.81L488.00 25.92L490.00 25.03L492.00 24.13L494.00 23.24L496.00 22.34L498.00 21.45L500.00 20.56L502.00 19.66L504.00 18.77L506.00 17.88L508.00 16.98L510.00 16.09L512.00 15.19L514.00 14.30L516.00 13.41L518.00 12.51L520.00 11.62L522.00 10.73L524.00 9.83L526.00 8.94L528.00 8.04L530.00 7.15L532.00 6.26L534.00 5.36L536.00 4.47L538.00 3.58L540.00 2.68L542.00 1.79L544.00 0.89L546.00 0.00" stroke="#F0F0F0" stroke-width="2" stroke-linejoin="round" fill="none"></path><rect x="0.00" y="240.00" width="4" height="4" fill="#F0F0F0"></rect><rect x="542.00" y="0.00" width="4" height="4" fill="#F0F0F0"></rect></svg></div></div></div></div><div class="lx-group"><div class="lx-ghead" style="margin-top: 12px;"><div class="lx-gchev"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.1 1.1L5 5.3L8.9 1.1" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-gtitle">Hue Saturation Curves</div></div><div class="lx-gbody"><div class="lx-huecurve" style="height: calc(7.5vw + 222.85px);"><div class="lx-hlabel">Hue vs Sat</div><div class="lx-hdrop"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M0.9 13.9L1.6 11.1L7.9 4.8L10 6.9L3.7 13.2Z" stroke="#B0B0B0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M7.4 3.4L11.4 7.4" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11.8" cy="2.9" r="2.5" fill="#B0B0B0"></circle></svg></div><div class="lx-check" style="top: 13px; height: 12px; right: 51px; width: 12px;"><svg width="12" height="12" viewBox="0 0 12 12"><rect width="12" height="12" rx="2" fill="#B0B0B0"></rect><path d="M2.8 6.3L5 8.5L9.2 3.5" stroke="#141414" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-graph" style="height: calc(7.5vw + 169.85px); width: calc(100% - 98px);"><div class="lx-hgrid"><svg width="100%" height="100%" viewBox="0 0 546 218" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><rect x="0" y="0" width="546" height="218" fill="#000000"></rect><rect x="0" y="27.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="54.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="82" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="109" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="136.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="163.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="191" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="0" width="1" height="218" fill="#333333"></rect><rect x="45.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="91" y="0" width="1" height="218" fill="#333333"></rect><rect x="136.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="182" y="0" width="1" height="218" fill="#333333"></rect><rect x="227.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="273" y="0" width="1" height="218" fill="#333333"></rect><rect x="318.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="364" y="0" width="1" height="218" fill="#333333"></rect><rect x="409.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="455" y="0" width="1" height="218" fill="#333333"></rect><rect x="500.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="0" y="0" width="546" height="1" fill="#333333"></rect><rect x="0" y="217" width="546" height="1" fill="#333333"></rect></svg></div><img alt="" class="lx-hline" src="../images/lc-hue.png" style="width: 100%; top: calc(50% - 1px);"><div class="lx-hgrid"></div></div><div class="lx-hbar" style="width: calc(50% - 51px); top: calc(7.5vw + 214.85px);"></div></div><div class="lx-huecurve" style="height: calc(7.5vw + 222.85px);"><div class="lx-hlabel">Hue vs Hue</div><div class="lx-hdrop"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M0.9 13.9L1.6 11.1L7.9 4.8L10 6.9L3.7 13.2Z" stroke="#B0B0B0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M7.4 3.4L11.4 7.4" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11.8" cy="2.9" r="2.5" fill="#B0B0B0"></circle></svg></div><div class="lx-check" style="top: 13px; height: 12px; right: 51px; width: 12px;"><svg width="12" height="12" viewBox="0 0 12 12"><rect width="12" height="12" rx="2" fill="#B0B0B0"></rect><path d="M2.8 6.3L5 8.5L9.2 3.5" stroke="#141414" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-graph" style="height: calc(7.5vw + 169.85px); width: calc(100% - 98px);"><div class="lx-hgrid"><svg width="100%" height="100%" viewBox="0 0 546 218" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><rect x="0" y="0" width="546" height="218" fill="#000000"></rect><rect x="0" y="27.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="54.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="82" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="109" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="136.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="163.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="191" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="0" width="1" height="218" fill="#333333"></rect><rect x="45.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="91" y="0" width="1" height="218" fill="#333333"></rect><rect x="136.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="182" y="0" width="1" height="218" fill="#333333"></rect><rect x="227.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="273" y="0" width="1" height="218" fill="#333333"></rect><rect x="318.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="364" y="0" width="1" height="218" fill="#333333"></rect><rect x="409.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="455" y="0" width="1" height="218" fill="#333333"></rect><rect x="500.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="0" y="0" width="546" height="1" fill="#333333"></rect><rect x="0" y="217" width="546" height="1" fill="#333333"></rect></svg></div><img alt="" class="lx-hline" src="../images/lc-hue.png" style="width: 100%; top: calc(50% - 1px);"><div class="lx-hgrid"></div></div><div class="lx-hbar" style="width: calc(50% - 51px); top: calc(7.5vw + 214.85px);"></div></div><div class="lx-huecurve" style="height: calc(7.5vw + 222.85px);"><div class="lx-hlabel">Hue vs Luma</div><div class="lx-hdrop"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M0.9 13.9L1.6 11.1L7.9 4.8L10 6.9L3.7 13.2Z" stroke="#B0B0B0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M7.4 3.4L11.4 7.4" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11.8" cy="2.9" r="2.5" fill="#B0B0B0"></circle></svg></div><div class="lx-check" style="top: 13px; height: 12px; right: 51px; width: 12px;"><svg width="12" height="12" viewBox="0 0 12 12"><rect width="12" height="12" rx="2" fill="#B0B0B0"></rect><path d="M2.8 6.3L5 8.5L9.2 3.5" stroke="#141414" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-graph" style="height: calc(7.5vw + 169.85px); width: calc(100% - 98px);"><div class="lx-hgrid"><svg width="100%" height="100%" viewBox="0 0 546 218" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><rect x="0" y="0" width="546" height="218" fill="#000000"></rect><rect x="0" y="27.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="54.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="82" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="109" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="136.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="163.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="191" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="0" width="1" height="218" fill="#333333"></rect><rect x="45.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="91" y="0" width="1" height="218" fill="#333333"></rect><rect x="136.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="182" y="0" width="1" height="218" fill="#333333"></rect><rect x="227.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="273" y="0" width="1" height="218" fill="#333333"></rect><rect x="318.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="364" y="0" width="1" height="218" fill="#333333"></rect><rect x="409.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="455" y="0" width="1" height="218" fill="#333333"></rect><rect x="500.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="0" y="0" width="546" height="1" fill="#333333"></rect><rect x="0" y="217" width="546" height="1" fill="#333333"></rect></svg></div><img alt="" class="lx-hline" src="../images/lc-hue.png" style="width: 100%; top: calc(50% - 1px);"><div class="lx-hgrid"></div></div><div class="lx-hbar" style="width: calc(50% - 51px); top: calc(7.5vw + 214.85px);"></div></div><div class="lx-huecurve" style="height: calc(7.5vw + 222.85px);"><div class="lx-hlabel">Luma vs Sat</div><div class="lx-hdrop"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M0.9 13.9L1.6 11.1L7.9 4.8L10 6.9L3.7 13.2Z" stroke="#B0B0B0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M7.4 3.4L11.4 7.4" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11.8" cy="2.9" r="2.5" fill="#B0B0B0"></circle></svg></div><div class="lx-check" style="top: 13px; height: 12px; right: 51px; width: 12px;"><svg width="12" height="12" viewBox="0 0 12 12"><rect width="12" height="12" rx="2" fill="#B0B0B0"></rect><path d="M2.8 6.3L5 8.5L9.2 3.5" stroke="#141414" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-graph" style="height: calc(7.5vw + 169.85px); width: calc(100% - 98px);"><div class="lx-hgrid"><svg width="100%" height="100%" viewBox="0 0 546 218" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><rect x="0" y="0" width="546" height="218" fill="#000000"></rect><rect x="0" y="27.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="54.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="82" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="109" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="136.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="163.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="191" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="0" width="1" height="218" fill="#333333"></rect><rect x="45.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="91" y="0" width="1" height="218" fill="#333333"></rect><rect x="136.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="182" y="0" width="1" height="218" fill="#333333"></rect><rect x="227.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="273" y="0" width="1" height="218" fill="#333333"></rect><rect x="318.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="364" y="0" width="1" height="218" fill="#333333"></rect><rect x="409.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="455" y="0" width="1" height="218" fill="#333333"></rect><rect x="500.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="0" y="0" width="546" height="1" fill="#333333"></rect><rect x="0" y="217" width="546" height="1" fill="#333333"></rect></svg></div><div class="lx-hline lx-plain" style="width: 100%; top: calc(50% - 1px);"></div><div class="lx-hgrid"></div></div></div><div class="lx-huecurve" style="height: calc(7.5vw + 222.85px); margin-bottom: 3px;"><div class="lx-hlabel">Sat vs Sat</div><div class="lx-hdrop"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M0.9 13.9L1.6 11.1L7.9 4.8L10 6.9L3.7 13.2Z" stroke="#B0B0B0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M7.4 3.4L11.4 7.4" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11.8" cy="2.9" r="2.5" fill="#B0B0B0"></circle></svg></div><div class="lx-check" style="top: 13px; height: 12px; right: 51px; width: 12px;"><svg width="12" height="12" viewBox="0 0 12 12"><rect width="12" height="12" rx="2" fill="#B0B0B0"></rect><path d="M2.8 6.3L5 8.5L9.2 3.5" stroke="#141414" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-graph" style="height: calc(7.5vw + 169.85px); width: calc(100% - 98px);"><div class="lx-hgrid"><svg width="100%" height="100%" viewBox="0 0 546 218" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><rect x="0" y="0" width="546" height="218" fill="#000000"></rect><rect x="0" y="27.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="54.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="82" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="109" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="136.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="163.5" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="191" width="546" height="1" fill="#1A1A1A"></rect><rect x="0" y="0" width="1" height="218" fill="#333333"></rect><rect x="45.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="91" y="0" width="1" height="218" fill="#333333"></rect><rect x="136.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="182" y="0" width="1" height="218" fill="#333333"></rect><rect x="227.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="273" y="0" width="1" height="218" fill="#333333"></rect><rect x="318.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="364" y="0" width="1" height="218" fill="#333333"></rect><rect x="409.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="455" y="0" width="1" height="218" fill="#333333"></rect><rect x="500.5" y="0" width="1" height="218" fill="#1A1A1A"></rect><rect x="0" y="0" width="546" height="1" fill="#333333"></rect><rect x="0" y="217" width="546" height="1" fill="#333333"></rect></svg></div><div class="lx-hline lx-plain" style="width: 100%; top: calc(50% - 1px);"></div><div class="lx-hgrid"></div></div></div></div></div></div></div><div class="lx-sec lx-closed" data-s="wheels"><div class="lx-sechead"><div class="lx-chev"><svg width="6.5" height="10" viewBox="0 0 6.5 10"><path d="M1.1 1.1L5.3 5L1.1 8.9" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-sectitle">Color Wheels &amp; Match</div><div class="lx-switch lx-on"><div class="lx-dot"></div></div><div class="lx-secline"></div></div><div class="lx-secbody"><div class="lx-match" style="margin-top: 0px;"><div class="lx-mlabel" style="left: 31px; top: 1px;">Color Match</div><div class="lx-btn lx-txt lx-lit" style="top: 0px; right: 35px; width: 105px;">Comparison View</div><div class="lx-check" style="width: 12px; left: 31px; top: 47px; height: 12px;"><svg width="12" height="12" viewBox="0 0 12 12"><rect width="12" height="12" rx="2" fill="#B0B0B0"></rect><path d="M2.8 6.3L5 8.5L9.2 3.5" stroke="#141414" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-mlabel" style="left: 51.5px; top: 41px;">Face Detection</div><div class="lx-btn lx-txt" style="top: 37px; right: 35px; width: 80px;">Apply Match</div><div class="lx-mlabel" style="left: 31px; top: 74px;">Layout</div><div class="lx-btn lx-txt lx-lay lx-lit" style="top: 74px; right: 95px; width: 26px;"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0.5" y="0.5" width="8" height="11" fill="none" stroke="#B0B0B0"></rect><rect x="9.5" y="0.5" width="8" height="11" fill="none" stroke="#B0B0B0"></rect></svg></div><div class="lx-btn lx-txt lx-lay lx-lit" style="top: 74px; right: 65px; width: 26px;"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0.5" y="0.5" width="17" height="11" fill="none" stroke="#B0B0B0"></rect><rect x="0.5" y="0.5" width="8.5" height="11" fill="#B0B0B0"></rect></svg></div><div class="lx-btn lx-txt lx-lay lx-lit lx-kept" style="top: 74px; right: 35px; width: 26px;"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0.5" y="0.5" width="17" height="11" fill="none" stroke="#B0B0B0"></rect><rect x="0.5" y="0.5" width="17" height="5.5" fill="#B0B0B0"></rect></svg></div></div><div class="lx-wheels3"><div class="lx-wheel" style="width: 173px; left: calc(50% - 271px); top: 88px; height: 158px;"><div class="lx-wbar" style="height: 158px;"></div><div class="lx-wtag" style="top: 75px;"><svg width="10" height="8" viewBox="0 0 10 8"><polygon points="0,0 7.4,0 9.8,4 7.4,8 0,8" fill="#B3B3B3"></polygon></svg></div><img alt="" class="lx-ring" src="../images/lc-wheel.png" style="width: 158px; left: 15px; top: 0px; height: 158px;"><div class="lx-wlev" style="height: 158px;"></div><div class="lx-wpad" style="width: 158px; left: 15px; top: 0px; height: 158px;"><img alt="" class="lx-ring" src="../images/lc-wheel-full.png" style="display: none; height: 158px; top: 0px; left: 0px; width: 158px;"><div class="lx-wline lx-wh" style="display: none; height: 1px; top: 78.5px; left: 0px; width: 158px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wline lx-wv" style="display: none; height: 158px; top: 0px; left: 78.5px; width: 1px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wcross" style="top: 72.5px; display: none; left: 72.5px;"><svg width="13" height="13" viewBox="0 0 13 13"><path d="M6.5 1.2V11.8M1.2 6.5H11.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-wlabel" style="left: calc(50% - 237px); top: 243px;">Shadows</div><div class="lx-wheel" style="width: 173px; left: calc(50% - 85px); top: 44px; height: 158px;"><div class="lx-wbar" style="height: 158px;"></div><div class="lx-wtag" style="top: 75px;"><svg width="10" height="8" viewBox="0 0 10 8"><polygon points="0,0 7.4,0 9.8,4 7.4,8 0,8" fill="#B3B3B3"></polygon></svg></div><img alt="" class="lx-ring" src="../images/lc-wheel.png" style="width: 158px; left: 15px; top: 0px; height: 158px;"><div class="lx-wlev" style="height: 158px;"></div><div class="lx-wpad" style="width: 158px; left: 15px; top: 0px; height: 158px;"><img alt="" class="lx-ring" src="../images/lc-wheel-full.png" style="display: none; height: 158px; top: 0px; left: 0px; width: 158px;"><div class="lx-wline lx-wh" style="display: none; height: 1px; top: 78.5px; left: 0px; width: 158px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wline lx-wv" style="display: none; height: 158px; top: 0px; left: 78.5px; width: 1px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wcross" style="top: 72.5px; display: none; left: 72.5px;"><svg width="13" height="13" viewBox="0 0 13 13"><path d="M6.5 1.2V11.8M1.2 6.5H11.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-wlabel" style="left: calc(50% - 51px); top: 199px;">Midtones</div><div class="lx-wheel" style="width: 173px; left: calc(50% + 101px); top: 88px; height: 158px;"><div class="lx-wbar" style="height: 158px;"></div><div class="lx-wtag" style="top: 75px;"><svg width="10" height="8" viewBox="0 0 10 8"><polygon points="0,0 7.4,0 9.8,4 7.4,8 0,8" fill="#B3B3B3"></polygon></svg></div><img alt="" class="lx-ring" src="../images/lc-wheel.png" style="width: 158px; left: 15px; top: 0px; height: 158px;"><div class="lx-wlev" style="height: 158px;"></div><div class="lx-wpad" style="width: 158px; left: 15px; top: 0px; height: 158px;"><img alt="" class="lx-ring" src="../images/lc-wheel-full.png" style="display: none; height: 158px; top: 0px; left: 0px; width: 158px;"><div class="lx-wline lx-wh" style="display: none; height: 1px; top: 78.5px; left: 0px; width: 158px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wline lx-wv" style="display: none; height: 158px; top: 0px; left: 78.5px; width: 1px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wcross" style="top: 72.5px; display: none; left: 72.5px;"><svg width="13" height="13" viewBox="0 0 13 13"><path d="M6.5 1.2V11.8M1.2 6.5H11.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-wlabel" style="left: calc(50% + 135px); top: 243px;">Highlights</div><div class="lx-wheelscover" style="display: none;"></div><div class="lx-wheelsnote" style="display: none;">Wheels are keyframed: adjust them in Effect Controls.</div></div></div></div><div class="lx-sec lx-closed" data-s="hsl"><div class="lx-sechead"><div class="lx-chev"><svg width="6.5" height="10" viewBox="0 0 6.5 10"><path d="M1.1 1.1L5.3 5L1.1 8.9" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-sectitle">HSL Secondary</div><div class="lx-switch lx-on"><div class="lx-dot"></div></div><div class="lx-secline"></div></div><div class="lx-secbody"><div class="lx-group"><div class="lx-ghead" style="margin-top: 7px;"><div class="lx-gchev"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.1 1.1L5 5.3L8.9 1.1" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-gtitle">Key</div></div><div class="lx-gbody"><div class="lx-row lx-in" style="margin-top: 7px;"><div class="lx-lbl">Set color</div><div class="lx-hsldrop lx-d1"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M0.9 13.9L1.6 11.1L7.9 4.8L10 6.9L3.7 13.2Z" stroke="#B0B0B0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M7.4 3.4L11.4 7.4" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11.8" cy="2.9" r="2.5" fill="#B0B0B0"></circle></svg></div><div class="lx-hsldrop lx-d2"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M0.9 13.9L1.6 11.1L7.9 4.8L10 6.9L3.7 13.2Z" stroke="#B0B0B0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M7.4 3.4L11.4 7.4" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11.8" cy="2.9" r="2.5" fill="#B0B0B0"></circle><path d="M9.2 11.8H14.2M11.7 9.3V14.3" stroke="#B0B0B0" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-hsldrop lx-d3"><svg width="15" height="15" viewBox="0 0 15 15"><path d="M0.9 13.9L1.6 11.1L7.9 4.8L10 6.9L3.7 13.2Z" stroke="#B0B0B0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><path d="M7.4 3.4L11.4 7.4" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11.8" cy="2.9" r="2.5" fill="#B0B0B0"></circle><path d="M9.2 11.8H14.2" stroke="#B0B0B0" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div><div class="lx-hslkey"><div class="lx-hsldot" style="left: calc(19.279% + 36.843px);"><div class="lx-hsldotfill" style="background-color: #800000;"></div></div><div class="lx-hsldot" style="left: calc(29.5977% + 27.891px);"><div class="lx-hsldotfill" style="background-color: #808000;"></div></div><div class="lx-hsldot" style="left: calc(39.9163% + 18.439px);"><div class="lx-hsldotfill" style="background-color: #008000;"></div></div><div class="lx-hsldot" style="left: calc(50.235% + 8.987px);"><div class="lx-hsldotfill" style="background-color: #008080;"></div></div><div class="lx-hsldot" style="left: calc(60.5537% - 0.466px);"><div class="lx-hsldotfill" style="background-color: #0000FF;"></div></div><div class="lx-hsldot" style="left: calc(70.8723% - 9.418px);"><div class="lx-hsldotfill" style="background-color: #800080;"></div></div><div class="lx-hsldot" style="left: calc(81.191% - 18.87px);"><div class="lx-hsldotfill" style="background-color: #BAB4B8;"></div></div><div class="lx-hsllabel" style="top: 44px;">H</div><img alt="" class="lx-hslstrip" src="../images/lc-hsl-h.png" style="width: calc(100% - 188px); top: 67px;"><div class="lx-hslband" style="width: calc(100% - 188px); top: 48px;"><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="10,0 0,10 10,10" fill="#636363"></polygon></svg></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="0,0 10,10 0,10" fill="#636363"></polygon></svg></div><div class="lx-hslsolid" style="display: none;"></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="10,0 0,10 10,10" fill="#636363"></polygon></svg></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="0,0 10,10 0,10" fill="#636363"></polygon></svg></div><div class="lx-hslsolid" style="display: none;"></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="10,0 0,10 10,10" fill="#636363"></polygon></svg></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="0,0 10,10 0,10" fill="#636363"></polygon></svg></div><div class="lx-hslsolid" style="display: none;"></div><div class="lx-hsloff" style="display: none;"></div><div class="lx-hslmid" style="left: calc(50% - 0.5px); background-color: #FFFFFF; display: none;"></div></div><div class="lx-hsltri" style="left: calc(50% + 8.5px); top: 40px;"><svg width="17" height="9" viewBox="0 0 17 9"><polygon points="0,0 17,0 8.5,9" fill="#636363"></polygon></svg></div><div class="lx-hslstem" style="left: calc(50% + 16.5px); top: 48px;"></div><div class="lx-hsltri" style="left: calc(50% + 8.5px); top: 63px;"><svg width="17" height="9" viewBox="0 0 17 9"><polygon points="0,9 17,9 8.5,0" fill="#636363"></polygon></svg></div><div class="lx-hslzone" style="width: calc(100% - 168px); top: 36px;"></div><div class="lx-check" style="top: 49px; height: 14px; right: 43px; width: 14px;"><svg width="14" height="14" viewBox="0 0 14 14"><rect width="14" height="14" fill="#B0B0B0"></rect><path d="M3 7.7L5.7 10.4L11 3.7" stroke="#141414" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-hsllabel" style="top: 90px;">S</div><div class="lx-hslstrip" style="width: calc(100% - 188px); top: 113px; background-image: linear-gradient(to right,rgb(128,128,128) 0%,rgb(120,136,136) 6.25%,rgb(112,144,144) 12.5%,rgb(104,152,152) 18.75%,rgb(96,160,160) 25%,rgb(88,168,168) 31.25%,rgb(80,176,176) 37.5%,rgb(72,184,184) 43.75%,rgb(64,192,192) 50%,rgb(56,199,199) 56.25%,rgb(48,207,207) 62.5%,rgb(40,215,215) 68.75%,rgb(32,223,223) 75%,rgb(24,231,231) 81.25%,rgb(16,239,239) 87.5%,rgb(8,247,247) 93.75%,rgb(0,255,255) 100%);"></div><div class="lx-hslband" style="width: calc(100% - 188px); top: 94px;"><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="10,0 0,10 10,10" fill="#636363"></polygon></svg></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="0,0 10,10 0,10" fill="#636363"></polygon></svg></div><div class="lx-hslsolid" style="display: none;"></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="10,0 0,10 10,10" fill="#636363"></polygon></svg></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="0,0 10,10 0,10" fill="#636363"></polygon></svg></div><div class="lx-hslsolid" style="display: none;"></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="10,0 0,10 10,10" fill="#636363"></polygon></svg></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="0,0 10,10 0,10" fill="#636363"></polygon></svg></div><div class="lx-hslsolid" style="display: none;"></div><div class="lx-hsloff" style="display: none;"></div><div class="lx-hslmid" style="left: calc(50% - 0.5px); background-color: #FFFFFF; display: none;"></div></div><div class="lx-hsltri" style="left: calc(50% + 8.5px); top: 86px;"><svg width="17" height="9" viewBox="0 0 17 9"><polygon points="0,0 17,0 8.5,9" fill="#636363"></polygon></svg></div><div class="lx-hslstem" style="left: calc(50% + 16.5px); top: 94px;"></div><div class="lx-hsltri" style="left: calc(50% + 8.5px); top: 109px;"><svg width="17" height="9" viewBox="0 0 17 9"><polygon points="0,9 17,9 8.5,0" fill="#636363"></polygon></svg></div><div class="lx-hslzone" style="width: calc(100% - 168px); top: 82px;"></div><div class="lx-check" style="top: 95px; height: 14px; right: 43px; width: 14px;"><svg width="14" height="14" viewBox="0 0 14 14"><rect width="14" height="14" fill="#B0B0B0"></rect><path d="M3 7.7L5.7 10.4L11 3.7" stroke="#141414" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-hsllabel" style="top: 136px;">L</div><div class="lx-hslstrip" style="width: calc(100% - 188px); top: 159px; background-image: linear-gradient(to right,rgb(0,0,0) 0%,rgb(0,32,32) 6.25%,rgb(0,64,64) 12.5%,rgb(0,96,96) 18.75%,rgb(0,128,128) 25%,rgb(0,159,159) 31.25%,rgb(0,191,191) 37.5%,rgb(0,223,223) 43.75%,rgb(0,255,255) 50%,rgb(32,255,255) 56.25%,rgb(64,255,255) 62.5%,rgb(96,255,255) 68.75%,rgb(128,255,255) 75%,rgb(159,255,255) 81.25%,rgb(191,255,255) 87.5%,rgb(223,255,255) 93.75%,rgb(255,255,255) 100%);"></div><div class="lx-hslband" style="width: calc(100% - 188px); top: 140px;"><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="10,0 0,10 10,10" fill="#636363"></polygon></svg></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="0,0 10,10 0,10" fill="#636363"></polygon></svg></div><div class="lx-hslsolid" style="display: none;"></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="10,0 0,10 10,10" fill="#636363"></polygon></svg></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="0,0 10,10 0,10" fill="#636363"></polygon></svg></div><div class="lx-hslsolid" style="display: none;"></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="10,0 0,10 10,10" fill="#636363"></polygon></svg></div><div class="lx-hslslope" style="display: none;"><svg width="100%" height="100%" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:100%;height:100%"><polygon points="0,0 10,10 0,10" fill="#636363"></polygon></svg></div><div class="lx-hslsolid" style="display: none;"></div><div class="lx-hsloff" style="display: none;"></div><div class="lx-hslmid" style="left: calc(50% - 0.5px); background-color: #FFFFFF; display: none;"></div></div><div class="lx-hsltri" style="left: calc(50% + 8.5px); top: 132px;"><svg width="17" height="9" viewBox="0 0 17 9"><polygon points="0,0 17,0 8.5,9" fill="#636363"></polygon></svg></div><div class="lx-hslstem" style="left: calc(50% + 16.5px); top: 140px;"></div><div class="lx-hsltri" style="left: calc(50% + 8.5px); top: 155px;"><svg width="17" height="9" viewBox="0 0 17 9"><polygon points="0,9 17,9 8.5,0" fill="#636363"></polygon></svg></div><div class="lx-hslzone" style="width: calc(100% - 168px); top: 128px;"></div><div class="lx-check" style="top: 141px; height: 14px; right: 43px; width: 14px;"><svg width="14" height="14" viewBox="0 0 14 14"><rect width="14" height="14" fill="#B0B0B0"></rect><path d="M3 7.7L5.7 10.4L11 3.7" stroke="#141414" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-check" style="width: 12px; left: 51px; top: 196px; height: 12px;"><svg width="12" height="12" viewBox="0 0 12 12"><rect x="1" y="1" width="10" height="10" rx="1.5" fill="#0E0E0E" stroke="#B0B0B0" stroke-width="2"></rect></svg></div><div class="lx-field lx-hslfield" style="width: 140px; left: 69px;"><div class="lx-fieldtext">Color/Gray</div><div class="lx-fieldarrow"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.3 1.3L5 5L8.7 1.3" stroke="#B0B0B0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div><div class="lx-hslinvert" style="left: 220.5px;"><svg width="14.5" height="11.5" viewBox="0 0 14.5 11.5"><rect x="0" y="0" width="14.5" height="11.5" fill="#B0B0B0"></rect><polygon points="1.2,1.2 13.3,1.2 1.2,10.3" fill="#1D1D1D"></polygon><path d="M9.97 3.71A3.4 3.4 0 0 0 4.53 7.79Z" fill="#B0B0B0"></path><path d="M9.97 3.71A3.4 3.4 0 0 1 4.53 7.79Z" fill="#1D1D1D"></path></svg></div><div class="lx-btn lx-txt lx-lit" style="top: 190px; right: 90px; width: 45px;">Reset</div></div></div></div><div class="lx-group"><div class="lx-ghead" style="margin-top: 18px;"><div class="lx-gchev"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.1 1.1L5 5.3L8.9 1.1" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-gtitle">Refine</div></div><div class="lx-gbody"><div class="lx-row lx-in" style="margin-top: 7px;"><div class="lx-lbl">Denoise</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(0% + -3.5px);"></div><div class="lx-knob" style="left: calc(0% + 0.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Blur</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(0% + -3.5px);"></div><div class="lx-knob" style="left: calc(0% + 0.5px);"></div></div><div class="lx-val">0.0</div></div></div></div><div class="lx-group"><div class="lx-ghead" style="margin-top: 10px;"><div class="lx-gchev"><svg width="10" height="6.5" viewBox="0 0 10 6.5"><path d="M1.1 1.1L5 5.3L8.9 1.1" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-gtitle">Correction</div></div><div class="lx-gbody"><div class="lx-hslwheel" style="height: 271px;"><div class="lx-hslone" style="background-color: #4096F3;"></div><div class="lx-hslthree"><svg width="13" height="13" viewBox="0 0 13 13"><circle cx="6.5" cy="3.6" r="3.4" fill="#B3B3B3"></circle><circle cx="3.6" cy="9.3" r="3.4" fill="#D7D6D6"></circle><circle cx="9.4" cy="9.3" r="3.4" fill="#8F8F8F"></circle></svg></div><div class="lx-wheel" style="width: 231.5px; left: calc(50% - 103.5px); top: 43px; height: 216px;"><div class="lx-wbar" style="height: 216px;"></div><div class="lx-wtag" style="top: 104px;"><svg width="10" height="8" viewBox="0 0 10 8"><polygon points="0,0 7.4,0 9.8,4 7.4,8 0,8" fill="#B3B3B3"></polygon></svg></div><img alt="" class="lx-ring" src="../images/lc-wheel.png" style="width: 216px; left: 15.5px; top: 0px; height: 216px;"><div class="lx-wlev" style="height: 216px;"></div><div class="lx-wpad" style="width: 216px; left: 15.5px; top: 0px; height: 216px;"><img alt="" class="lx-ring" src="../images/lc-wheel-full.png" style="display: none; height: 216px; top: 0px; left: 0px; width: 216px;"><div class="lx-wline lx-wh" style="display: none; height: 1px; top: 107.5px; left: 0px; width: 216px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wline lx-wv" style="display: none; height: 216px; top: 0px; left: 107.5px; width: 1px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wcross" style="top: 101.5px; display: none; left: 101.5px;"><svg width="13" height="13" viewBox="0 0 13 13"><path d="M6.5 1.2V11.8M1.2 6.5H11.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-wheel" style="display: none; height: 158px; top: 87px; left: calc(50% - 259.5px); width: 173px;"><div class="lx-wbar" style="height: 158px;"></div><div class="lx-wtag" style="top: 75px;"><svg width="10" height="8" viewBox="0 0 10 8"><polygon points="0,0 7.4,0 9.8,4 7.4,8 0,8" fill="#B3B3B3"></polygon></svg></div><img alt="" class="lx-ring" src="../images/lc-wheel.png" style="width: 158px; left: 15px; top: 0px; height: 158px;"><div class="lx-wlev" style="height: 158px;"></div><div class="lx-wpad" style="width: 158px; left: 15px; top: 0px; height: 158px;"><img alt="" class="lx-ring" src="../images/lc-wheel-full.png" style="display: none; height: 158px; top: 0px; left: 0px; width: 158px;"><div class="lx-wline lx-wh" style="display: none; height: 1px; top: 78.5px; left: 0px; width: 158px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wline lx-wv" style="display: none; height: 158px; top: 0px; left: 78.5px; width: 1px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wcross" style="top: 72.5px; display: none; left: 72.5px;"><svg width="13" height="13" viewBox="0 0 13 13"><path d="M6.5 1.2V11.8M1.2 6.5H11.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-wlabel" style="top: 242px; display: none; left: calc(50% - 225.5px);">Shadows</div><div class="lx-wheel" style="display: none; height: 158px; top: 43px; left: calc(50% - 73.5px); width: 173px;"><div class="lx-wbar" style="height: 158px;"></div><div class="lx-wtag" style="top: 75px;"><svg width="10" height="8" viewBox="0 0 10 8"><polygon points="0,0 7.4,0 9.8,4 7.4,8 0,8" fill="#B3B3B3"></polygon></svg></div><img alt="" class="lx-ring" src="../images/lc-wheel.png" style="width: 158px; left: 15px; top: 0px; height: 158px;"><div class="lx-wlev" style="height: 158px;"></div><div class="lx-wpad" style="width: 158px; left: 15px; top: 0px; height: 158px;"><img alt="" class="lx-ring" src="../images/lc-wheel-full.png" style="display: none; height: 158px; top: 0px; left: 0px; width: 158px;"><div class="lx-wline lx-wh" style="display: none; height: 1px; top: 78.5px; left: 0px; width: 158px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wline lx-wv" style="display: none; height: 158px; top: 0px; left: 78.5px; width: 1px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wcross" style="top: 72.5px; display: none; left: 72.5px;"><svg width="13" height="13" viewBox="0 0 13 13"><path d="M6.5 1.2V11.8M1.2 6.5H11.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-wlabel" style="top: 198px; display: none; left: calc(50% - 39.5px);">Midtones</div><div class="lx-wheel" style="display: none; height: 158px; top: 87px; left: calc(50% + 112.5px); width: 173px;"><div class="lx-wbar" style="height: 158px;"></div><div class="lx-wtag" style="top: 75px;"><svg width="10" height="8" viewBox="0 0 10 8"><polygon points="0,0 7.4,0 9.8,4 7.4,8 0,8" fill="#B3B3B3"></polygon></svg></div><img alt="" class="lx-ring" src="../images/lc-wheel.png" style="width: 158px; left: 15px; top: 0px; height: 158px;"><div class="lx-wlev" style="height: 158px;"></div><div class="lx-wpad" style="width: 158px; left: 15px; top: 0px; height: 158px;"><img alt="" class="lx-ring" src="../images/lc-wheel-full.png" style="display: none; height: 158px; top: 0px; left: 0px; width: 158px;"><div class="lx-wline lx-wh" style="display: none; height: 1px; top: 78.5px; left: 0px; width: 158px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wline lx-wv" style="display: none; height: 158px; top: 0px; left: 78.5px; width: 1px;"><div class="lx-wend lx-a"></div><div class="lx-wend lx-b"></div></div><div class="lx-wcross" style="top: 72.5px; display: none; left: 72.5px;"><svg width="13" height="13" viewBox="0 0 13 13"><path d="M6.5 1.2V11.8M1.2 6.5H11.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div></div></div><div class="lx-wlabel" style="top: 242px; display: none; left: calc(50% + 146.5px);">Highlights</div></div><div class="lx-row lx-in"><div class="lx-lbl">Temperature</div><div class="lx-trk"><div class="lx-line lx-temp"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Tint</div><div class="lx-trk"><div class="lx-line lx-tint"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Contrast</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Sharpen</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row lx-in"><div class="lx-lbl">Saturation</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">100.0</div></div></div></div></div></div><div class="lx-sec lx-closed" data-s="vig"><div class="lx-sechead"><div class="lx-chev"><svg width="6.5" height="10" viewBox="0 0 6.5 10"><path d="M1.1 1.1L5.3 5L1.1 8.9" stroke="#B0B0B0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></div><div class="lx-sectitle">Vignette</div><div class="lx-switch lx-on"><div class="lx-dot"></div></div><div class="lx-secline"></div></div><div class="lx-secbody"><div class="lx-row" style="margin-top: 0px;"><div class="lx-lbl">Amount</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row"><div class="lx-lbl">Midpoint</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">50.0</div></div><div class="lx-row"><div class="lx-lbl">Roundness</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">0.0</div></div><div class="lx-row"><div class="lx-lbl">Feather</div><div class="lx-trk"><div class="lx-line"></div><div class="lx-gap" style="left: calc(50% + -6.5px);"></div><div class="lx-knob" style="left: calc(50% + -2.5px);"></div></div><div class="lx-val">50.0</div></div></div></div></div></div></div></div>
+      </div>
+      <svg class="ptr" viewBox="0 0 16 22" aria-hidden="true"><path d="M1 1v17l4.2-4.1 2.9 6.6 2.6-1.1-2.9-6.5H14z" fill="#111" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg>
+    </div>
+    <p class="lede demo-lede">O Premiere Pro 27 descontinuou o painel Cor de Lumetri (Lumetri Color). O Legacy Color é um painel gratuito com o mesmo layout, para o Premiere Pro 2026 e posteriores no Mac e no Windows: <strong>os mesmos controles, nos mesmos lugares.</strong></p>
+  </div>
+
+  <section id="first">
+    <div class="wrap">
+      <div class="head center">
+        <h2>Leia isto <em>primeiro</em></h2>
+      </div>
+      <ul class="readfirst">
+        <li><b>Compartilhar projetos.</b> A sua cor fica no efeito Legacy Color. Quem abrir o seu projeto também precisa ter o Legacy Color instalado (é gratuito) para ver a cor; sem ele, os clipes são reproduzidos sem a correção de cor, e as configurações continuam seguras no projeto. Vídeos exportados não são afetados: a cor já fica gravada no vídeo.</li>
+        <li><b>Mac e Windows, Premiere 2026 e posteriores.</b> No Windows: placa de vídeo Intel ou AMD. Placas NVIDIA ainda não foram testadas.</li>
+        <li><b>Ainda é cedo.</b> A cor é próxima à do painel antigo, mas não idêntica. Confira os seus clipes antes de entregar.</li>
+        <li><b>Não é feito nem endossado pela Adobe.</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="head center">
+        <h2><em>Gratuito</em></h2>
+        <p>Sem teste, sem conta, sem assinatura.</p>
+      </div>
+      <div class="price-card lit edge">
+        <div class="price">
+          <b>$0</b>
+          <div class="price-tag"><span>Uso gratuito</span><em>Premiere 2026 e posteriores · Mac e Windows</em></div>
+        </div>
+        <ul>
+          <li>Todos os controles, sem limites</li>
+          <li>Seus arquivos não são enviados a lugar nenhum</li>
+          <li>Mac: assinado e autenticado (notarizado) pela Apple</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/mac" data-dl>Baixar para Mac</a>
+          <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/windows" data-dl>Baixar para Windows</a>
+          <span class="soon">Download disponível em breve. <a href="mailto:support@figure5media.com?subject=Legacy%20Color">Escreva para nós</a> para saber quando.</span>
+        </div>
+        <p class="fine"><a href="../legacy-color-license.html">Contrato de licença (em inglês)</a> · <a href="https://count.syncpoint.video/dl/legacy-color/uninstaller">Desinstalador para Mac</a> · Windows: o desinstalador está no zip · Versão para Windows 1.0.3</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <div class="head center">
+        <h2>Instalar</h2>
+        <p>Escolha o seu sistema. Três passos.</p>
+      </div>
+      <div class="install-cols">
+        <article class="install-card" aria-labelledby="install-mac">
+          <div class="install-top">
+            <span class="install-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.5" width="14" height="10" rx="1.6"/><path d="M2.5 18.5h19"/><path d="M10 18.5h4"/></svg></span>
+            <div class="install-name">
+              <h3 id="install-mac">No Mac</h3>
+              <p class="install-sum">3 passos · cerca de um minuto</p>
+            </div>
+            <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/mac" data-dl aria-label="Baixar para Mac">Baixar</a>
+          </div>
+          <ol class="install-steps">
+            <li><b>Feche o Premiere</b><span>Execute o instalador.</span></li>
+            <li><b>Abra o painel</b><span>Janela &gt; Plug-ins UXP &gt; Legacy Color (Window &gt; UXP Plugins &gt; Legacy Color).</span></li>
+            <li><b>Aceite e comece a corrigir</b><span>Aceite o contrato de licença no painel.</span></li>
+          </ol>
+        </article>
+        <article class="install-card" aria-labelledby="install-win">
+          <div class="install-top">
+            <span class="install-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M12 16v4"/><path d="M8 20h8"/></svg></span>
+            <div class="install-name">
+              <h3 id="install-win">No Windows</h3>
+              <p class="install-sum">3 passos · cerca de um minuto</p>
+            </div>
+            <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/windows" data-dl aria-label="Baixar para Windows">Baixar</a>
+          </div>
+          <ol class="install-steps">
+            <li><b>Extraia o zip</b><span>Feche o Premiere. Clique com o botão direito no arquivo baixado e escolha Extrair Tudo.</span></li>
+            <li><b>Execute o instalador</b><span>Clique duas vezes em Install Legacy Color e escolha Sim quando o Windows perguntar.</span></li>
+            <li><b>Abra o painel</b><span>Janela &gt; Plug-ins UXP &gt; Legacy Color (Window &gt; UXP Plugins &gt; Legacy Color).</span></li>
+          </ol>
+          <div class="install-notes">
+            <details>
+              <summary><span>Bom saber <small>Avisos do Windows e requisitos</small></span></summary>
+              <ul>
+                <li><b>"O Windows protegeu o computador"?</b> Clique em Mais informações e depois em Executar assim mesmo. A versão para Windows ainda não é assinada pela Microsoft, por isso o Windows não a reconhece.</li>
+                <li><b>Controle Inteligente de Aplicativos.</b> Em PCs com o Controle Inteligente de Aplicativos (Smart App Control) ativado, o Windows bloqueia o efeito até que saia uma versão assinada.</li>
+                <li><b>Requisitos:</b> Windows 10 ou 11 (64 bits), Premiere 2026 (26.5) ou posterior, o app Creative Cloud e placa de vídeo Intel ou AMD. Placas NVIDIA ainda não foram testadas.</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq-grid">
+      <h2>Perguntas</h2>
+      <div class="faq">
+        <details><summary>O que aconteceu com o painel Cor de Lumetri no Premiere Pro 27?</summary><p>A Adobe o descontinuou no Premiere 27.0. Segundo a Adobe, o efeito Cor de Lumetri continua disponível: os clipes corrigidos com ele mantêm os ajustes, e você ainda pode alterá-los no painel Propriedades (guia Efeitos, cartão Cor de Lumetri) ou em Controles de efeitos. No nosso uso do Premiere Pro 27.0, esse cartão mostra apenas controles deslizantes básicos, sem curvas nem discos de cores. O trabalho de cor na versão 27 passou para o novo Modo de cores da Adobe. <a href="lumetri-color-panel-missing-premiere-pro-27.html">O que mudou e as suas opções</a>.</p></details>
+        <details><summary>Como trago o painel Cor de Lumetri de volta no Premiere Pro 27?</summary><p>O painel da Adobe não faz parte do Premiere Pro 27, mas você pode trabalhar com o mesmo layout usando o Legacy Color: um painel gratuito para Mac e Windows, aberto em Janela &gt; Plug-ins UXP &gt; Legacy Color (Window &gt; UXP Plugins &gt; Legacy Color). Ele tem as mesmas seções na mesma ordem: Correção básica, Criação, Curvas, Discos e correspondência de cores, HSL secundário e Vinheta. É um painel de aparência semelhante que controla um efeito próprio; não é o painel da Adobe.</p></details>
+        <details><summary>Estou no Premiere Pro 27 e sinto falta do antigo painel Lumetri. O que faço?</summary><p>Você tem três opções: aprender o Modo de cores da Adobe, terminar o seu trabalho no Premiere Pro 26 ou instalar o Legacy Color para manter o layout clássico no Premiere Pro 27. Para um projeto que depende muito do Lumetri, a Adobe sugere terminá-lo na versão 26.x antes de passá-lo para o Modo de cores. O Legacy Color também funciona no Premiere Pro 2026, então o mesmo painel serve nas duas versões; quem abrir um projeto corrigido com ele precisa tê-lo instalado para ver a correção de cor.</p></details>
+        <details><summary>Existe um substituto para o painel Cor de Lumetri?</summary><p>A resposta da própria Adobe é o Modo de cores. Se você prefere o layout do painel antigo, o Legacy Color é uma alternativa gratuita, feita pela Figure 5 e sem vínculo com a Adobe. Ele controla um efeito próprio em vez do efeito Cor de Lumetri da Adobe, e a cor dele é próxima à do Lumetri (diferença de um ou dois tons, no máximo, na maioria dos controles), mas não idêntica; por isso, confira os seus clipes antes de entregar.</p></details>
+        <details><summary>O Legacy Color funciona no Premiere Pro 2026, além do Premiere Pro 27?</summary><p>Sim. Funciona no Premiere Pro 2026 (26.5) e posteriores, no Mac e no Windows 10 e 11. No Windows, precisa de placa de vídeo Intel ou AMD; placas NVIDIA ainda não foram testadas.</p></details>
+        <details><summary>O Legacy Color é gratuito mesmo?</summary><p>Sim. Não há teste, conta nem assinatura, e todos os controles estão incluídos.</p></details>
+        <details><summary>Ele usa o efeito Cor de Lumetri da Adobe?</summary><p>Não. Ele adiciona um efeito próprio. Um efeito Cor de Lumetri que já esteja em um clipe fica como está.</p></details>
+        <details><summary>A minha correção de cor vai ficar igual à do Lumetri?</summary><p>Próxima, não idêntica: a maioria dos controles bate com diferença de um ou dois tons, no máximo.</p></details>
+        <details><summary>E se eu enviar o projeto para alguém que não tem o plug-in?</summary><p>Os clipes são reproduzidos sem a correção de cor até a pessoa instalá-lo. Nada se perde. Se ela não puder instalar, renderize os clipes corrigidos.</p></details>
+        <details><summary>Os looks que vêm com o Premiere aparecem no menu Look?</summary><p>Os looks .cube padrão aparecem, junto com os seus. A maioria dos outros está em um formato que só o efeito da Adobe consegue ler.</p></details>
+        <details><summary>Algo é enviado para algum lugar?</summary><p>Nenhum projeto, clipe ou mídia. O painel nos pergunta se há uma versão mais nova, informando qual é a versão dele e se já perguntou antes hoje, neste mês ou alguma vez, para podermos contar as cópias em uso. Nenhum identificador. Os cliques de download são contados (só um número; nada sobre o visitante é guardado).</p></details>
+        <details><summary>Como removo o plug-in?</summary><p>Mac: execute o <a href="https://count.syncpoint.video/dl/legacy-color/uninstaller">desinstalador</a> e reinicie o Premiere. Windows: feche o Premiere e clique duas vezes em Uninstall Legacy Color na pasta que você baixou.</p></details>
+        <details><summary>Funciona com placa de vídeo NVIDIA no Windows?</summary><p>Ele foi feito para placas NVIDIA, mas ainda não foi testado em nenhuma. Se você testar, <a href="mailto:support@figure5media.com?subject=Legacy%20Color%20on%20NVIDIA">conte para nós</a> como foi.</p></details>
+        <details><summary>Algo não está certo. Como aviso vocês?</summary><p>Escreva para <a href="mailto:support@figure5media.com">support@figure5media.com</a>.</p></details>
+        <details><summary>Posso usar as minhas próprias LUTs?</summary><p>Sim. Os menus Input LUT e Look listam as pastas de LUT do próprio Premiere e têm Browse… para escolher qualquer arquivo .cube. Uma LUT que você adicionar continua disponível nos menus.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="lang-switch" data-lang-switch aria-label="Idioma"><a href="../legacy-color.html" hreflang="en" lang="en">English</a><a href="../de/legacy-color.html" hreflang="de" lang="de">Deutsch</a><a href="../es/legacy-color.html" hreflang="es" lang="es">Español</a><a href="../fr/legacy-color.html" hreflang="fr" lang="fr">Français</a><a href="../pt-BR/legacy-color.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a><a href="../ja/legacy-color.html" hreflang="ja" lang="ja">日本語</a><a href="../ko/legacy-color.html" hreflang="ko" lang="ko">한국어</a></nav>
+    <p class="lang-support">O painel do Legacy Color em si está em inglês. O suporte é oferecido em inglês pelo e-mail support@figure5media.com.</p>
+    <p>© 2026 Figure 5 LLC. Adobe, Premiere, Premiere Pro e Lumetri são marcas comerciais da Adobe. O Legacy Color não é afiliado à Adobe nem endossado por ela.<br><span class="lang-orig" lang="en">Adobe, Premiere, Premiere Pro and Lumetri are trademarks of Adobe. Legacy Color is not affiliated with or endorsed by Adobe.</span></p>
+    <nav aria-label="Footer">
+      <a href="../">Figure 5</a>
+      <a href="https://syncpoint.video/">Syncpoint</a>
+      <a href="../pullquote.html">Pullquote</a>
+      <a href="mailto:support@figure5media.com">E-mail</a>
+      <a href="../privacy.html">Privacidade (em inglês)</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  /* Puts the visitor's own system's download button first in each pair. Without JavaScript, or when the system is
+     not recognized (Linux, phone, unknown), the order stays Mac then Windows. Sizes and styles are untouched. */
+  (function () {
+    function detect() {
+      var ua = navigator.userAgent || "";
+      var p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+      if (/android|iphone|ipad|ipod|cros|linux/i.test(ua + " " + p) && !/windows/i.test(p)) return null;
+      if (/^win/i.test(p) || (!p && /windows/i.test(ua))) return "win";
+      if (/^mac/i.test(p)) return (navigator.maxTouchPoints > 1) ? null : "mac"; /* iPad in desktop mode says Mac */
+      return null;
+    }
+    function order(which) {
+      if (which !== "win" && which !== "mac") return;
+      [].slice.call(document.querySelectorAll(".cta-row")).forEach(function (row) {
+        var mac = row.querySelector('a[href$="/legacy-color/mac"][data-dl]'), win = row.querySelector('a[href$="/legacy-color/windows"][data-dl]');
+        if (!mac || !win) return;
+        if (which === "win") row.insertBefore(win, mac); else row.insertBefore(mac, win);
+        var on = which === "win" ? win : mac, off = which === "win" ? mac : win;
+        on.classList.add("is-primary"); on.classList.remove("is-secondary");
+        off.classList.add("is-secondary"); off.classList.remove("is-primary");
+      });
+    }
+    window.orderDownloads = function (which) { order(which || detect()); };
+    try { order(detect()); } catch (e) {}
+  })();
+</script>
+<script src="../demos.js?v=20261208a"></script>
+<script>
+  /* The demo: a pointer works the real panel as an editor would, and the picture follows each move.
+     1. Basic Correction: Temperature, Exposure, Contrast.  2. Curves: two points make an S on RGB.
+     3. Color Wheels: Shadows toward teal, Highlights toward warm.  4. HSL Secondary: the dropper on her hair, the
+     key shown with the mask box, then off. It holds on the grade, everything goes back, and it starts again.
+     The panel's parts move by the panel's own rules (controls.js, draw.js). The picture is graded on a canvas
+     from the "before" still; if the canvas cannot be read, the "after" still fades in instead. Off-screen it
+     rests; with reduced motion it shows the finished grade, still. */
+  (function () {
+    var demo = document.getElementById("lcDemo"); if (!demo) return;
+    var $ = function (s, r) { return (r || demo).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || demo).querySelectorAll(s)); };
+    var mon = $(".mon"), img = $(".mon img"), ptr = $(".ptr"), view = $(".lxv"), root = $(".lx-root"), scroller = $(".lx-sections");
+    var CHEV_OPEN = $(".lx-sec.lx-open .lx-chev").innerHTML, CHEV_SHUT = $(".lx-sec.lx-closed .lx-chev").innerHTML;
+    var secs = {}; $$(".lx-sec").forEach(function (s) { secs[s.getAttribute("data-s")] = s; });
+    var rows = {}; $$(".lx-sec[data-s=basic] .lx-row").forEach(function (r) { var l = $(".lx-lbl", r); if (l && !rows[l.textContent]) rows[l.textContent] = r; });   // Basic Correction's own: HSL's Correction has a Temperature and a Contrast too
+    var SL = { t: ["Temperature", -100, 100, 0], e: ["Exposure", -5, 5, 0], c: ["Contrast", -100, 100, 0] };
+
+    /* ---------- The size: the panel is drawn at 642 and scaled to the pane ---------- */
+    function fit() { var k = view.clientWidth / 642; if (k > 0) demo.style.setProperty("--lxk", k.toFixed(4)); }
+    fit(); addEventListener("resize", fit);
+
+    /* ---------- The grade ---------- */
+    var END = { t: 16, e: 0.35, c: 24, p1: [0.25, 0.19], p2: [0.75, 0.83], ws: [-0.06, -0.44], wh: [-0.22, 0.31] };
+    var P;
+    function fresh() { return { t: 0, e: 0, c: 0, pts: [], ws: [0, 0], wh: [0, 0], key: null, keyUI: [[0.5, 0, 0], [0.5, 0, 0], [0.5, 0, 0]], mask: 0 }; }
+    function spline(pts) {   // monotone cubic through (0,0), the points, (1,1)
+      var p = [[0, 0]].concat(pts.slice().sort(function (a, b) { return a[0] - b[0]; }), [[1, 1]]), n = p.length, d = [], m = [], i;
+      for (i = 0; i < n - 1; i++) d.push((p[i + 1][1] - p[i][1]) / (p[i + 1][0] - p[i][0]));
+      m[0] = d[0]; m[n - 1] = d[n - 2];
+      for (i = 1; i < n - 1; i++) m[i] = d[i - 1] * d[i] <= 0 ? 0 : (d[i - 1] + d[i]) / 2;
+      for (i = 0; i < n - 1; i++) { if (d[i] === 0) { m[i] = m[i + 1] = 0; continue; } var a = m[i] / d[i], b = m[i + 1] / d[i], s = a * a + b * b; if (s > 9) { var k = 3 / Math.sqrt(s); m[i] = k * a * d[i]; m[i + 1] = k * b * d[i]; } }
+      return function (x) {
+        var j = 0; while (j < n - 2 && x > p[j + 1][0]) j++;
+        var h = p[j + 1][0] - p[j][0], t = (x - p[j][0]) / h, t2 = t * t, t3 = t2 * t;
+        return (2 * t3 - 3 * t2 + 1) * p[j][1] + (t3 - 2 * t2 + t) * h * m[j] + (-2 * t3 + 3 * t2) * p[j + 1][1] + (t3 - t2) * h * m[j + 1];
+      };
+    }
+    function hsl(h, s, l) { function f(n) { var k = (n + h * 12) % 12, a = s * Math.min(l, 1 - l); return l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)); } return [f(0), f(8), f(4)]; }
+    // A wheel's cross (x right, y up, 1 at the ring's outer edge) as a color push. The ring has red at the top and
+    // runs to the left through yellow, green, cyan at the foot, blue and magenta (draw.js).
+    function push(v) {
+      var amt = Math.min(1, Math.hypot(v[0], v[1])); if (!amt) return [0, 0, 0];
+      var hue = ((Math.atan2(-v[0], v[1]) * 180 / Math.PI) + 360) % 360, c = hsl(hue / 360, 1, 0.5), mean = (c[0] + c[1] + c[2]) / 3;
+      return [(c[0] - mean) * amt, (c[1] - mean) * amt, (c[2] - mean) * amt];
+    }
+    function toHSL(r, g, b) {
+      var mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, c = mx - mn, s = c ? c / (1 - Math.abs(2 * l - 1)) : 0, h = 0;
+      if (c) h = mx === r ? ((g - b) / c + 6) % 6 : mx === g ? (b - r) / c + 2 : (r - g) / c + 4;
+      return [h / 6, Math.min(1, s), l];
+    }
+
+    var cv, cx, src, out, hslPix, mask, W = 960, H = 540, live = false;
+    function setupCanvas() {
+      try {
+        cv = document.createElement("canvas"); cv.width = W; cv.height = H; cv.setAttribute("aria-hidden", "true");
+        cx = cv.getContext("2d"); cx.drawImage(img, 0, 0, W, H);
+        src = cx.getImageData(0, 0, W, H); out = cx.createImageData(W, H);
+        var d = src.data; hslPix = new Float32Array(W * H * 3);
+        for (var i = 0, j = 0; i < d.length; i += 4, j += 3) { var q = toHSL(d[i] / 255, d[i + 1] / 255, d[i + 2] / 255); hslPix[j] = q[0]; hslPix[j + 1] = q[1]; hslPix[j + 2] = q[2]; }
+        mon.appendChild(cv); demo.classList.add("live"); live = true;
+      } catch (e) { live = false; if (cv && cv.parentNode) cv.parentNode.removeChild(cv); }
+    }
+    // The key, as the panel's dropper sets it (draw.js KEY.set): each of H, S, L centered on the color picked,
+    // half widths 0.04, 0.15, 0.2 and softness 0.03, 0.1, 0.1. The mask is worked out once per pick.
+    var WIDE = [0.04, 0.15, 0.2], SOFT = [0.03, 0.1, 0.1];
+    function makeMask(k) {
+      if (!live) return;
+      mask = new Float32Array(W * H);
+      function part(v, c, w, s, wrap) { var dd = Math.abs(v - c); if (wrap) dd = Math.min(dd, 1 - dd); return dd <= w ? 1 : dd >= w + s ? 0 : 1 - (dd - w) / s; }
+      for (var j = 0, i = 0; j < mask.length; j++, i += 3)
+        mask[j] = part(hslPix[i], k[0], WIDE[0], SOFT[0], true) * part(hslPix[i + 1], k[1], WIDE[1], SOFT[1]) * part(hslPix[i + 2], k[2], WIDE[2], SOFT[2]);
+      // A little blur (Refine's Blur), so the still's compression blocks do not show in the mask.
+      var tmp = new Float32Array(mask.length), r = 3, n = 2 * r + 1, x, y, s;
+      for (y = 0; y < H; y++) for (x = 0; x < W; x++) { s = 0; for (var dx = -r; dx <= r; dx++) s += mask[y * W + Math.min(W - 1, Math.max(0, x + dx))]; tmp[y * W + x] = s / n; }
+      for (y = 0; y < H; y++) for (x = 0; x < W; x++) { s = 0; for (var dy = -r; dy <= r; dy++) s += tmp[Math.min(H - 1, Math.max(0, y + dy)) * W + x]; mask[y * W + x] = s / n; }
+    }
+    function pick(fx, fy) {   // the still's color around a point, as hue, saturation, lightness
+      var x0 = Math.round(fx * W), y0 = Math.round(fy * H), r = 0, g = 0, b = 0, n = 0, d = src.data;
+      for (var y = y0 - 3; y <= y0 + 3; y++) for (var x = x0 - 3; x <= x0 + 3; x++) { var i = (y * W + x) * 4; r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; }
+      return toHSL(r / n / 255, g / n / 255, b / n / 255);
+    }
+    var LR = new Float32Array(256), LG = new Float32Array(256), LB = new Float32Array(256);
+    function render() {
+      if (!live) { $(".mon .aft").style.opacity = Math.min(1, P.t / END.t * 0.4 + P.pts.length * 0.15 + Math.hypot(P.ws[0], P.ws[1]) * 0.7); return; }
+      var curve = spline(P.pts), gain = Math.pow(2, P.e / 2.2), con = 1 + P.c * 0.006, tg = [1 + 0.0042 * P.t, 1 + 0.0006 * P.t, 1 - 0.0048 * P.t];
+      [LR, LG, LB].forEach(function (L, ch) {
+        for (var v = 0; v < 256; v++) { var x = v / 255 * tg[ch] * gain; x = 0.45 + (x - 0.45) * con; L[v] = curve(Math.max(0, Math.min(1, x))); }
+      });
+      var S = push(P.ws).map(function (v) { return v * 0.24; }), Hh = push(P.wh).map(function (v) { return v * 0.22; });
+      var d = src.data, o = out.data, mk = mask ? P.mask : 0;
+      for (var i = 0, j = 0; i < d.length; i += 4, j++) {
+        var r = LR[d[i]], g = LG[d[i + 1]], b = LB[d[i + 2]], l = 0.2126 * r + 0.7152 * g + 0.0722 * b, ws = (1 - l) * (1 - l), wh = l * l;
+        r = (r + ws * S[0]) * (1 + wh * Hh[0]); g = (g + ws * S[1]) * (1 + wh * Hh[1]); b = (b + ws * S[2]) * (1 + wh * Hh[2]);
+        if (mk) { var m = mask[j] * mk + (1 - mk); r = 0.5 + (r - 0.5) * m; g = 0.5 + (g - 0.5) * m; b = 0.5 + (b - 0.5) * m; }   // Color/Gray: the rest goes gray
+        o[i] = r * 255; o[i + 1] = g * 255; o[i + 2] = b * 255; o[i + 3] = 255;
+      }
+      cx.putImageData(out, 0, 0);
+    }
+
+    /* ---------- The panel's parts, moved by the panel's own rules ---------- */
+    function slider(key, v) {   // controls.js: the knob at a share of the track plus (0.5 - 6 x share) points, the gap 4 before
+      var s = SL[key], r = rows[s[0]], t = Math.max(0, Math.min(1, (v - s[1]) / (s[2] - s[1]))), share = (t * 100).toFixed(3) + "%", fixed = 0.5 - t * 6;
+      $(".lx-knob", r).style.left = "calc(" + share + " + " + fixed.toFixed(2) + "px)";
+      $(".lx-gap", r).style.left = "calc(" + share + " + " + (fixed - 4).toFixed(2) + "px)";
+      $(".lx-val", r).textContent = (Math.round(v * 10) / 10 || 0).toFixed(1);
+    }
+    var graph = $(".lx-sec[data-s=curves] .lx-graph"), gsvg = $("svg", graph), gpath = $("path", gsvg);
+    function curveUI() {
+      var f = spline(P.pts), dd = "";
+      for (var x = 0; x <= 546; x += 3) { var y = Math.max(0, Math.min(1, f(x / 546))); dd += (x ? "L" : "M") + x.toFixed(2) + " " + (244 - y * 244).toFixed(2); }
+      gpath.setAttribute("d", dd + "L546.00 0.00");
+      $$("rect[width='4']", gsvg).forEach(function (r) { r.parentNode.removeChild(r); });
+      [[0, 0]].concat(P.pts, [[1, 1]]).forEach(function (p) {
+        var r = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+        r.setAttribute("x", Math.max(0, Math.min(542, p[0] * 546 - 2)).toFixed(2)); r.setAttribute("y", Math.max(0, Math.min(240, 244 - p[1] * 244 - 2)).toFixed(2));
+        r.setAttribute("width", "4"); r.setAttribute("height", "4"); r.setAttribute("fill", "#F0F0F0"); gsvg.appendChild(r);
+      });
+    }
+    // draw.js makePad: at rest a hollow ring; lit (under the pointer, held, or off the middle) the hole fills and the
+    // cross shows; the wheel last pressed carries lines through its cross (white at 40% once it has moved).
+    var wheels = $$(".lx-sec[data-s=wheels] .lx-wheel").map(function (w) {
+      var pad = $(".lx-wpad", w);
+      return { pad: pad, fill: $(".lx-ring", pad), cross: $(".lx-wcross", pad), hl: $(".lx-wh", pad), vl: $(".lx-wv", pad), v: [0, 0], over: false };
+    });
+    var WS = wheels[0], WM = wheels[1], WH = wheels[2], focus = null;
+    function wheelUI(w) {
+      var size = 158, R = size / 2, x = w.v[0], y = w.v[1], lit = w.over || x !== 0 || y !== 0, mid = x === 0 && y === 0, lines = focus === w;
+      w.fill.style.display = w.cross.style.display = lit || lines ? "" : "none";
+      w.cross.style.left = (R + x * R - 6.5).toFixed(2) + "px"; w.cross.style.top = (R - y * R - 6.5).toFixed(2) + "px";
+      w.hl.style.display = w.vl.style.display = lines ? "" : "none";
+      [w.hl, w.vl].forEach(function (l) { l.style.backgroundColor = mid ? "" : "rgba(255, 255, 255, 0.4)"; $$(".lx-wend", l).forEach(function (e) { e.style.display = mid ? "" : "none"; }); });
+      w.hl.style.left = "0"; w.hl.style.width = size + "px"; w.hl.style.height = "1px"; w.hl.style.top = (R - y * R - 0.5).toFixed(2) + "px";
+      w.vl.style.top = "0"; w.vl.style.height = size + "px"; w.vl.style.width = "1px"; w.vl.style.left = (R + x * R - 0.5).toFixed(2) + "px";
+    }
+    // draw.js MAKERS.hslkey: each of H, S, L as center, half width, softness; handles placed at
+    // (share x 100%) + (111 - 188 x share + offset) points; the S and L lines take the hue's color.
+    var key = $(".lx-sec[data-s=hsl] .lx-hslkey"), bands = $$(".lx-hslband", key), tris = $$(".lx-hsltri", key), stems = $$(".lx-hslstem", key), strips = $$(".lx-hslstrip", key);
+    var maskBox = (function () { var f = $(".lx-sec[data-s=hsl] .lx-hslfield"); var p = f && f.previousElementSibling; while (p && !p.classList.contains("lx-check")) p = p.previousElementSibling; return p; })();
+    var BOX_ON = '<svg width="12" height="12" viewBox="0 0 12 12"><rect width="12" height="12" rx="2" fill="#B0B0B0"></rect><path d="M2.8 6.3L5 8.5L9.2 3.5" stroke="#141414" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg>';
+    var BOX_OFF = maskBox ? maskBox.innerHTML : "";
+    function triSVG(down) { return '<svg width="17" height="9" viewBox="0 0 17 9"><polygon points="' + (down ? "0,0 17,0 8.5,9" : "0,9 17,9 8.5,0") + '" fill="#636363"></polygon></svg>'; }
+    function at(node, f, add) { var k = 111 - 188 * f + add; node.style.left = "calc(" + (f * 100).toFixed(4) + "% " + (k < 0 ? "- " : "+ ") + Math.abs(k).toFixed(3) + "px)"; }
+    function ramp(cols) {
+      var N = 16, o = [];
+      for (var i = 0; i <= N; i++) { var t = i / N * (cols.length - 1), k = Math.min(cols.length - 2, Math.floor(t)), f = t - k, A = cols[k], B = cols[k + 1];
+        o.push("rgb(" + [0, 1, 2].map(function (c) { return Math.round(A[c] + (B[c] - A[c]) * f); }).join(",") + ") " + (i / N * 100).toFixed(2) + "%"); }
+      return "linear-gradient(to right, " + o.join(", ") + ")";
+    }
+    function keyUI() {
+      P.keyUI.forEach(function (q, k) {
+        var c = q[0], w = q[1], s = q[2], wrap = k === 0, rest = w <= 0 && s <= 0, band = bands[k], kids = band.children;
+        var mid = $(".lx-hslmid", band); mid.style.display = rest ? "none" : ""; mid.style.backgroundColor = "#FFFFFF";
+        var qq = wrap ? ((c % 1) + 1) % 1 : Math.max(0, Math.min(1, c)); mid.style.left = "calc(" + (qq * 100) + "% - " + qq + "px)";
+        for (var i = 0; i < 3; i++) {
+          var sl = kids[i * 3], sr = kids[i * 3 + 1], so = kids[i * 3 + 2], show = !rest && (wrap || i === 1), o = i - 1;
+          sl.style.display = sr.style.display = so.style.display = show ? "" : "none"; if (!show) continue;
+          var pc = function (v) { return (v * 100).toFixed(3) + "%"; };
+          so.style.left = pc(c - w + o); so.style.width = pc(2 * w);
+          sl.style.left = pc(c - w - s + o); sl.style.width = "calc(" + pc(s) + " + 1px)";
+          sr.style.left = "calc(" + pc(c + w + o) + " - 1px)"; sr.style.width = "calc(" + pc(s) + " + 1px)";
+        }
+        var up = tris[k * 2], down = tris[k * 2 + 1]; up.innerHTML = triSVG(true); down.innerHTML = triSVG(false);
+        stems[k].style.display = rest ? "" : "none";
+        if (rest) { at(up, qq, -8.5); at(down, qq, -8.5); at(stems[k], qq, -0.5); return; }
+        var left = c - w, e = wrap ? (left >= 0 ? [left, Math.max(0, left - s)] : [Math.min(1, c + w), Math.min(1, c + w + s)]) : [Math.max(0, c - w), Math.max(0, c - w - s)];
+        at(up, e[0], -8.5); at(down, e[1], -8.5);
+      });
+      var hue = hsl(P.keyUI[0][0], 1, 0.5).map(function (v) { return Math.round(v * 255); });
+      strips[1].style.backgroundImage = ramp([[128, 128, 128], hue]); strips[2].style.backgroundImage = ramp([[0, 0, 0], hue, [255, 255, 255]]);
+      if (maskBox) maskBox.innerHTML = P.mask > 0.5 ? BOX_ON : BOX_OFF;
+    }
+    function open(name) {
+      Object.keys(secs).forEach(function (s) { var on = s === name, n = secs[s]; n.classList.toggle("lx-open", on); n.classList.toggle("lx-closed", !on); $(".lx-chev", n).innerHTML = on ? CHEV_OPEN : CHEV_SHUT; });
+    }
+    function paint() {
+      slider("t", P.t); slider("e", P.e); slider("c", P.c); curveUI();
+      WS.v = P.ws; WH.v = P.wh; wheels.forEach(wheelUI); keyUI(); render();
+      resetBtn.classList.toggle("lx-can", !!(P.t || P.e || P.c));   // Basic Correction's own Reset lights when its values have changed
+    }
+    var resetBtn = $(".lx-sec[data-s=basic] .lx-btn.lx-reset");
+    var fxReset = $(".lx-fxReset");   // the whole effect's reset arrow, at the top beside fx
+
+    /* ---------- Timing ---------- */
+    var gen = 0, STOP = {};
+    function frame() { return new Promise(function (r) { requestAnimationFrame(r); }); }
+    function wait(ms, g) { return new Promise(function (r) { setTimeout(r, ms); }).then(function () { if (g !== gen) throw STOP; }); }
+    function ease(k) { return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; }
+    function tween(ms, f, g) {
+      var t0 = null;
+      return (function step() {
+        return frame().then(function (now) {
+          if (g !== gen) throw STOP;
+          if (t0 === null) t0 = now;
+          var k = Math.min(1, (now - t0) / ms); f(ease(k)); paint();
+          if (k < 1) return step();
+        });
+      })();
+    }
+    function lerp(a, b, k) { return a + (b - a) * k; }
+
+    /* ---------- The pointer ---------- */
+    var here = [0, 0];
+    function place(p) { here = p; ptr.style.setProperty("--px", p[0] + "px"); ptr.style.setProperty("--py", p[1] + "px"); }
+    function spot(el, fx, fy) { var r = el.getBoundingClientRect(), d = demo.getBoundingClientRect(); return [r.left - d.left + r.width * (fx == null ? 0.5 : fx), r.top - d.top + r.height * (fy == null ? 0.5 : fy)]; }
+    function moveTo(target, ms, g) { var from = here.slice(); return tween(ms, function (k) { var t = typeof target === "function" ? target() : target; place([lerp(from[0], t[0], k), lerp(from[1], t[1], k)]); }, g); }
+    function press(on) { ptr.style.setProperty("--ps", on ? 0.88 : 1); }
+    function click(el, g, fx, fy) {
+      return moveTo(function () { return spot(el, fx, fy); }, 520, g).then(function () { press(true); el.classList.add("lx-hit"); return wait(130, g); })
+        .then(function () { press(false); el.classList.remove("lx-hit"); });
+    }
+    function drag(get, change, ms, g) {
+      return moveTo(get, 560, g).then(function () { press(true); return wait(120, g); })
+        .then(function () { return tween(ms, function (k) { change(k); place(get()); }, g); })
+        .then(function () { press(false); return wait(160, g); });
+    }
+    function scrollTo(y, ms, g) { var from = scroller.scrollTop; return tween(ms, function (k) { scroller.scrollTop = lerp(from, y, k); }, g); }
+    function headOf(name) { return $(".lx-sechead", secs[name]); }
+    function openSection(name, g) {   // scroll the head into view, press it, then bring the section up under the top
+      var then = Promise.resolve(), head = headOf(name);
+      var need = secs[name].offsetTop + 41 - scroller.clientHeight + 6;
+      if (need > scroller.scrollTop) then = scrollTo(need, 500, g);
+      else if (secs[name].offsetTop < scroller.scrollTop) then = scrollTo(secs[name].offsetTop, 500, g);
+      return then.then(function () { return click($(".lx-sectitle", head), g, 0.4); })
+        .then(function () { open(name); return wait(120, g); })
+        .then(function () { return scrollTo(secs[name].offsetTop, 450, g); });
+    }
+    function knobAt(key) { return function () { return spot($(".lx-knob", rows[SL[key][0]])); }; }
+    function curveAt(p) { return function () { return spot(graph, p[0], 1 - p[1]); }; }
+    function crossAt(w) { return function () { var r = w.pad.getBoundingClientRect(), d = demo.getBoundingClientRect(); return [r.left - d.left + r.width * (0.5 + w.v[0] / 2), r.top - d.top + r.height * (0.5 - w.v[1] / 2)]; }; }
+
+    /* ---------- The run ---------- */
+    function run(g, again) {
+      var p1 = [END.p1[0], END.p1[0]], p2 = [END.p2[0], END.p2[0]], s = Promise.resolve();
+      function then(f) { s = s.then(f); }
+      if (!again) then(function () { place(spot(demo, 0.75, 0.97)); demo.classList.add("ptr-on"); return wait(500, g); });
+      // 1. Basic Correction
+      then(function () { return drag(knobAt("t"), function (k) { P.t = lerp(0, END.t, k); }, 800, g); });
+      then(function () { return drag(knobAt("e"), function (k) { P.e = lerp(0, END.e, k); }, 800, g); });
+      then(function () { return drag(knobAt("c"), function (k) { P.c = lerp(0, END.c, k); }, 800, g); });
+      then(function () { return wait(600, g); });
+      // 2. Curves: two points, an S
+      then(function () { return openSection("curves", g); });
+      then(function () { return moveTo(curveAt(p2), 600, g); });
+      then(function () { press(true); P.pts = [p2]; paint(); return wait(140, g); });
+      then(function () { return tween(800, function (k) { p2[1] = lerp(END.p2[0], END.p2[1], k); place(curveAt(p2)()); }, g); });
+      then(function () { press(false); return moveTo(curveAt(p1), 650, g); });
+      then(function () { press(true); P.pts = [p1, p2]; paint(); return wait(140, g); });
+      then(function () { return tween(800, function (k) { p1[1] = lerp(END.p1[0], END.p1[1], k); place(curveAt(p1)()); }, g); });
+      then(function () { press(false); return wait(700, g); });
+      // 3. Color Wheels: Shadows toward teal, Highlights toward warm
+      then(function () { return openSection("wheels", g); });
+      [[WS, "ws"], [WH, "wh"]].forEach(function (q) {
+        var w = q[0], k0 = q[1];
+        then(function () { return moveTo(crossAt(w), 560, g); });
+        then(function () { w.over = true; focus = w; press(true); paint(); return wait(140, g); });
+        then(function () { return tween(900, function (k) { P[k0] = [lerp(0, END[k0][0], k), lerp(0, END[k0][1], k)]; place(crossAt(w)()); }, g); });
+        then(function () { press(false); return wait(200, g); });
+        then(function () { w.over = false; paint(); });
+      });
+      then(function () { return wait(700, g); });
+      // 4. HSL Secondary: the dropper on her hair, the mask shown, then off
+      then(function () { return openSection("hsl", g); });
+      then(function () { return click($(".lx-sec[data-s=hsl] .lx-hsldrop.lx-d1"), g); });
+      then(function () { return click(live ? cv : img, g, 0.64, 0.33); });   // on the picture itself, not the black around it
+      then(function () {
+        var c = live ? pick(0.64, 0.33) : [0.06, 0.4, 0.55]; makeMask(c); P.key = c;
+        var from = P.keyUI.map(function (r) { return r.slice(); });
+        return tween(250, function (k) { P.keyUI = from.map(function (r, i) { return [k < 1 ? r[0] : c[i], lerp(0, WIDE[i], k), lerp(0, SOFT[i], k)]; }); if (k > 0) P.keyUI.forEach(function (r, i) { r[0] = c[i]; }); }, g);
+      });
+      then(function () { return wait(300, g); });
+      then(function () { return click(maskBox, g); });
+      then(function () { return tween(220, function (k) { P.mask = k; }, g); });
+      then(function () { return wait(1800, g); });
+      then(function () { return click(maskBox, g); });
+      then(function () { return tween(220, function (k) { P.mask = 1 - k; }, g); });
+      // Hold on the grade, then press the panel's reset arrow for the whole effect (beside fx, at the top): every
+      // section snaps back to its defaults and the picture to the original in one frame. Then Basic Correction is
+      // opened again and the next loop carries on from there with no cut.
+      then(function () { return wait(1600, g); });
+      then(function () { return click(fxReset, g); });
+      // As Lumetri: everything snaps back in one frame, no easing.
+      then(function () { focus = null; P = fresh(); paint(); return wait(1200, g); });
+      then(function () { return openSection("basic", g); });
+      then(function () { return wait(500, g); });
+      then(function () { if (g === gen) run(g, true); });
+      s.catch(function (e) { if (e !== STOP) throw e; });
+    }
+
+    function start() { gen++; P = fresh(); focus = null; open("basic"); scroller.scrollTop = 0; press(false); demo.classList.remove("ptr-on"); paint(); run(gen); }
+    function stop() { gen++; demo.classList.remove("ptr-on"); }
+    function ready() {
+      fit(); setupCanvas(); P = fresh(); open("basic"); paint();
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        P.t = END.t; P.e = END.e; P.c = END.c; P.pts = [END.p1, END.p2]; P.ws = END.ws; P.wh = END.wh; paint();
+        if (!live) $(".mon .aft").style.opacity = 1;
+        return;
+      }
+      new IntersectionObserver(function (es) { es.forEach(function (e) { stop(); if (e.isIntersecting) start(); }); }, { threshold: 0.3 }).observe(demo);
+    }
+    if (img.complete && img.naturalWidth) ready(); else img.addEventListener("load", ready);
+  })();
+</script>
+<!-- f5-count: page count, no cookies, nothing personal. Sends only this page's path and the NAME of the site the visitor came from to count.syncpoint.video. Not sent under Do Not Track or Global Privacy Control, or with ?nocount in the address (?nocount=always remembers that in this browser; ?nocount=off forgets it). Fails silently and never holds up the page. -->
+<script>
+(function(){try{var n=navigator,l=location,s=l.search,k="f5-nocount",m,r="";
+try{if(/[?&]nocount=always/.test(s))localStorage.setItem(k,"1");if(/[?&]nocount=off/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k))return}catch(e){}
+if(n.doNotTrack=="1"||window.doNotTrack=="1"||n.globalPrivacyControl||n.webdriver||/[?&#]nocount/.test(s+l.hash))return;
+try{r=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+if(!r&&(m=/[?&]utm_source=([a-z0-9.-]{1,60})(&|$)/i.exec(s)))r=m[1];
+var u="https://count.syncpoint.video/hit?p="+encodeURIComponent(l.pathname)+"&r="+encodeURIComponent(r);
+if(n.sendBeacon)n.sendBeacon(u);else if(window.fetch)fetch(u,{method:"POST",keepalive:true,mode:"no-cors"})}catch(e){}})();
+</script>
+</body>
+</html>

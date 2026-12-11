@@ -10,7 +10,7 @@ In its announcement of Premiere 27.0 (Adobe Community, November 10, 2026), Adobe
 
 ## Your Lumetri grades are still there
 
-Adobe says projects that use Lumetri Color open with their adjustments intact. Select a graded clip and open Effect Controls: the Lumetri Color effect is listed there, and you can keep adjusting it. You can still add the effect to a clip from the Effects panel, too.
+Adobe says projects that use Lumetri Color open with their adjustments intact, and that its controls are now edited in the Properties panel: select a graded clip, open the Effects tab, expand Video effects, then the Lumetri Color card. In our use of Premiere Pro 27.0, that card shows basic sliders only: no curves and no color wheels. Adobe says you can also keep adjusting the effect in Effect Controls. You can still add the effect to a clip from the Effects panel, too.
 
 What has gone is the panel: the one place where Basic Correction, Creative, Curves, Color Wheels, HSL Secondary and Vignette sat in a column beside your monitor.
 
