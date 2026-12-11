@@ -64,11 +64,10 @@ Good to know on Windows:
 - **How do I remove it?** Mac: run the uninstaller and restart Premiere. Windows: quit Premiere and double-click
   Uninstall Legacy Color in the folder you downloaded.
 - **Does it work with NVIDIA graphics on Windows?** It is built for NVIDIA cards but not yet tested on one. If you try
-  it, write to info@figure5media.com and tell us how it goes.
-- **Something isn't right. How do I tell you?** In the panel: Settings > Report a Problem. Or write to
-  info@figure5media.com.
+  it, write to support@figure5media.com and tell us how it goes.
+- **Something isn't right. How do I tell you?** Write to support@figure5media.com.
 - **Can I use my own LUTs?** Yes. The Input LUT and Look menus list Premiere's own LUT folders and have Browse… to pick
   any .cube file. A LUT you add stays available in the menus.
 
-© 2026 Figure 5 LLC. Adobe, Premiere and Lumetri are trademarks of Adobe. Legacy Color is not affiliated with or
+© 2026 Figure 5 LLC. Adobe, Premiere and Premiere Pro are trademarks of Adobe. Legacy Color is not affiliated with or
 endorsed by Adobe.
