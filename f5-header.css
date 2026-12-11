@@ -1,0 +1,113 @@
+/* Figure 5: one header on every page of figure5media.com and syncpoint.video.
+   Figure 5 logo at left; Syncpoint, Pullquote, Legacy Color (each with its icon); Contact; and on a plugin's page
+   that plugin's one action button at the right end. The plugin being shown is marked in its own color (never Figure 5
+   gold: gold is for buy and download buttons) and carries aria-current="page".
+   A plugin page's own section links sit in a quiet "On this page" row under its name; that row scrolls away.
+   Plain CSS, no fonts or requests of its own. Every value is set here, so the header looks the same on both sites
+   (their own stylesheets differ). Whether it stays at the top while scrolling is left to each page's own stylesheet,
+   as before. Added by apply.py; taken out again by apply.py --undo. */
+
+header.f5h {
+  background: color-mix(in srgb, #09090a 82%, transparent);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  border-bottom: 1px solid #212125;
+}
+header.f5h .f5h-row {
+  box-sizing: border-box; max-width: 1120px; margin: 0 auto;
+  padding-block: 0; padding-inline: clamp(16px, 4vw, 40px);
+  display: flex; align-items: center; gap: 28px; height: 60px;
+  font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; font-size: 0.9375rem; line-height: 1.6;
+}
+header.f5h a { -webkit-tap-highlight-color: transparent; }
+
+/* The logo: as both sites draw it today */
+header.f5h a.mark {
+  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; font-size: 1.125rem; font-weight: 900; font-stretch: 125%;
+  letter-spacing: 0.055em; line-height: 1; color: #f7f7f5; text-decoration: none;
+  display: inline-flex; align-items: flex-start; gap: 0; margin: 0 auto 0 0; padding: 0;
+}
+header.f5h a.mark sup {
+  color: #ffc21f; font-size: 1.12em !important; line-height: 0.7; margin-left: 0.1em !important;
+  transform: translateY(-0.34em) !important; display: inline-block; vertical-align: top;
+}
+
+/* The three plugins */
+header.f5h .f5h-nav { display: flex; align-items: center; gap: 24px; margin: 0; }
+header.f5h .f5h-nav a,
+header.f5h a.f5h-contact {
+  display: inline-flex; align-items: center; gap: 7px; padding: 6px 0;
+  font: inherit; font-weight: 400; color: #84848b; text-decoration: none; white-space: nowrap;
+  box-shadow: inset 0 -2px 0 transparent; transition: color 160ms, box-shadow 160ms;
+}
+header.f5h .f5h-nav img { width: 16px; height: 16px; display: block; flex: none; border-radius: 4px; }
+header.f5h .f5h-nav a[data-p="sp"]:hover, header.f5h .f5h-nav a[data-p="sp"]:focus-visible { color: rgb(112, 171, 247); }
+header.f5h .f5h-nav a[data-p="pq"]:hover, header.f5h .f5h-nav a[data-p="pq"]:focus-visible { color: rgb(98, 219, 168); }
+header.f5h .f5h-nav a[data-p="lc"]:hover, header.f5h .f5h-nav a[data-p="lc"]:focus-visible { color: rgb(233, 123, 222); }
+header.f5h a.f5h-contact:hover, header.f5h a.f5h-contact:focus-visible { color: #ffc21f; }
+header.f5h a:focus-visible { outline: 2px solid #70abf7; outline-offset: 3px; border-radius: 6px; }
+
+/* The plugin being shown: brighter name, thin line under it in its own color */
+header.f5h .f5h-nav a[aria-current] { color: #f4f4f5; font-weight: 500; }
+header.f5h .f5h-nav a[data-p="sp"][aria-current] { box-shadow: inset 0 -2px 0 rgb(112, 171, 247); }
+header.f5h .f5h-nav a[data-p="pq"][aria-current] { box-shadow: inset 0 -2px 0 rgb(98, 219, 168); }
+header.f5h .f5h-nav a[data-p="lc"][aria-current] { box-shadow: inset 0 -2px 0 rgb(233, 123, 222); }
+
+/* The action button keeps the look each site gives it; only its place is set here. */
+header.f5h .f5h-row .btn { margin-left: -8px; flex: none; }
+
+/* Narrower screens and phones: logo, Contact and the button on the first line, the three plugins on the second. */
+@media (max-width: 860px) {
+  header.f5h .f5h-row { flex-wrap: wrap; height: auto; column-gap: 20px; row-gap: 0; }
+  header.f5h a.mark { align-self: center; }
+  header.f5h a.f5h-contact { min-height: 52px; margin-left: auto; padding-block: 0; }
+  header.f5h .f5h-row .btn { margin-left: 0; }
+  header.f5h .f5h-nav { order: 3; flex: 0 0 100%; height: 36px; gap: 20px; align-items: flex-start; }
+  header.f5h .f5h-nav a { padding: 2px 0 8px; font-size: 0.875rem; }
+  html:has(header.f5h) { scroll-padding-top: 100px; }
+}
+@media (max-width: 380px) {
+  header.f5h .f5h-row { column-gap: 14px; }
+  header.f5h .f5h-nav { gap: 16px; }
+  header.f5h .f5h-nav a { gap: 6px; }
+}
+/* The narrowest phones: with a button there, Contact gives way (it is in the page's footer as Email). */
+@media (max-width: 350px) {
+  header.f5h .f5h-row:has(.btn) a.f5h-contact { display: none; }
+  header.f5h .f5h-row:has(.btn) .btn { margin-left: auto; }
+  header.f5h .f5h-nav { gap: 12px; }
+  header.f5h .f5h-nav a { font-size: 0.8125rem; gap: 5px; }
+  header.f5h .f5h-nav img { width: 14px; height: 14px; }
+}
+/* figure5media.com's home page keeps its demo stage just under the header on phones. */
+@media (max-width: 600px) { body.home header.f5h ~ main .stage, body.home .stage { top: 89px; } }
+
+/* "On this page": a plugin page's own section links, under its name. Not sticky: it scrolls away with the page. */
+.f5-onpage { margin: 0 auto; }
+.f5-onpage .f5-onpage-row {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px;
+  padding: 11px 0 12px; border-top: 1px solid #212125; border-bottom: 1px solid #212125;
+  font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; font-size: 0.875rem; line-height: 1.5;
+}
+.f5-onpage .f5-onpage-label {
+  font: 400 0.6875rem/1 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  letter-spacing: 0.1em; text-transform: uppercase; color: #6f6f78; white-space: nowrap;
+}
+.f5-onpage a { color: #a9a9b1; text-decoration: none; white-space: nowrap; transition: color 160ms; }
+.f5-onpage a:hover, .f5-onpage a:focus-visible { color: #f4f4f5; }
+.f5-onpage a:focus-visible { outline: 2px solid #70abf7; outline-offset: 3px; border-radius: 4px; }
+/* Under a plugin's name at the top of its page */
+.f5-onpage.f5-under-hero { margin-top: 2px; margin-bottom: 4px; }
+/* At the top of a guide, license or studio page */
+.f5-onpage.f5-at-top { margin-bottom: clamp(18px, 3vw, 28px); }
+.f5-onpage.f5-at-top .f5-onpage-row { border-top: 0; padding-top: 14px; }
+/* figure5media.com's guide and license pages open with their own top space: the row sits up in it, near the header. */
+.article > .f5-onpage.f5-at-top { margin-top: calc(4px - clamp(28px, 4vw, 52px)); }
+.lic > .f5-onpage.f5-at-top { margin-top: -40px; }
+@media (max-width: 560px) { .f5-onpage.f5-at-top .f5-onpage-label { display: none; } }
+/* Phones: the hero is centered there, so the row is too */
+@media (max-width: 760px) {
+  .f5-onpage.f5-under-hero .f5-onpage-row { justify-content: center; gap: 6px 18px; }
+  .f5-onpage.f5-under-hero .f5-onpage-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { header.f5h a, .f5-onpage a { transition: none; } }
+@media print { .f5-onpage { display: none; } }

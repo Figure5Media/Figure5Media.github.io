@@ -363,22 +363,20 @@
   .hero, .demo-lede { position: relative; z-index: 2; }
   .demo-wrap { position: relative; z-index: 1; }
 </style>
-<link rel="stylesheet" href="suite-strip.css" data-f5-suite>
+<link rel="stylesheet" href="f5-header.css" data-f5-header>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- f5-suite:start -->
-<nav class="suite" aria-label="Figure 5 plugins"><div class="wrap suite-row"><span class="suite-label" aria-hidden="true">Figure 5 plugins</span><a class="suite-item" data-p="sp" href="https://syncpoint.video/"><img src="syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a><a class="suite-item" data-p="pq" href="https://figure5media.com/pullquote"><img src="pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a><a class="suite-item" data-p="lc" href="https://figure5media.com/legacy-color" aria-current="page"><img src="legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy<span class="suite-long"> Color</span></span></a></div></nav>
-<!-- f5-suite:end -->
-<header class="top follow">
-  <div class="wrap">
+<header class="top f5h follow">
+  <div class="wrap f5h-row">
     <a class="mark" href="./" aria-label="Figure 5, home">FIGURE<sup>5</sup></a>
-    <nav class="links sections" aria-label="Sections">
-      <a href="#first">Read first</a>
-      <a href="#install">Install</a>
-      <a href="#faq">FAQ</a>
+    <nav class="f5h-nav" aria-label="Figure 5 plugins">
+      <a data-p="sp" href="https://syncpoint.video/"><img src="syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
+      <a data-p="pq" href="pullquote.html"><img src="pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="legacy-color.html" aria-current="page"><img src="legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
     </nav>
+    <a class="f5h-contact" href="./#contact">Contact</a>
     <a class="btn small" href="#pricing" data-dl>Download free</a>
   </div>
 </header>
@@ -398,6 +396,7 @@
       <p class="fine">Free · Mac and Windows · Premiere 2026 and later</p>
     </div>
   </div>
+  <nav class="wrap f5-onpage f5-under-hero" aria-label="On this page"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">On this page</span><a href="#first">Read first</a><a href="#install">Install</a><a href="#faq">FAQ</a></div></nav>
 
   <div class="wrap demo-wrap">
     <div class="demo lc" id="lcDemo" aria-label="The Legacy Color panel beside Premiere's Program monitor. A quick Basic Correction, an S-curve in Curves, the color wheels and an HSL key, the picture following each move.">
