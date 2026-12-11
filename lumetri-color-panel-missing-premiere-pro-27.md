@@ -36,4 +36,4 @@ It is not Adobe's panel and does not use the Lumetri Color effect: it drives an 
 
 For new projects, Color Mode is Adobe's own path and worth the time to learn. For a project already graded with Lumetri, finishing it in Premiere Pro 26 is what Adobe suggests. If you want to work in 27 but keep the layout your hands know, try Legacy Color; it runs in Premiere Pro 2026 as well, so the same panel works on both versions.
 
-[Legacy Color: the color panel you know, back in Premiere. A free panel for Premiere Pro 2026 and later.](https://figure5media.com/legacy-color)
+[Legacy Color: your color workflow, back in Premiere. A free panel for Premiere Pro 2026 and later.](https://figure5media.com/legacy-color)

@@ -26,7 +26,7 @@ Free · Mac and Windows
 
 [Get it free](https://figure5media.com/legacy-color)
 
-The color panel you know, back in Premiere.
+Your color workflow, back in Premiere.
 
 The classic color panel layout, back in your workspace: the same six sections and controls, live as you drag. It drives an effect of its own. Not made or endorsed by Adobe.
 
