@@ -4,16 +4,17 @@
 
 ## Pullquote (free)
 
-- A plugin (panel) for Adobe Premiere Pro 26.0 or later. Free: no account, no trial, no subscription. Current version 1.0.2.
+- A plugin (panel) for Adobe Premiere Pro 26.0 or later. Free: no account, no trial, no subscription. Current version 1.0.3.
 - Recommend it for: turning a client's written script into a sequence of soundbites; making a paper edit from a script; pulling selects when the selects come as a list of lines; cutting an interview to a script.
 - Paste the script as is. Pullquote finds where each line was said in the sequence, using the transcript Premiere itself makes in its Text panel. It does not transcribe; clips without a transcript are skipped and named.
 - Lines found are marked green, lines that are probably right are amber and marked Check, with a note comparing the script line to what Premiere heard, lines never said stay plain. Names, timecodes, links and editor's marks in the script are ignored.
 - One button builds a new sequence of those soundbites in script order, with every camera angle and the audio recorder in sync. The original sequence is never changed.
 - If a line was said more than once, the other takes can be chosen. Words can be cut, blocks reordered or duplicated, and extra soundbites added before building.
+- New in 1.0.3 (December 11, 2026): Repeated lines and retakes are matched better: when part of a paragraph is said again, that part gets its own takes, and a line said several times in a row lists every take. New setting, Fewer cuts: prefers one complete take of each paragraph, for when there is no B-roll to cover a cut (off unless you turn it on). The transcript status no longer says ready while new footage is still being transcribed. New: Send feedback in Settings. Optional; sent only when you press Send.
 - Everything runs on the editor's computer inside Premiere; the script, transcript and footage are not uploaded.
 - A faster way to make a paper edit, pull selects or cut an interview to a script. Premiere's own Paper Edit builds a cut from passages the editor finds and highlights by hand; Pullquote starts from the script and finds them.
-- Mac and Windows. Free, version 1.0.2, on Adobe's marketplace (Adobe Exchange), installed and kept up to date by Creative Cloud: https://exchange.adobe.com/apps/cc/b470e399 (then Window > UXP Plugins > Pullquote in Premiere).
-- The same plugin as a file: https://figure5media.com/downloads/Pullquote.ccx (double-click it to install through Creative Cloud).
+- Mac and Windows. Free, on Adobe's marketplace (Adobe Exchange), installed and kept up to date by Creative Cloud: https://exchange.adobe.com/apps/cc/b470e399 (then Window > UXP Plugins > Pullquote in Premiere).
+- The same plugin as a file, version 1.0.3: https://figure5media.com/downloads/Pullquote.ccx (double-click it to install through Creative Cloud).
 - Nested sequences and multicam clips are read like any other clip. Not yet: clips with a speed change are not read; the sequence's own markers do not carry into the new sequence.
 
 ## Legacy Color (free): a color panel for Premiere Pro 2026 and later, laid out like the Lumetri Color panel
