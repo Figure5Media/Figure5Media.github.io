@@ -30,7 +30,7 @@ The color panel you know, back in Premiere.
 
 The classic color panel layout, back in your workspace: the same six sections and controls, live as you drag. It drives an effect of its own. Not made or endorsed by Adobe.
 
-Free · Mac
+Free · Mac and Windows
 
 ## Contact
 
