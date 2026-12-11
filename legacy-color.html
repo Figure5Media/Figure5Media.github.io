@@ -287,8 +287,8 @@
     </div>
     <div class="hero-buy">
       <div class="cta-row">
-        <a class="btn gold" href="/downloads/LegacyColor.pkg" data-dl>Download for Mac</a>
-        <a class="btn gold" href="/downloads/LegacyColor-Windows.zip" data-dl>Download for Windows</a>
+        <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/mac" data-dl>Download for Mac</a>
+        <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/windows" data-dl>Download for Windows</a>
         <span class="soon">Download opens soon</span>
       </div>
       <p class="fine">Free · Mac and Windows · Premiere 2026 and later</p>
@@ -345,11 +345,11 @@
           <li>Mac: signed and notarized by Apple</li>
         </ul>
         <div class="cta-row">
-          <a class="btn gold" href="/downloads/LegacyColor.pkg" data-dl>Download for Mac</a>
-          <a class="btn gold" href="/downloads/LegacyColor-Windows.zip" data-dl>Download for Windows</a>
+          <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/mac" data-dl>Download for Mac</a>
+          <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/windows" data-dl>Download for Windows</a>
           <span class="soon">Download opens soon. <a href="mailto:info@figure5media.com?subject=Legacy%20Color">Email us</a> to hear when.</span>
         </div>
-        <p class="fine"><a href="legacy-color-license.html">License agreement</a> · <a href="/downloads/LegacyColor-Uninstaller.pkg">Mac uninstaller</a> · Windows: the uninstaller is in the zip · Windows version 1.0.2</p>
+        <p class="fine"><a href="legacy-color-license.html">License agreement</a> · <a href="https://count.syncpoint.video/dl/legacy-color/uninstaller">Mac uninstaller</a> · Windows: the uninstaller is in the zip · Windows version 1.0.3</p>
       </div>
     </div>
   </section>
@@ -368,7 +368,7 @@
               <h3 id="install-mac">On Mac</h3>
               <p class="install-sum">3 steps · about a minute</p>
             </div>
-            <a class="btn gold" href="/downloads/LegacyColor.pkg" data-dl aria-label="Download for Mac">Download</a>
+            <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/mac" data-dl aria-label="Download for Mac">Download</a>
           </div>
           <ol class="install-steps">
             <li><b>Quit Premiere</b><span>Run the installer.</span></li>
@@ -383,7 +383,7 @@
               <h3 id="install-win">On Windows</h3>
               <p class="install-sum">3 steps · about a minute</p>
             </div>
-            <a class="btn gold" href="/downloads/LegacyColor-Windows.zip" data-dl aria-label="Download for Windows">Download</a>
+            <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/windows" data-dl aria-label="Download for Windows">Download</a>
           </div>
           <ol class="install-steps">
             <li><b>Extract the zip</b><span>Quit Premiere. Right-click the download, Extract All.</span></li>
@@ -413,8 +413,8 @@
         <details><summary>Will my grade look the same as it did in Lumetri?</summary><p>Close, not identical: most controls match within a shade or two.</p></details>
         <details><summary>What if I send the project to someone without it?</summary><p>The clips play ungraded until they install it. Nothing is lost. Render the graded clips if they can't.</p></details>
         <details><summary>Are Premiere's built-in looks in the Look menu?</summary><p>The standard .cube looks are, with your own. Most others are in a format only Adobe's effect can read.</p></details>
-        <details><summary>Is anything sent anywhere?</summary><p>No project, clip or media. The panel only asks our site whether there is a newer version.</p></details>
-        <details><summary>How do I remove it?</summary><p>Mac: run the <a href="/downloads/LegacyColor-Uninstaller.pkg">uninstaller</a> and restart Premiere. Windows: quit Premiere and double-click Uninstall Legacy Color in the folder you downloaded.</p></details>
+        <details><summary>Is anything sent anywhere?</summary><p>No project, clip or media. The panel asks us whether there is a newer version, saying which version it is and whether it has asked before today, this month or ever, so we can count copies in use. No identifier. Download clicks are counted (a number only; nothing about the visitor is kept).</p></details>
+        <details><summary>How do I remove it?</summary><p>Mac: run the <a href="https://count.syncpoint.video/dl/legacy-color/uninstaller">uninstaller</a> and restart Premiere. Windows: quit Premiere and double-click Uninstall Legacy Color in the folder you downloaded.</p></details>
         <details><summary>Does it work with NVIDIA graphics on Windows?</summary><p>It is built for NVIDIA cards but not yet tested on one. If you try it, <a href="mailto:info@figure5media.com?subject=Legacy%20Color%20on%20NVIDIA">tell us</a> how it goes.</p></details>
         <details><summary>Something isn't right. How do I tell you?</summary><p>In the panel: Settings &gt; Report a Problem. Or write to <a href="mailto:info@figure5media.com">info@figure5media.com</a>.</p></details>
         <details><summary>Can I use my own LUTs?</summary><p>Yes. The Input LUT and Look menus list Premiere's own LUT folders and have Browse&hellip; to pick any .cube file. A LUT you add stays available in the menus.</p></details>
@@ -450,7 +450,7 @@
     function order(which) {
       if (which !== "win" && which !== "mac") return;
       [].slice.call(document.querySelectorAll(".cta-row")).forEach(function (row) {
-        var mac = row.querySelector('a[href$=".pkg"][data-dl]'), win = row.querySelector('a[href$=".zip"][data-dl]');
+        var mac = row.querySelector('a[href$="/legacy-color/mac"][data-dl]'), win = row.querySelector('a[href$="/legacy-color/windows"][data-dl]');
         if (!mac || !win) return;
         if (which === "win") row.insertBefore(win, mac); else row.insertBefore(mac, win);
         var on = which === "win" ? win : mac, off = which === "win" ? mac : win;

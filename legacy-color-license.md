@@ -1,14 +1,17 @@
 # License Agreement
 
-Effective December 7, 2026 · Figure 5 LLC
+Effective December 10, 2026 · Figure 5 LLC
 
 Figure 5 LLC ("we") makes Legacy Color ("the software": the panel and the Legacy Color effect that comes with it). By
 installing or using it, you agree to these terms.
 
-## 1. You may use it, free
+## 1. You may use it, free for now
 
 You may install and use the software with Adobe Premiere, free of charge, for your own editing work, including paid
-work for clients. We keep all rights in the software and its code; it is licensed to you, not sold.
+work for clients. The software is offered free of charge at our discretion, and we make no promise that it will stay
+free: we may start charging for it, for later versions or features, or for continued use of a version you already have
+(see Section 5). You are never charged unless you choose to buy. We keep all rights in the software and its code; it is
+licensed to you, not sold.
 
 ## 2. Your projects depend on it
 
@@ -27,16 +30,22 @@ that right regardless of this agreement.
 ## 4. Your data
 
 Your project, clips and media stay on your computer; the software sends none of them anywhere. Auto, Color Match and
-Face Detection work on your computer only. From time to time the panel requests one small file from figure5media.com
-to learn whether there is a newer version or a notice from us. That request tells us only which version is asking;
-like any website visit, our web host sees your internet address.
+Face Detection work on your computer only. When the panel opens, and from time to time while it is open, it requests
+one small file from us (from count.syncpoint.video, or from our website, figure5media.com) to learn whether there is
+a newer version or a notice from us. That request says which version is asking, and whether it is this copy's first
+request ever, its first this month and its first today, so that we can count how many copies are in use. It contains
+nothing else: no identifier, and nothing about you, your computer or your work. Like any visit to a website, it
+reaches our web host from your internet address. If you enter an unlock code, the panel sends that code and a
+scrambled number standing for your computer (nothing readable) to our code service, to check the code and limit it
+to two computers.
 
-## 5. Updates, notices, and retiring a version
+## 5. Updates, notices, retiring a version, and unlock codes
 
-We may update the software, show notices in the panel (including offers for our other products), stop offering it,
-or start charging for later versions or features (you will never be charged unless you choose to buy). If a version
-has a bug that could damage work, we may retire it: it then shows a notice and stops making new changes until you
-update. **Grades already on your clips keep working; retiring a version never removes or changes them.**
+We may update the software, show notices in the panel (including offers for our other products), or stop offering it.
+We may, for any reason, retire a version, or require a paid unlock code to keep using it, including because a paid
+version is available. A retired version, or one that needs a code you have not entered, shows a notice and stops
+making new changes. **Grades already on your clips keep working; retiring a version or requiring a code never removes
+or changes them.** You are never charged unless you choose to buy.
 
 ## 6. No warranty
 

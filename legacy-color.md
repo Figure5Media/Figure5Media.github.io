@@ -20,7 +20,7 @@ Free. No trial, no account, no subscription. Every control, no limits. Nothing i
 
 - Mac: https://figure5media.com/downloads/LegacyColor.pkg (signed and notarized by Apple). Uninstaller:
   https://figure5media.com/downloads/LegacyColor-Uninstaller.pkg
-- Windows: https://figure5media.com/downloads/LegacyColor-Windows.zip (version 1.0.2; the uninstaller is in the zip)
+- Windows: https://figure5media.com/downloads/LegacyColor-Windows.zip (version 1.0.3; the uninstaller is in the zip)
 
 ## Install
 
@@ -53,7 +53,7 @@ Good to know on Windows:
   Render the graded clips if they can't.
 - **Are Premiere's built-in looks in the Look menu?** The standard .cube looks are, with your own. Most others are in
   a format only Adobe's effect can read.
-- **Is anything sent anywhere?** No project, clip or media. The panel only asks our site whether there is a newer version.
+- **Is anything sent anywhere?** No project, clip or media. The panel asks us whether there is a newer version, saying which version it is and whether it has asked before today, this month or ever, so we can count copies in use. No identifier. Download clicks are counted (a number only; nothing about the visitor is kept).
 - **How do I remove it?** Mac: run the uninstaller and restart Premiere. Windows: quit Premiere and double-click
   Uninstall Legacy Color in the folder you downloaded.
 - **Does it work with NVIDIA graphics on Windows?** It is built for NVIDIA cards but not yet tested on one. If you try
