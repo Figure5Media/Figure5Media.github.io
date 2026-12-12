@@ -337,6 +337,8 @@ main > section.cards { border-top: 0; padding-block: clamp(14px, 2vw, 24px) clam
 .hero-name { display: grid; gap: 10px; justify-items: start; }
 .hero-buy { display: grid; gap: 10px; justify-items: end; }
 .hero-buy .fine { text-align: right; }
+/* Mac and Windows side by side, not stacked (Michael, 2026-12-11); the words beside them wrap instead */
+@media (min-width: 900px) { .hero-buy { flex: none; } .hero-buy .cta-row { flex-wrap: nowrap; } .hero-buy .cta-row .btn { white-space: nowrap; } }
 .hero h1 { font-size: clamp(2.5rem, 6vw, 3.5rem); font-weight: 750; line-height: 0.95; letter-spacing: -0.045em; }
 .hero .tagline { font-size: clamp(1.25rem, 2.6vw, 1.625rem); }
 /* The header's button is always there, at the far right: a quiet link like the others while the top's own button
