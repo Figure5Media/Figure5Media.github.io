@@ -68,18 +68,6 @@
       }
     },
     {
-      "@type": "VideoObject",
-      "@id": "https://figure5media.com/legacy-color#video",
-      "name": "Lumetri Color Panel Missing in Premiere 2027? Try Legacy Color (Free)",
-      "description": "A walkthrough of Legacy Color, a free panel and effect for Adobe Premiere Pro laid out like the Lumetri Color panel that Premiere Pro 27 retired. Not made or endorsed by Adobe.",
-      "thumbnailUrl": "https://figure5media.com/images/legacy-color-video.jpg",
-      "uploadDate": "2026-12-11",
-      "duration": "PT3M42S",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/HTUKffbGcdE",
-      "url": "https://youtu.be/HTUKffbGcdE",
-      "about": { "@id": "https://figure5media.com/legacy-color#app" }
-    },
-    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {
@@ -434,7 +422,7 @@
       <p class="fine">Free · Mac and Windows · Premiere 2026 and later</p>
     </div>
   </div>
-  <nav class="wrap f5-onpage f5-under-hero" aria-label="On this page"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">On this page</span><a href="#video">Video</a><a href="#first">Read first</a><a href="#install">Install</a><a href="#faq">FAQ</a></div></nav>
+  <nav class="wrap f5-onpage f5-under-hero" aria-label="On this page"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">On this page</span><a href="#first">Read first</a><a href="#install">Install</a><a href="#faq">FAQ</a></div></nav>
 
   <div class="wrap demo-wrap">
     <div class="demo lc" id="lcDemo" aria-label="The Legacy Color panel beside Premiere's Program monitor. A quick Basic Correction, an S-curve in Curves, the color wheels and an HSL key, the picture following each move.">
@@ -454,50 +442,6 @@
     </div>
     <p class="lede demo-lede">Premiere Pro 27 retired the Lumetri Color panel. Legacy Color is a free panel laid out like it, for Premiere Pro 2026 and later on Mac and Windows: <strong>the same controls, in the same places.</strong></p>
   </div>
-
-  <section id="video">
-    <div class="wrap">
-      <div class="head center">
-        <h2>Watch the <em>demo</em></h2>
-      </div>
-      <div class="lcvid" id="lcVid">
-        <a href="https://youtu.be/HTUKffbGcdE" aria-label="Play the Legacy Color demo, 3 minutes 42 seconds">
-          <img src="images/legacy-color-video.jpg" alt="Legacy Color demo: your Lumetri workflow is back, free for Premiere 27" width="1920" height="1080" loading="lazy">
-          <span class="lcvid-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#111"/></svg></span>
-        </a>
-      </div>
-      <p class="fine lcvid-note">3 min 42 sec · Plays from YouTube · Footage in the demo is AI-generated</p>
-    </div>
-  </section>
-  <style>
-    .lcvid { position: relative; max-width: 960px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #000; border: 1px solid rgba(255,255,255,.14); }
-    .lcvid a { display: block; width: 100%; height: 100%; }
-    .lcvid img, .lcvid iframe { display: block; width: 100%; height: 100%; border: 0; object-fit: cover; }
-    .lcvid-play { position: absolute; left: 50%; top: 50%; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; background: #f2c21c; display: grid; place-items: center; box-shadow: 0 10px 40px rgba(0,0,0,.6); transition: transform .15s; }
-    .lcvid-play svg { width: 48px; height: 48px; }
-    .lcvid a:hover .lcvid-play { transform: scale(1.08); }
-    .lcvid a:focus-visible { outline: 3px solid #f2c21c; outline-offset: -3px; }
-    .lcvid-note { text-align: center; margin-top: 14px; }
-    @media (max-width: 600px) { .lcvid-play { width: 64px; height: 64px; margin: -32px 0 0 -32px; } .lcvid-play svg { width: 34px; height: 34px; } }
-    @media (prefers-reduced-motion: reduce) { .lcvid-play { transition: none; } }
-  </style>
-  <script>
-    // YouTube is only contacted once the visitor presses play. Without JavaScript the picture is a plain link to the video.
-    (function () {
-      var box = document.getElementById("lcVid"), a = box.querySelector("a");
-      a.addEventListener("click", function (e) {
-        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
-        e.preventDefault();
-        var f = document.createElement("iframe");
-        f.src = "https://www.youtube-nocookie.com/embed/HTUKffbGcdE?autoplay=1&rel=0";
-        f.title = "Legacy Color demo";
-        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-        f.referrerPolicy = "strict-origin-when-cross-origin";
-        f.allowFullscreen = true;
-        box.replaceChildren(f); f.focus();
-      });
-    })();
-  </script>
 
   <section id="first">
     <div class="wrap">

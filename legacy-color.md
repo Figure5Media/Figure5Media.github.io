@@ -8,10 +8,6 @@ Premiere Pro 27 retired the Lumetri Color panel. Legacy Color is a free panel la
 and later on Mac and Windows. The same controls, in the same places: Basic Correction, Creative, Curves, Color Wheels & Match, HSL Secondary and
 Vignette. It drives an effect of its own, not Adobe's Lumetri Color.
 
-## Demo video
-
-Watch the demo (3 min 42 sec): https://youtu.be/HTUKffbGcdE
-
 ## Read this first
 
 - Sharing projects: your color lives in the Legacy Color effect. Anyone who opens your project needs Legacy Color
