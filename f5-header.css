@@ -22,8 +22,8 @@ header.f5h a { -webkit-tap-highlight-color: transparent; }
 
 /* The logo: as both sites draw it today */
 header.f5h a.mark {
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; font-size: 1.125rem; font-weight: 900; font-stretch: 125%;
-  letter-spacing: 0.055em; line-height: 1; color: #f7f7f5; text-decoration: none;
+  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; font-size: 1.125rem; font-weight: 900; font-stretch: 106%;
+  letter-spacing: 0.035em; line-height: 1; color: #f7f7f5; text-decoration: none;
   display: inline-flex; align-items: flex-start; gap: 0; margin: 0 auto 0 0; padding: 0;
 }
 header.f5h a.mark sup {
@@ -111,3 +111,7 @@ header.f5h .f5h-row .btn { margin-left: -8px; flex: none; }
 }
 @media (prefers-reduced-motion: reduce) { header.f5h a, .f5-onpage a { transition: none; } }
 @media print { .f5-onpage { display: none; } }
+
+/* The Figure 5 logo's 5, as drawn 2026-12-11. It stays the text "5" for readers and search; the drawing is shown in its place. */
+header.f5h a.mark sup { width: 0.67em; height: 0.8em; margin-left: 0.15em !important; overflow: hidden; text-indent: -9em; letter-spacing: 0; background: #ffc21f;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0.12 0 17.88 21.5'%3E%3Cpath d='M1.936 0L16.5 0L16.5 4.5L5.839 4.5L5.468 7.1C6.552 6.714 7.746 6.5 9 6.5C13.971 6.5 18 9.858 18 14C18 18.142 13.971 21.5 9 21.5C4.561 21.5 0.873 18.823 0.135 15.3L5.664 15.3C6.262 16.306 7.531 17 9 17C11.043 17 12.7 15.657 12.7 14C12.7 12.343 11.043 11 9 11C7.531 11 6.262 11.694 5.664 12.7L0.122 12.7Z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0.12 0 17.88 21.5'%3E%3Cpath d='M1.936 0L16.5 0L16.5 4.5L5.839 4.5L5.468 7.1C6.552 6.714 7.746 6.5 9 6.5C13.971 6.5 18 9.858 18 14C18 18.142 13.971 21.5 9 21.5C4.561 21.5 0.873 18.823 0.135 15.3L5.664 15.3C6.262 16.306 7.531 17 9 17C11.043 17 12.7 15.657 12.7 14C12.7 12.343 11.043 11 9 11C7.531 11 6.262 11.694 5.664 12.7L0.122 12.7Z'/%3E%3C/svg%3E") center / contain no-repeat; }
