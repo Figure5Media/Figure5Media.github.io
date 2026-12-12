@@ -27,7 +27,7 @@ Free. No trial, no account, no subscription. Every control, no limits. Nothing i
 
 - Mac: https://figure5media.com/downloads/LegacyColor.pkg (signed and notarized by Apple). Uninstaller:
   https://figure5media.com/downloads/LegacyColor-Uninstaller.pkg
-- Windows: https://figure5media.com/downloads/LegacyColor-Windows.zip (version 1.0.3; the uninstaller is in the zip)
+- Windows: https://figure5media.com/downloads/LegacyColor-Windows.zip (version 1.0.4; the uninstaller is in the zip)
 
 ## Install
 
@@ -53,6 +53,7 @@ Good to know on Windows:
 
 ## Questions
 
+- **Can I export my grade as a LUT?** Yes. Choose Export .cube… in the panel's menu. Sharpening, the vignette and HSL Secondary's mask, blur and denoise can't go in a LUT and are left out.
 - **What happened to the Lumetri Color panel in Premiere Pro 27?** Adobe retired it in Premiere 27.0. Adobe says the Lumetri Color effect remains available: clips graded with it keep their adjustments, and you can still change them in the Properties panel (Effects tab, Lumetri Color card) or in Effect Controls. In our use of Premiere Pro 27.0, that card shows basic sliders only, no curves or color wheels. Color work in 27 has moved to Adobe's new Color Mode. [What changed, and your options](https://figure5media.com/lumetri-color-panel-missing-premiere-pro-27).
 - **How do I get the Lumetri Color panel back in Premiere Pro 27?** Adobe's panel isn't part of Premiere Pro 27, but you can work in the same layout with Legacy Color: a free panel for Mac and Windows, opened from Window > UXP Plugins > Legacy Color. It has the same sections in the same order: Basic Correction, Creative, Curves, Color Wheels & Match, HSL Secondary and Vignette. It is a look-alike that drives an effect of its own, not Adobe's panel.
 - **Is the color identical to Lumetri?** Close, not identical. Legacy Color is its own effect with its own color math, tuned by measuring against Lumetri control by control. Most controls match within a shade or two, and we keep closing the gaps. Being independent is the point: it doesn't break when Adobe changes Lumetri.
