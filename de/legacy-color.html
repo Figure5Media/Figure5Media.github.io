@@ -68,6 +68,18 @@
       }
     },
     {
+      "@type": "VideoObject",
+      "@id": "https://figure5media.com/de/legacy-color#video",
+      "name": "Lumetri Color Panel Missing in Premiere 2027? Try Legacy Color (Free)",
+      "description": "Ein Rundgang durch Legacy Color, ein kostenloses Bedienfeld mit Effekt für Adobe Premiere Pro, aufgebaut wie das Bedienfeld „Lumetri-Farbe“, das Premiere Pro 27 eingestellt hat. Nicht von Adobe hergestellt oder befürwortet.",
+      "thumbnailUrl": "https://figure5media.com/images/legacy-color-video.jpg",
+      "uploadDate": "2026-12-11",
+      "duration": "PT3M39S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/wpojwBJTO-w",
+      "url": "https://youtu.be/wpojwBJTO-w",
+      "about": { "@id": "https://figure5media.com/de/legacy-color#app" }
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {
@@ -400,8 +412,8 @@
     <a class="mark" href="../" aria-label="Figure 5, Startseite">FIGURE<sup>5</sup></a>
     <nav class="f5h-nav" aria-label="Figure 5 Plug-ins">
       <a data-p="sp" href="https://syncpoint.video/"><img src="../syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
-      <a data-p="pq" href="../pullquote.html"><img src="../pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
-      <a data-p="lc" href="legacy-color.html" aria-current="page"><img src="../legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+      <a data-p="pq" href="../pullquote"><img src="../pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="legacy-color" aria-current="page"><img src="../legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
     </nav>
     <a class="f5h-contact" href="../#contact">Kontakt</a>
     <a class="btn small" href="#pricing" data-dl>Kostenloser Download</a>
@@ -425,7 +437,7 @@
       <p class="fine lang-ui">Das Bedienfeld von Legacy Color selbst ist auf Englisch.</p>
     </div>
   </div>
-  <nav class="wrap f5-onpage f5-under-hero" aria-label="Auf dieser Seite"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">Auf dieser Seite</span><a href="#first">Zuerst lesen</a><a href="#install">Installation</a><a href="#faq">Fragen</a></div></nav>
+  <nav class="wrap f5-onpage f5-under-hero" aria-label="Auf dieser Seite"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">Auf dieser Seite</span><a href="#video">Video</a><a href="#first">Zuerst lesen</a><a href="#install">Installation</a><a href="#faq">Fragen</a></div></nav>
 
   <div class="wrap demo-wrap">
     <div class="demo lc" id="lcDemo" aria-label="Das Bedienfeld Legacy Color neben dem Programmmonitor von Premiere. Ein paar Regler unter „Einfache Korrektur“, eine S-Kurve unter „Kurven“, die Farbräder und ein HSL-Key; das Bild folgt jeder Änderung.">
@@ -445,6 +457,48 @@
     </div>
     <p class="lede demo-lede">Premiere Pro 27 hat das Bedienfeld „Lumetri-Farbe“ eingestellt. Legacy Color ist ein kostenloses Bedienfeld, das wie dieses aufgebaut ist, für Premiere Pro 2026 und neuer auf Mac und Windows: <strong>dieselben Einstellungen an denselben Stellen.</strong></p>
   </div>
+
+  <section id="video">
+    <div class="wrap">
+      <div class="head center">
+        <h2><em>Demo</em> ansehen</h2>
+      </div>
+      <div class="lcvid" id="lcVid">
+        <a href="https://youtu.be/wpojwBJTO-w" aria-label="Legacy-Color-Demo abspielen, 3 Minuten 39 Sekunden">
+          <img src="../images/legacy-color-video.jpg" alt="Legacy Color Demo: dein Lumetri-Workflow ist zurück, kostenlos für Premiere 27" width="1920" height="1080" loading="lazy">
+          <span class="lcvid-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#111"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+  <style>
+    .lcvid { position: relative; max-width: 960px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #000; border: 1px solid rgba(255,255,255,.14); }
+    .lcvid a { display: block; width: 100%; height: 100%; }
+    .lcvid img, .lcvid iframe { display: block; width: 100%; height: 100%; border: 0; object-fit: cover; }
+    .lcvid-play { position: absolute; left: 50%; top: 50%; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; background: #f2c21c; display: grid; place-items: center; box-shadow: 0 10px 40px rgba(0,0,0,.6); transition: transform .15s; }
+    .lcvid-play svg { width: 48px; height: 48px; }
+    .lcvid a:hover .lcvid-play { transform: scale(1.08); }
+    .lcvid a:focus-visible { outline: 3px solid #f2c21c; outline-offset: -3px; }
+    @media (max-width: 600px) { .lcvid-play { width: 64px; height: 64px; margin: -32px 0 0 -32px; } .lcvid-play svg { width: 34px; height: 34px; } }
+    @media (prefers-reduced-motion: reduce) { .lcvid-play { transition: none; } }
+  </style>
+  <script>
+    // YouTube is only contacted once the visitor presses play. Without JavaScript the picture is a plain link to the video.
+    (function () {
+      var box = document.getElementById("lcVid"), a = box.querySelector("a");
+      a.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        var f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/wpojwBJTO-w?autoplay=1&rel=0";
+        f.title = "Legacy Color Demo";
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.referrerPolicy = "strict-origin-when-cross-origin";
+        f.allowFullscreen = true;
+        box.replaceChildren(f); f.focus();
+      });
+    })();
+  </script>
 
   <section id="first">
     <div class="wrap">
@@ -481,7 +535,7 @@
           <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/windows" data-dl>Download für Windows</a>
           <span class="soon">Download bald verfügbar. <a href="mailto:support@figure5media.com?subject=Legacy%20Color">Schreib uns</a>, dann sagen wir dir Bescheid.</span>
         </div>
-        <p class="fine"><a href="../legacy-color-license.html">Lizenzvereinbarung (auf Englisch)</a> · <a href="https://count.syncpoint.video/dl/legacy-color/uninstaller">Deinstallationsprogramm für Mac</a> · Windows: Das Deinstallationsprogramm liegt in der ZIP-Datei · Windows-Version 1.0.3</p>
+        <p class="fine"><a href="../legacy-color-license">Lizenzvereinbarung (auf Englisch)</a> · <a href="https://count.syncpoint.video/dl/legacy-color/uninstaller">Deinstallationsprogramm für Mac</a> · Windows: Das Deinstallationsprogramm liegt in der ZIP-Datei · Windows-Version 1.0.3</p>
       </div>
     </div>
   </section>
@@ -541,7 +595,7 @@
     <div class="wrap faq-grid">
       <h2>Fragen</h2>
       <div class="faq">
-        <details><summary>Was ist mit dem Bedienfeld „Lumetri-Farbe“ in Premiere Pro 27 passiert?</summary><p>Adobe hat es in Premiere 27.0 eingestellt. Laut Adobe bleibt der Effekt „Lumetri-Farbe“ verfügbar: Clips, die damit korrigiert wurden, behalten ihre Einstellungen, und du kannst sie weiterhin im Bedienfeld „Eigenschaften“ (Registerkarte „Effekte“, Karte „Lumetri-Farbe“) oder in den Effekteinstellungen ändern. Bei unserer Arbeit mit Premiere Pro 27.0 zeigt diese Karte nur einfache Regler, keine Kurven und keine Farbräder. Die Farbarbeit ist in 27 in Adobes neuen Farbmodus umgezogen. <a href="lumetri-color-panel-missing-premiere-pro-27.html">Was sich geändert hat und welche Möglichkeiten du hast</a>.</p></details>
+        <details><summary>Was ist mit dem Bedienfeld „Lumetri-Farbe“ in Premiere Pro 27 passiert?</summary><p>Adobe hat es in Premiere 27.0 eingestellt. Laut Adobe bleibt der Effekt „Lumetri-Farbe“ verfügbar: Clips, die damit korrigiert wurden, behalten ihre Einstellungen, und du kannst sie weiterhin im Bedienfeld „Eigenschaften“ (Registerkarte „Effekte“, Karte „Lumetri-Farbe“) oder in den Effekteinstellungen ändern. Bei unserer Arbeit mit Premiere Pro 27.0 zeigt diese Karte nur einfache Regler, keine Kurven und keine Farbräder. Die Farbarbeit ist in 27 in Adobes neuen Farbmodus umgezogen. <a href="lumetri-color-panel-missing-premiere-pro-27">Was sich geändert hat und welche Möglichkeiten du hast</a>.</p></details>
         <details><summary>Wie bekomme ich das Bedienfeld „Lumetri-Farbe“ in Premiere Pro 27 zurück?</summary><p>Adobes Bedienfeld gehört nicht zu Premiere Pro 27, aber mit Legacy Color kannst du im selben Aufbau arbeiten: ein kostenloses Bedienfeld für Mac und Windows, das du über Fenster &gt; UXP-Plug-ins &gt; Legacy Color (englische Oberfläche: Window &gt; UXP Plugins &gt; Legacy Color) öffnest. Es hat dieselben Abschnitte in derselben Reihenfolge: Einfache Korrektur, Kreativ, Kurven, Farbräder und Farbabgleich, HSL Sekundär und Vignette. Es sieht ähnlich aus und steuert einen eigenen Effekt; es ist nicht Adobes Bedienfeld.</p></details>
         <details><summary>Sind die Farben identisch mit Lumetri?</summary><p>Ähnlich, aber nicht identisch. Legacy Color ist ein eigener Effekt mit eigener Farbberechnung, abgestimmt durch Messungen im Vergleich mit Lumetri, Einstellung für Einstellung. Die meisten Einstellungen stimmen bis auf ein oder zwei Nuancen überein, und wir verringern die Unterschiede weiter. Das ist der Sinn der Unabhängigkeit: Legacy Color geht nicht kaputt, wenn Adobe Lumetri ändert.</p></details>
         <details><summary>Ändert es meine bestehenden Lumetri-Farbkorrekturen?</summary><p>Nein. Lumetri-Farbkorrekturen bleiben in Lumetri. Neue Farbkorrekturen, die du in Legacy Color machst, bleiben in Legacy Color.</p></details>
@@ -563,15 +617,15 @@
 
 <footer>
   <div class="wrap">
-    <nav class="lang-switch" data-lang-switch aria-label="Sprache"><a href="../legacy-color.html" hreflang="en" lang="en">English</a><a href="../de/legacy-color.html" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="../es/legacy-color.html" hreflang="es" lang="es">Español</a><a href="../fr/legacy-color.html" hreflang="fr" lang="fr">Français</a><a href="../pt-BR/legacy-color.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../ja/legacy-color.html" hreflang="ja" lang="ja">日本語</a><a href="../ko/legacy-color.html" hreflang="ko" lang="ko">한국어</a></nav>
+    <nav class="lang-switch" data-lang-switch aria-label="Sprache"><a href="../legacy-color" hreflang="en" lang="en">English</a><a href="../de/legacy-color" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="../es/legacy-color" hreflang="es" lang="es">Español</a><a href="../fr/legacy-color" hreflang="fr" lang="fr">Français</a><a href="../pt-BR/legacy-color" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../ja/legacy-color" hreflang="ja" lang="ja">日本語</a><a href="../ko/legacy-color" hreflang="ko" lang="ko">한국어</a></nav>
     <p class="lang-support">Das Bedienfeld von Legacy Color selbst ist auf Englisch. Support gibt es auf Englisch unter support@figure5media.com.</p>
     <p>© 2026 Figure 5 LLC. Adobe, Premiere, Premiere Pro und Lumetri sind Marken von Adobe. Legacy Color ist nicht mit Adobe verbunden und wird nicht von Adobe befürwortet.<br><span class="lang-orig" lang="en">Adobe, Premiere, Premiere Pro and Lumetri are trademarks of Adobe. Legacy Color is not affiliated with or endorsed by Adobe.</span></p>
     <nav aria-label="Footer">
       <a href="../">Figure 5</a>
       <a href="https://syncpoint.video/">Syncpoint</a>
-      <a href="../pullquote.html">Pullquote</a>
+      <a href="../pullquote">Pullquote</a>
       <a href="mailto:support@figure5media.com">E-Mail</a>
-      <a href="../privacy.html">Datenschutz (auf Englisch)</a>
+      <a href="../privacy">Datenschutz (auf Englisch)</a>
     </nav>
   </div>
 </footer>

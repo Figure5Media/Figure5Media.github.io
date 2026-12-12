@@ -68,6 +68,18 @@
       }
     },
     {
+      "@type": "VideoObject",
+      "@id": "https://figure5media.com/ja/legacy-color#video",
+      "name": "Lumetri Color Panel Missing in Premiere 2027? Try Legacy Color (Free)",
+      "description": "Legacy Color の紹介動画。Premiere Pro 27 で廃止された Lumetri カラーパネルと同じレイアウトの、Adobe Premiere Pro 用の無料パネルとエフェクトです。Adobe が開発・承認したものではありません。",
+      "thumbnailUrl": "https://figure5media.com/images/legacy-color-video.jpg",
+      "uploadDate": "2026-12-11",
+      "duration": "PT3M39S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/wpojwBJTO-w",
+      "url": "https://youtu.be/wpojwBJTO-w",
+      "about": { "@id": "https://figure5media.com/ja/legacy-color#app" }
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {
@@ -400,8 +412,8 @@
     <a class="mark" href="../" aria-label="Figure 5 ホーム">FIGURE<sup>5</sup></a>
     <nav class="f5h-nav" aria-label="Figure 5 のプラグイン">
       <a data-p="sp" href="https://syncpoint.video/"><img src="../syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
-      <a data-p="pq" href="../pullquote.html"><img src="../pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
-      <a data-p="lc" href="legacy-color.html" aria-current="page"><img src="../legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+      <a data-p="pq" href="../pullquote"><img src="../pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="legacy-color" aria-current="page"><img src="../legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
     </nav>
     <a class="f5h-contact" href="../#contact">お問い合わせ</a>
     <a class="btn small" href="#pricing" data-dl>無料ダウンロード</a>
@@ -425,7 +437,7 @@
       <p class="fine lang-ui">Legacy Color のパネル自体は英語表示です。</p>
     </div>
   </div>
-  <nav class="wrap f5-onpage f5-under-hero" aria-label="このページの内容"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">このページの内容</span><a href="#first">はじめに</a><a href="#install">インストール</a><a href="#faq">よくある質問</a></div></nav>
+  <nav class="wrap f5-onpage f5-under-hero" aria-label="このページの内容"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">このページの内容</span><a href="#video">動画</a><a href="#first">はじめに</a><a href="#install">インストール</a><a href="#faq">よくある質問</a></div></nav>
 
   <div class="wrap demo-wrap">
     <div class="demo lc" id="lcDemo" aria-label="Premiere のプログラムモニターの横に表示した Legacy Color パネル。基本補正での簡単な調整、カーブでの S 字カーブ、カラーホイール、HSL キーを順に操作し、操作ごとに映像が変わります。">
@@ -445,6 +457,48 @@
     </div>
     <p class="lede demo-lede">Premiere Pro 27 で Lumetri カラーパネルは廃止されました。Legacy Color は、それと同じレイアウトの無料パネルです。Premiere Pro 2026 以降、Mac と Windows に対応しています。<strong>同じコントロールが、同じ場所にあります。</strong></p>
   </div>
+
+  <section id="video">
+    <div class="wrap">
+      <div class="head center">
+        <h2><em>デモ</em>を見る</h2>
+      </div>
+      <div class="lcvid" id="lcVid">
+        <a href="https://youtu.be/wpojwBJTO-w" aria-label="Legacy Color のデモを再生（3 分 39 秒）">
+          <img src="../images/legacy-color-video.jpg" alt="Legacy Color のデモ：Lumetri のワークフローが復活、Premiere 27 用に無料" width="1920" height="1080" loading="lazy">
+          <span class="lcvid-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#111"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+  <style>
+    .lcvid { position: relative; max-width: 960px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #000; border: 1px solid rgba(255,255,255,.14); }
+    .lcvid a { display: block; width: 100%; height: 100%; }
+    .lcvid img, .lcvid iframe { display: block; width: 100%; height: 100%; border: 0; object-fit: cover; }
+    .lcvid-play { position: absolute; left: 50%; top: 50%; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; background: #f2c21c; display: grid; place-items: center; box-shadow: 0 10px 40px rgba(0,0,0,.6); transition: transform .15s; }
+    .lcvid-play svg { width: 48px; height: 48px; }
+    .lcvid a:hover .lcvid-play { transform: scale(1.08); }
+    .lcvid a:focus-visible { outline: 3px solid #f2c21c; outline-offset: -3px; }
+    @media (max-width: 600px) { .lcvid-play { width: 64px; height: 64px; margin: -32px 0 0 -32px; } .lcvid-play svg { width: 34px; height: 34px; } }
+    @media (prefers-reduced-motion: reduce) { .lcvid-play { transition: none; } }
+  </style>
+  <script>
+    // YouTube is only contacted once the visitor presses play. Without JavaScript the picture is a plain link to the video.
+    (function () {
+      var box = document.getElementById("lcVid"), a = box.querySelector("a");
+      a.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        var f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/wpojwBJTO-w?autoplay=1&rel=0";
+        f.title = "Legacy Color のデモ";
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.referrerPolicy = "strict-origin-when-cross-origin";
+        f.allowFullscreen = true;
+        box.replaceChildren(f); f.focus();
+      });
+    })();
+  </script>
 
   <section id="first">
     <div class="wrap">
@@ -481,7 +535,7 @@
           <a class="btn gold" href="https://count.syncpoint.video/dl/legacy-color/windows" data-dl>Windows 版をダウンロード</a>
           <span class="soon">まもなくダウンロード開始。開始時にお知らせを希望する方は<a href="mailto:support@figure5media.com?subject=Legacy%20Color">メールでご連絡ください</a>。</span>
         </div>
-        <p class="fine"><a href="../legacy-color-license.html">使用許諾契約（英語）</a> · <a href="https://count.syncpoint.video/dl/legacy-color/uninstaller">Mac 版アンインストーラー</a> · Windows 版：アンインストーラーは zip ファイルに含まれています · Windows 版バージョン 1.0.3</p>
+        <p class="fine"><a href="../legacy-color-license">使用許諾契約（英語）</a> · <a href="https://count.syncpoint.video/dl/legacy-color/uninstaller">Mac 版アンインストーラー</a> · Windows 版：アンインストーラーは zip ファイルに含まれています · Windows 版バージョン 1.0.3</p>
       </div>
     </div>
   </section>
@@ -541,7 +595,7 @@
     <div class="wrap faq-grid">
       <h2>よくある質問</h2>
       <div class="faq">
-        <details><summary>Premiere Pro 27 で Lumetri カラーパネルはどうなったのですか？</summary><p>Premiere 27.0 で Adobe が廃止しました。Adobe によると、Lumetri カラーエフェクトは引き続き使用できます。このエフェクトでグレーディングしたクリップの調整はそのまま残り、プロパティパネル（「エフェクト」タブの「Lumetri カラー」カード）またはエフェクトコントロールパネルで変更することもできます。私たちが Premiere Pro 27.0 で使った範囲では、このカードには基本的なスライダーしかなく、カーブやカラーホイールはありません。バージョン 27 のカラー作業は、Adobe の新しいカラーモードに移りました。 <a href="lumetri-color-panel-missing-premiere-pro-27.html">変更点と選択肢</a>。</p></details>
+        <details><summary>Premiere Pro 27 で Lumetri カラーパネルはどうなったのですか？</summary><p>Premiere 27.0 で Adobe が廃止しました。Adobe によると、Lumetri カラーエフェクトは引き続き使用できます。このエフェクトでグレーディングしたクリップの調整はそのまま残り、プロパティパネル（「エフェクト」タブの「Lumetri カラー」カード）またはエフェクトコントロールパネルで変更することもできます。私たちが Premiere Pro 27.0 で使った範囲では、このカードには基本的なスライダーしかなく、カーブやカラーホイールはありません。バージョン 27 のカラー作業は、Adobe の新しいカラーモードに移りました。 <a href="lumetri-color-panel-missing-premiere-pro-27">変更点と選択肢</a>。</p></details>
         <details><summary>Premiere Pro 27 で Lumetri カラーパネルを取り戻すにはどうすればよいですか？</summary><p>Adobe のパネルは Premiere Pro 27 には含まれていませんが、Legacy Color を使えば同じレイアウトで作業できます。Mac と Windows 用の無料パネルで、ウィンドウ &gt; UXP プラグイン &gt; Legacy Color（Window &gt; UXP Plugins &gt; Legacy Color）から開きます。同じセクションが同じ順番で並んでいます：基本補正、クリエイティブ、カーブ、カラーホイールとカラーマッチ、HSL セカンダリ、ビネット。見た目を似せたパネルで、独自のエフェクトを操作します。Adobe のパネルではありません。</p></details>
         <details><summary>カラーは Lumetri とまったく同じですか？</summary><p>近いですが、まったく同じではありません。Legacy Color は独自のカラー演算を持つ独自のエフェクトで、コントロールごとに Lumetri と比較測定しながら調整しています。ほとんどのコントロールで差は 1〜2 段階程度で、その差も縮め続けています。独立しているのが強みです。Adobe が Lumetri を変更しても、その影響を受けません。</p></details>
         <details><summary>既存の Lumetri のグレーディングは変わりますか？</summary><p>いいえ。Lumetri のグレーディングは Lumetri に残ります。Legacy Color で新しく行ったグレーディングは Legacy Color に保存されます。</p></details>
@@ -563,15 +617,15 @@
 
 <footer>
   <div class="wrap">
-    <nav class="lang-switch" data-lang-switch aria-label="言語"><a href="../legacy-color.html" hreflang="en" lang="en">English</a><a href="../de/legacy-color.html" hreflang="de" lang="de">Deutsch</a><a href="../es/legacy-color.html" hreflang="es" lang="es">Español</a><a href="../fr/legacy-color.html" hreflang="fr" lang="fr">Français</a><a href="../pt-BR/legacy-color.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../ja/legacy-color.html" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="../ko/legacy-color.html" hreflang="ko" lang="ko">한국어</a></nav>
+    <nav class="lang-switch" data-lang-switch aria-label="言語"><a href="../legacy-color" hreflang="en" lang="en">English</a><a href="../de/legacy-color" hreflang="de" lang="de">Deutsch</a><a href="../es/legacy-color" hreflang="es" lang="es">Español</a><a href="../fr/legacy-color" hreflang="fr" lang="fr">Français</a><a href="../pt-BR/legacy-color" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../ja/legacy-color" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="../ko/legacy-color" hreflang="ko" lang="ko">한국어</a></nav>
     <p class="lang-support">Legacy Color のパネル自体は英語表示です。サポートは英語で、support@figure5media.com にて承っています。</p>
     <p>© 2026 Figure 5 LLC. Adobe、Premiere、Premiere Pro、Lumetri は Adobe の商標です。Legacy Color は Adobe と提携しておらず、Adobe の承認を受けたものでもありません。<br><span class="lang-orig" lang="en">Adobe, Premiere, Premiere Pro and Lumetri are trademarks of Adobe. Legacy Color is not affiliated with or endorsed by Adobe.</span></p>
     <nav aria-label="Footer">
       <a href="../">Figure 5</a>
       <a href="https://syncpoint.video/">Syncpoint</a>
-      <a href="../pullquote.html">Pullquote</a>
+      <a href="../pullquote">Pullquote</a>
       <a href="mailto:support@figure5media.com">メール</a>
-      <a href="../privacy.html">プライバシー（英語）</a>
+      <a href="../privacy">プライバシー（英語）</a>
     </nav>
   </div>
 </footer>
