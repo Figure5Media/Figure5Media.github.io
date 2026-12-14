@@ -2,7 +2,7 @@
 
 Your color workflow, back in Premiere. A free plugin for Adobe Premiere (Mac and Windows; Premiere 2026 and later).
 
-Its own effect, not a remote for Lumetri. If Adobe retires Lumetri entirely, Legacy Color keeps working.
+A free plugin laid out like the classic Lumetri Color panel. Its own effect, not a remote for Lumetri. If Adobe retires Lumetri entirely, Legacy Color keeps working.
 
 Premiere Pro 27 retired the Lumetri Color panel. Legacy Color is a free panel laid out like it, for Premiere Pro 2026
 and later on Mac and Windows. The same controls, in the same places: Basic Correction, Creative, Curves, Color Wheels & Match, HSL Secondary and
