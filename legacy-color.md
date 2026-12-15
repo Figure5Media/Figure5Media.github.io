@@ -31,7 +31,7 @@ Free. No trial, no account, no subscription. Every control, no limits. Nothing i
 
 - Mac: https://figure5media.com/downloads/LegacyColor.pkg (signed and notarized by Apple). Uninstaller:
   https://figure5media.com/downloads/LegacyColor-Uninstaller.pkg
-- Windows: https://figure5media.com/downloads/LegacyColor-Windows.zip (version 1.0.4; the uninstaller is in the zip)
+- Windows: https://figure5media.com/downloads/LegacyColor-Windows.zip (version 1.0.5; the uninstaller is in the zip)
 
 ## Install
 
