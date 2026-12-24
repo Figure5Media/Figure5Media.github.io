@@ -38,7 +38,7 @@ No trial, no account, no subscription.
 
 **$0**
 Free to use
-Premiere 26.0 or later · Mac and Windows
+Premiere 26.5 or later · Mac and Windows
 
 - Every feature, no limits
 
@@ -56,7 +56,7 @@ Pullquote works best on a sequence where the cameras and recorder are already li
 
 ## Install
 
-About a minute. You need Premiere 26.0 or later and the Creative Cloud app.
+About a minute. You need Premiere 26.5 or later and the Creative Cloud app.
 
 1. **Get it from Adobe.** Press Get it free and install Pullquote from its page on Adobe's marketplace. Creative Cloud does the rest.
 2. **Open the panel.** In Premiere, choose Window > UXP Plugins > Pullquote. If it isn't there yet, restart Premiere.
@@ -64,7 +64,7 @@ About a minute. You need Premiere 26.0 or later and the Creative Cloud app.
 
 Creative Cloud keeps Pullquote up to date. Rather use the file? [Download Pullquote.ccx](https://figure5media.com/downloads/Pullquote.ccx), double-click it and click Install when Creative Cloud asks about a plugin from outside its store. To remove Pullquote, use Manage Plugins in the Creative Cloud app.
 
-**New in 1.0.3** (December 11, 2026): Repeated lines and retakes are matched better: when part of a paragraph is said again, that part gets its own takes, and a line said several times in a row lists every take. New setting, Fewer cuts: prefers one complete take of each paragraph, for when there is no B-roll to cover a cut (off unless you turn it on). The transcript status no longer says ready while new footage is still being transcribed. New: Send feedback in Settings. Optional; sent only when you press Send.
+**Current version: 1.0.4** (December 24, 2026). **New in 1.0.3** (December 11, 2026): Repeated lines and retakes are matched better: when part of a paragraph is said again, that part gets its own takes, and a line said several times in a row lists every take. New setting, Fewer cuts: prefers one complete take of each paragraph, for when there is no B-roll to cover a cut (off unless you turn it on). The transcript status no longer says ready while new footage is still being transcribed. New: Send feedback in Settings. Optional; sent only when you press Send.
 
 ## Questions
 
@@ -78,7 +78,7 @@ Yes. Pullquote is a free Premiere Pro plugin that matches a pasted script to the
 Paste the written script into Pullquote. It marks every line it found in the transcript (green when found, amber to check), and Build Sequence turns them into a sequence in script order. Cut words, reorder blocks or pick another take first if you want. [Pulling selects from a transcript](https://figure5media.com/pull-selects-from-transcript-premiere).
 
 ### Is Pullquote free, and which versions of Premiere Pro does it need?
-Yes, it is free, with no trial, account or subscription. It needs Premiere Pro 26.0 or later, on Mac or Windows, and installs from [Adobe's marketplace](https://exchange.adobe.com/apps/cc/b470e399) or as a file.
+Yes, it is free, with no trial, account or subscription. It needs Premiere Pro 26.5 or later, on Mac or Windows, and installs from [Adobe's marketplace](https://exchange.adobe.com/apps/cc/b470e399) or as a file.
 
 ### Does Pullquote change my sequence or my media?
 No. It reads the sequence in front of you and builds a new one beside it, named with "Script 1" at the end. Your original timeline and every media file stay exactly as they were.

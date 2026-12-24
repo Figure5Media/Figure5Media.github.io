@@ -38,7 +38,7 @@ For a few lines that is fine. For a 40-line script against hours of interview, i
 
 ## The same job with Pullquote
 
-Pullquote is a free panel from Figure 5, the makers of this site, for Premiere 26.0 and later on Mac and Windows. You paste the paper edit as it is. It finds where each line was said in the sequence's transcript, even when the wording was tidied, and sets aside names, timecodes and notes. Lines it found turn green; lines it is less sure of turn amber and say Check, so you know which to listen to; lines nobody said stay plain. When a line was said more than once, the other takes are listed under it.
+Pullquote is a free panel from Figure 5, the makers of this site, for Premiere 26.5 and later on Mac and Windows. You paste the paper edit as it is. It finds where each line was said in the sequence's transcript, even when the wording was tidied, and sets aside names, timecodes and notes. Lines it found turn green; lines it is less sure of turn amber and say Check, so you know which to listen to; lines nobody said stay plain. When a line was said more than once, the other takes are listed under it.
 
 You can cross out words, drag blocks into another order and add a soundbite the script left out. Build Sequence then makes a new sequence of the soundbites in script order, with every camera angle and the recorder in sync. Your original sequence is not changed, and nothing is uploaded.
 

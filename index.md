@@ -10,7 +10,7 @@ Sync your whole Premiere project with one click.
 
 Every camera and recorder, lined up by timecode and audio in a new sequence. No XML, nothing to relink.
 
-$99 · Mac and Windows
+$49 · Mac and Windows
 
 ## Pullquote
 
