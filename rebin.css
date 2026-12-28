@@ -1,0 +1,77 @@
+/* Sort page only. Shared looks live in site.css and f5-header.css. */
+
+/* The plugin's color in the shared header: white */
+header.f5h .f5h-nav a[data-p="ob"]:hover,
+header.f5h .f5h-nav a[data-p="ob"]:focus-visible { color: #f4f4f5 }
+header.f5h .f5h-nav a[data-p="ob"][aria-current] { color: #f4f4f5; box-shadow: inset 0 -2px 0 #f4f4f5 }
+
+/* Demo: Premiere's Project panel beside the Sort panel */
+.ob-demo { --row: 22px; --indent: 14px; grid-template-columns: 1.45fr 1fr; max-width: 940px }
+.ob-demo .proj { display: flex }
+.ob-rows { position: relative; height: calc(var(--row) * 18); margin-bottom: 8px }
+/* Each row's place comes from --at (which line) and --in (how deep), so a move is one smooth slide */
+.ob-rows .proj-row {
+  position: absolute; left: 0; right: 0; top: 0; height: var(--row);
+  transform: translateY(calc(var(--at) * var(--row)));
+  transition: transform .5s cubic-bezier(.3,.7,.2,1), opacity .25s, background-color .15s;
+}
+.ob-rows .proj-row > span:first-child {
+  padding-left: calc(var(--in) * var(--indent)); transition: padding .5s cubic-bezier(.3,.7,.2,1);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.ob-rows .gone { opacity: 0 }
+.ob-rows .picked { background: #34414f }
+.ob-rows .tw { display: inline-block; width: 11px; color: #8d8d93; font-style: normal; font-size: 9px }
+/* Premiere's default label colors */
+.ob-rows .lb.bin { background: #e0a83c } .ob-rows .lb.sq { background: #5fbf6e }
+.ob-rows .lb.vid { background: #8f9ae0 } .ob-rows .lb.aud { background: #3fc0a5 }
+.ob-rows .lb.img { background: #c79be0 }
+
+/* The Sort panel, colors from the panel itself */
+.ob-panel { color: #bdbdbd; font-size: 12px }
+.ob-top { display: flex; align-items: center; gap: 12px; padding: 8px 10px }
+.ob-drop { flex: 1; height: 26px; display: flex; align-items: center; justify-content: space-between; padding: 0 9px; border: 1px solid #4a4a4a; border-radius: 4px; color: #d4d4d4 }
+.ob-drop small { font-size: 11px; color: #8d8d8d; margin-right: 8px }
+.hero h1 small { font-size: .42em; font-weight: 500; color: #9a9aa1; letter-spacing: 0; white-space: nowrap }
+.ob-tree u { width: 13px; text-decoration: none; font-size: 9px; color: #9a9a9a; flex: none }
+.ob-under { display: flex; align-items: center; gap: 12px; padding: 6px 10px 10px }
+.ob-tree { flex: 1; padding-top: 2px }
+.ob-tree div { height: 24px; display: flex; align-items: center; padding: 0 10px; color: #d4d4d4; white-space: nowrap }
+.ob-tree .in { padding-left: 28px }
+.ob-tree svg { margin-right: 7px; flex: none }
+.ob-tree em { margin-left: auto; font-style: normal; font-size: 11px; color: #9a9a9a }
+/* the small arrow after a bin's words */
+.ob-tree i { width: 0; height: 0; margin-left: 7px; border: 3.5px solid transparent; border-top: 5px solid #9a9a9a; border-bottom: 0; flex: none }
+.ob-bar { display: flex; align-items: center; justify-content: flex-end; padding: 8px 10px 12px }
+.ob-back { margin-right: auto; color: #9a9a9a; transition: opacity .2s }
+.ob-back.gone { opacity: 0 }
+.ob-pill { height: 28px; line-height: 26px; padding: 0 10px; margin-left: 6px; border: 1px solid #8a8a8a; border-radius: 14px; color: #e6e6e6; transition: background-color .12s }
+.ob-pill.main { border-color: #4b9cf5; margin-left: 18px }
+.ob-pill.off { border-color: #4a4a4a; color: #777 }
+.ob-pill.press { background: #2680eb; border-color: #2680eb; color: #fff }
+.ob-bar svg { margin-left: 11px }
+
+/* Phone: site.css hides the Project panel, but here it is the demo. The bin list gives way instead. */
+@media (max-width: 760px) {
+  .ob-demo { grid-template-columns: minmax(0, 1fr) }
+  .ob-tree { display: none }
+  .ob-demo .proj-cols, .ob-demo .proj-row { grid-template-columns: 1fr }
+  .ob-demo .proj-cols > :not(:first-child), .ob-demo .proj-row > :not(:first-child) { display: none }
+}
+
+/* Phone header: four plugin names fit one line once their logos step aside.
+   When this page goes live, move this to f5-header.css so every page matches. */
+@media (max-width: 480px) {
+  header.f5h .f5h-nav a img { display: none }
+  header.f5h .f5h-nav { gap: 14px }
+}
+@media (max-width: 370px) {
+  header.f5h .f5h-nav { gap: 10px }
+  header.f5h .f5h-nav a { font-size: 12.5px }
+}
+@media (max-width: 760px) {
+  .promises .lit:nth-child(3n + 1) { padding-left: 4px; margin-left: 0 }
+}
+
+/* A little air between the page links and the demo */
+.demo-wrap { margin-top: 24px }

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!-- Shown after a purchase. Not in the sitemap and never indexed: the address holds the purchase number for a moment. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Thank you: ReBin by Figure 5</title>
+<meta name="theme-color" content="#09090a">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="f5-header.css" data-f5-header>
+<style>
+.thanks { max-width: 620px; padding-block: clamp(48px, 9vw, 104px); }
+.thanks h1 { font-size: clamp(2.25rem, 6vw, 3.5rem); line-height: 1.05; }
+.thanks h2 { font-size: 1.25rem; margin-top: 44px; }
+.code-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 14px; padding: 20px 22px;
+  background: var(--surface); border: 1px solid var(--line-2); border-radius: 12px; }
+.code-box output { font: 500 clamp(1rem, 4.4vw, 1.5rem)/1.2 var(--mono); color: var(--text-strong); user-select: all; }
+.code-box output.wait { font: 400 1rem/1.4 var(--body); color: var(--text); user-select: auto; }
+.code-box + p, .thanks ol + p { margin-top: 18px; }
+.thanks ol { padding-left: 1.2em; } .thanks li { margin-block: 8px; } .thanks li strong { color: var(--text-strong); font-weight: 500; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top f5h"><div class="wrap f5h-row">
+  <a class="mark" href="./" aria-label="Figure 5, home">FIGURE<sup>5</sup></a>
+  <nav class="f5h-nav" aria-label="Figure 5 plugins">
+    <a data-p="sp" href="https://syncpoint.video/"><img src="syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
+    <a data-p="pq" href="pullquote"><img src="pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+    <a data-p="lc" href="legacy-color"><img src="legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+    <a data-p="ob" href="rebin" aria-current="page"><img src="rebin-logo.svg" alt="" width="16" height="16"><span>ReBin</span></a>
+  </nav>
+  <a class="f5h-contact" href="./#contact">Contact</a>
+  <a class="btn small" href="rebin">Back to ReBin</a>
+</div></header>
+<main id="main"><div class="wrap thanks">
+  <h1>Thank you</h1>
+  <h2>Your activation code</h2>
+  <div class="code-box"><output id="code" class="wait" aria-live="polite">Getting your code…</output><button class="btn gold" id="copy" type="button" hidden>Copy</button></div>
+  <p>It works on 2 computers. A copy is on its way to your email. Keep it: you’ll need it again on a new computer.</p>
+  <h2>Activate ReBin</h2>
+  <ol>
+    <li>In Premiere, open <strong>Window &gt; UXP Plugins &gt; ReBin</strong>.</li>
+    <li>Open Settings and press <strong>Activate</strong>.</li>
+    <li>Paste your code.</li>
+  </ol>
+  <p class="fine">Your receipt comes from Paddle, who handles the payment. Changed your mind? You have 14 days: see the <a href="refunds">Refund Policy</a>.</p>
+</div></main>
+<footer><div class="wrap">
+  <p>© 2026 Figure 5 LLC. Adobe, Premiere and Premiere Pro are trademarks of Adobe. ReBin is not affiliated with or endorsed by Adobe.</p>
+  <nav aria-label="Footer"><a href="./">Figure 5</a><a href="guides">Guides</a><a href="https://syncpoint.video/">Syncpoint</a><a href="pullquote">Pullquote</a><a href="legacy-color">Legacy Color</a><a href="mailto:support@figure5media.com">support@figure5media.com</a><a href="privacy">Privacy</a><a href="rebin-license">License Agreement</a><a href="terms">Terms of Sale</a><a href="refunds">Refund Policy</a></nav>
+</div></footer>
+<script src="rebin-shop.js" defer></script>
+<script src="rebin-thanks.js" defer></script>
+<!-- f5-count: page count, no cookies, nothing personal. Sends only this page's path and the NAME of the site the visitor came from to count.syncpoint.video. Not sent under Do Not Track or Global Privacy Control, or with ?nocount in the address (?nocount=always remembers that in this browser; ?nocount=off forgets it). Fails silently and never holds up the page. -->
+<script>
+(function(){try{var n=navigator,l=location,s=l.search,k="f5-nocount",m,r="";
+try{if(/[?&]nocount=always/.test(s))localStorage.setItem(k,"1");if(/[?&]nocount=off/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k))return}catch(e){}
+if(n.doNotTrack=="1"||window.doNotTrack=="1"||n.globalPrivacyControl||n.webdriver||/[?&#]nocount/.test(s+l.hash))return;
+try{r=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+if(!r&&(m=/[?&]utm_source=([a-z0-9.-]{1,60})(&|$)/i.exec(s)))r=m[1];
+var u="https://count.syncpoint.video/hit?p="+encodeURIComponent(l.pathname)+"&r="+encodeURIComponent(r);
+if(n.sendBeacon)n.sendBeacon(u);else if(window.fetch)fetch(u,{method:"POST",keepalive:true,mode:"no-cors"})}catch(e){}})();
+</script>
+</body>
+</html>
