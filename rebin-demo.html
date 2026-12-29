@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>ReBin demo</title><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="rebin-demo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-proj" viewBox="0 0 12 12"><rect x="1.5" y="2" width="9" height="8" rx="1" fill="none" stroke="currentColor"/><path d="M1.5 4.5h9" stroke="currentColor"/></symbol><symbol id="i-find" viewBox="0 0 12 12"><circle cx="5" cy="5" r="3" fill="none" stroke="currentColor"/><path d="M7.3 7.3 10 10" stroke="currentColor"/></symbol><symbol id="i-folder" viewBox="0 0 12 12"><path d="M1.5 3h3l1 1h5v5.5h-9z" fill="none" stroke="currentColor"/></symbol><symbol id="i-film" viewBox="0 0 12 12"><rect x="1.5" y="3" width="7" height="6" rx="1" fill="none" stroke="currentColor"/><path d="M8.5 5.2 11 4v4L8.5 6.8" fill="none" stroke="currentColor"/></symbol><symbol id="i-seq" viewBox="0 0 16 14"><rect x="1" y="3" width="10" height="3" rx="1" fill="#8fa9e6"/><rect x="4" y="8" width="11" height="3" rx="1" fill="#86d3a4"/><rect x="7.5" y="0.5" width="1.2" height="13" rx=".6" fill="#e0e0e4"/></symbol><symbol id="i-wave" viewBox="0 0 12 12"><path d="M1.5 5v2M3.75 3.5v5M6 2v8M8.25 4v4M10.5 5v2" stroke="currentColor"/></symbol><symbol id="i-pic" viewBox="0 0 12 12"><rect x="1.5" y="2.5" width="9" height="7" rx="1" fill="none" stroke="currentColor"/><path d="M2 8.5 5 5.5l2 2 1.2-1 2 2" fill="none" stroke="currentColor"/></symbol></svg>
+<div id="fit">
+  <div class="pane" id="project">
+    <div class="tabs"><span>Project: Launch Film <i>≡</i></span></div>
+    <div class="file"><svg><use href="#i-proj"/></svg>Launch Film.prproj</div>
+    <div class="find"><svg><use href="#i-find"/></svg></div>
+    <div class="cols"><span>Name</span><span>Frame Rate</span><span>Duration</span></div>
+    <div id="rows" tabindex="0" aria-label="Project panel"><div id="band"></div></div>
+  </div>
+  <div class="pane" id="side">
+    <div class="tabs"><span>ReBin <i>≡</i></span></div>
+    <iframe id="panel" title="ReBin panel"></iframe>
+  </div>
+  <svg id="hand" width="17" height="24" viewBox="0 0 17 24"><path d="M1 1v18l4.6-4.3 3 7.2 3.2-1.4-3-7H15z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+</div>
+<script src="rebin-demo.js"></script>
+</body>
+</html>

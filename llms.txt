@@ -1,6 +1,6 @@
 # Figure 5
 
-> Figure 5 makes plugins for Adobe Premiere Pro: Syncpoint, which syncs a whole multicam shoot in one press; Pullquote, a free plugin that turns a client's script into a sequence of soundbites; and Legacy Color, a free color panel laid out like the classic Lumetri Color panel that Premiere 27 retired. All three are panels inside Premiere. Syncpoint and Pullquote build a new sequence beside the original, which stays untouched. Figure 5 is also a post-production studio in Los Angeles.
+> Figure 5 makes plugins for Adobe Premiere Pro: Syncpoint, which syncs a whole multicam shoot in one press; Pullquote, a free plugin that turns a client's script into a sequence of soundbites; Legacy Color, a free color panel laid out like the classic Lumetri Color panel that Premiere 27 retired; and ReBin, which puts every loose item in a project into its bin. All four are panels inside Premiere. Syncpoint and Pullquote build a new sequence beside the original, which stays untouched. Figure 5 is also a post-production studio in Los Angeles.
 
 ## Pullquote (free)
 
@@ -33,9 +33,15 @@
 
 - A plugin for Adobe Premiere that syncs a whole timeline of multicam footage in one press, by timecode and audio together, with no XML round trip. Mac and Windows. First 3 syncs free. Its own site has the details: https://syncpoint.video/
 
+## ReBin ($9.99, pay once, first 3 runs free)
+
+ReBin is a panel for Premiere 26.5 or later (2026 and 2027) on Mac and Windows. You build a template of your bins, or as many as you like; after that one press puts every loose clip, sequence, still, graphic and sound into its bin and makes any bin that is missing. When a sound's name and folder say nothing, Premiere listens to it, so songs, voices and sound effects go to different bins. Rules can go by type, file format, or words in the name. Older versions of a cut go to an archive bin. Unpack takes media out of the bins you highlight, ReBin files a whole messy project your way whatever bins it had, and Undo puts everything back. It never moves files on the drive. $9.99 once, no subscription, 2 computers.
+
 ## Pages
 
-- [Figure 5 home: all three tools](https://figure5media.com/)
+- [Figure 5 home: all four tools](https://figure5media.com/)
+- [ReBin: any project, sorted your way](https://figure5media.com/rebin)
+- [ReBin license agreement](https://figure5media.com/rebin-license)
 - [Legacy Color: the classic color panel layout for Premiere](https://figure5media.com/legacy-color)
 - [Pullquote: what it does, how it works, questions](https://figure5media.com/pullquote)
 - [Pullquote license agreement](https://figure5media.com/pullquote-license)

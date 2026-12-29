@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html class="theme-dark">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8"><title>ReBin</title>
+
+<link rel="stylesheet" href="rebin-panel.css">
+</head>
+<body data-screen="wait">
+  
+  <div id="main" class="screen">
+    <div id="ad"></div>
+    <div id="top">
+      <div id="template" class="drop"><span class="lab">Template</span><span id="templateName"></span><span id="templateArrow" class="tri"></span></div>
+      <input id="templateInput" type="text">
+    </div>
+    <div id="tree"></div>
+    
+    <div id="treeFoot"><div class="grow"></div><div id="undo" class="icon" title="Undo remove"></div><div id="newBin" class="icon" title="New Bin"></div><div id="trash" class="icon" title="Remove bin"></div></div>
+  </div>
+  <div id="menu"></div>
+
+  
+  <div id="ruleMenu">
+    <div id="kinds"></div>
+    <div id="older"></div>
+    <div id="more">
+      <div class="sec">Also anything with</div>
+      <div class="cond"><span class="lab">Name</span><div class="field"><input id="ruleWords" type="text"><div class="eg" data-eg="ruleWords">drone, jane</div></div></div>
+      <div class="cond"><span class="lab">File type</span><div class="field"><input id="ruleTypes" type="text"><div class="eg" data-eg="ruleTypes">avi, webm</div></div></div>
+      <div class="cond"><span class="lab">Drive folder</span><div class="field"><input id="ruleFolders" type="text"><div class="eg" data-eg="ruleFolders">Archival</div></div></div>
+    </div>
+  </div>
+
+  
+  <dialog id="sortSettings" class="window">
+    <div id="settingsBody" class="window-body">
+      <div class="wsec">Bins</div>
+      <div class="ck"><input type="checkbox" id="numberBins"><span data-for="numberBins">Number the bins</span></div>
+      <div class="ck"><input type="checkbox" id="smartSorting"><span data-for="smartSorting">Smart sorting</span></div>
+      <div class="hint">Tells music, voice and sound effects apart</div>
+      <div class="ck"><input type="checkbox" id="showReorganize"><span data-for="showReorganize">ReBin button</span></div>
+      <div id="agreeLine"><span id="setFeedback" class="link">Send feedback</span><span id="setAgreement" class="link">License agreement</span></div>
+      <div class="wfoot about"><div class="grow">
+        <div><span id="version">ReBin</span></div>
+        <div><span id="figure5" class="f5" title="figure5media.com">FIGURE<span class="f5n">5</span></span><span id="licensed"></span><span id="activateLink" class="link">Activate</span></div>
+      </div><div id="setCancel" class="btn">Cancel</div><div id="setSave" class="btn save">Save</div></div>
+    </div>
+  </dialog>
+
+  
+  <div id="tooLow">Make this panel taller</div>
+  <div id="note"><span id="noteText"></span><span id="noteLink" class="link"></span></div>
+  <div id="bar">
+    <div class="grow"></div>
+    <span id="trial" class="link"></span>
+    <div id="putBack" class="btn"><span id="undoIcon"></span><span id="undoWord">Undo</span></div>
+    <div id="unpack" class="btn primary off">Unpack</div>
+    <div id="reorganize" class="btn" title="Takes every bin apart, then sorts">ReBin</div>
+    <div id="organize" class="btn primary ready">Sort</div>
+    <div id="gear" class="icon" title="Settings"></div>
+  </div>
+  <script src="rebin-panel.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # License Agreement
 
-Effective December 27, 2026 · Figure 5 LLC
+Effective December 28, 2026 · Figure 5 LLC
 
 Figure 5 LLC ("we") licenses ReBin ("the software") to you on these terms. By installing or using the software, you agree to them.
 
@@ -37,11 +37,13 @@ Any breach of sections 3 or 4 ends your license immediately and without notice, 
 
 ## 6. Data
 
-What leaves your computer, and when, is set out in the Privacy Policy. In short: the license service receives an anonymous code for your computer and your activation code.
+What leaves your computer, and when, is set out in the Privacy Policy. In short: the license service receives an anonymous code for your computer and your activation code. The software also reads a small file on our website for updates and notices. Feedback is sent only when you press Send.
 
-## 7. Updates
+## 7. Updates, notices and retiring the software
 
-Updates may be offered through Adobe's Creative Cloud marketplace or our website. Updates within version 1 are included with the purchase.
+Updates may be offered through Adobe's Creative Cloud marketplace or our website. Updates within version 1 are included with the purchase. We may show notices in the software, including offers for our other products.
+
+At any time, for any reason, with or without notice, we may change the software, add or remove features, stop offering or supporting it, or retire any version or all of them. A retired version shows a notice and stops making new changes. Work already done in your projects stays as it is. We may charge for later versions or for new features. You are never charged unless you choose to buy.
 
 ## 8. No warranty
 

@@ -32,6 +32,15 @@ The classic color panel layout, back in your workspace: the same six sections an
 
 Free · Mac and Windows
 
+## ReBin
+[Try free](https://figure5media.com/rebin)
+
+Any project, sorted your way.
+
+A panel that puts every loose clip, sequence, graphic and sound into your own bins. It tells songs, voices and sound effects apart by listening.
+
+$9.99 · Mac and Windows
+
 ## Contact
 
 For a plugin question, or anything else.

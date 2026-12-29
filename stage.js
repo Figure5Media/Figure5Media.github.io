@@ -64,6 +64,16 @@
     players.lc = player(d, "rest", "done", stage, steps);
   })();
 
+  /* ReBin: the live demo in a frame, fetched when it is first shown. It is told to play or stop, and says when it is ready to be told. */
+  (function () {
+    var d = document.getElementById("obMini"), word = "rebin-stop";
+    if (!d) return;
+    var tell = function () { if (d.src && d.contentWindow) d.contentWindow.postMessage(word, location.origin); };
+    addEventListener("message", function (e) { if (e.source === d.contentWindow && e.data === "rebin-ready") tell(); });
+    var show = function (w) { return function () { word = w; if (w === "rebin-play" && !d.src) d.src = d.dataset.src; tell(); }; };
+    players.ob = { start: show("rebin-play"), stop: show("rebin-stop"), finish: show("rebin-play") };
+  })();
+
   var stage = document.querySelector(".stage"), slots = {}, cards = [].slice.call(document.querySelectorAll(".tool"));
   [].forEach.call(document.querySelectorAll(".slot"), function (s) { slots[s.dataset.p] = s; });
   var current = "sp", onScreen = false, goneTimer = null;

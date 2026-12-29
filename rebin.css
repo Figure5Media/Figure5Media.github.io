@@ -75,3 +75,19 @@ header.f5h .f5h-nav a[data-p="ob"][aria-current] { color: #f4f4f5; box-shadow: i
 
 /* A little air between the page links and the demo */
 .demo-wrap { margin-top: 24px }
+
+/* The live demo (website demo/) */
+.ob-live { display: block; width: 100%; max-width: 940px; aspect-ratio: 1000 / 516; margin: 0 auto; border: 0; border-radius: 10px; background: #0b0b0c; box-shadow: 0 0 0 1px #222226, 0 40px 90px -30px rgba(0,0,0,.85); }
+.ob-try { margin: 16px auto 0; text-align: center; font-size: 1rem; }
+.ob-try button { margin-left: 10px; padding: 0; border: 0; background: none; font: inherit; color: var(--dim); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ob-try button:hover { color: var(--text-strong); }
+@media (max-width: 731px) { .ob-live { aspect-ratio: 420 / 640; max-width: 460px; } .ob-try { display: none; } }
+
+.demo-wrap:has(> .ob-try) { padding-bottom: 24px; margin-bottom: 0; } .ob-try { margin-top: 12px; } #how { margin-top: 0; }
+.price-tag span { color: #4b9cf5; }
+/* White is ReBin's second color: the light that follows the pointer, and the glow around the demo as on the other plugins' pages */
+.lit::before { background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,.07), transparent 70%); }
+.ob-live { box-shadow: 0 0 0 1px rgba(255,255,255,.22), 0 0 90px -24px rgba(255,255,255,.25), 0 40px 90px -30px rgba(0,0,0,.85); }
+.hero, .f5-under-hero { position: relative; z-index: 2; } .demo-wrap { position: relative; z-index: 1; } #how { position: relative; z-index: 2; }
+.promises .lit span { text-wrap: pretty; }      /* no word alone on the last line */
+@media (min-width: 761px) { #features .promises div:nth-child(3n+1) { padding-left: 0; margin-left: 0; } }

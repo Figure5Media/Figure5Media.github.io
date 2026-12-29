@@ -3,20 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex">
-<title>ReBin by Figure 5: organize your Premiere Pro project in one click</title>
+<title>ReBin: organize your Premiere Pro project in one click</title>
 <meta name="description" content="A panel for Premiere Pro that puts loose clips, sequences, graphics, stills, music and sound into your own bins in one click. $9.99 once, after 3 free runs.">
 <link rel="canonical" href="https://figure5media.com/rebin">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ReBin by Figure 5: organize your Premiere Pro project in one click">
+<meta property="og:title" content="ReBin: organize your Premiere Pro project in one click">
 <meta property="og:description" content="A panel for Premiere Pro that puts loose clips, sequences, graphics, stills, music and sound into your own bins in one click. $9.99 once, after 3 free runs.">
 <meta property="og:url" content="https://figure5media.com/rebin">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Figure 5">
+<meta property="og:image" content="https://figure5media.com/og-rebin.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ReBin: any project, sorted your way. A plugin for Adobe Premiere.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/markdown" href="https://figure5media.com/rebin.md">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "SoftwareApplication",
- "name": "ReBin by Figure 5",
+ "name": "ReBin",
  "applicationCategory": "MultimediaApplication",
  "operatingSystem": "macOS, Windows",
  "softwareRequirements": "Adobe Premiere 2026 or 2027, Mac or Windows",
@@ -44,7 +49,7 @@
    "name": "How do I organize a Project panel in Premiere Pro?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Set up your bins in ReBin, then press Sort. It makes any bin that is missing and files every loose clip, sequence, still, graphic and sound."
+    "text": "Pick a template in ReBin, then press Sort. It makes any bin that is missing and files every loose clip, sequence, still, graphic and sound."
    }
   },
   {
@@ -60,7 +65,7 @@
    "name": "Will it change bins I already made?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "ReBin never moves your bins. Inside a bin, items can go deeper, into its own sub-bins. Only Unpack and Re-sort all take bins apart, and Undo brings them back."
+    "text": "Sort never moves your bins. Inside a bin, items can go deeper, into its own sub-bins. Only Unpack and ReBin take bins apart, and Undo brings them back."
    }
   },
   {
@@ -68,7 +73,7 @@
    "name": "How does it tell music from sound effects?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "If the name or folder says what a sound is, that decides. If not, Premiere listens to it. A very short piece of music can be taken for an effect."
+    "text": "If the name or folder says what a sound is, that decides. If not, Premiere listens to it while Smart sorting is on, as it is from the start. A very short piece of music can be taken for an effect."
    }
   },
   {
@@ -76,7 +81,7 @@
    "name": "Can I use it on another editor’s project?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Re-sort all takes the project apart and files everything in your bins."
+    "text": "Yes. ReBin takes the project apart and files it in your bins."
    }
   },
   {
@@ -92,7 +97,7 @@
    "name": "Which version of Premiere does it need?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Premiere 2026 or 2027, on Mac or Windows."
+    "text": "Premiere 26.5 or later, which is an up-to-date Premiere 2026, or 2027. Mac or Windows."
    }
   },
   {
@@ -125,7 +130,7 @@
     <a data-p="ob" href="rebin" aria-current="page"><img src="rebin-logo.svg" alt="" width="16" height="16"><span>ReBin</span></a>
   </nav>
   <a class="f5h-contact" href="./#contact">Contact</a>
-  <a class="btn small" href="#pricing" data-dl>Try it free</a>
+  <a class="btn small" href="https://count.syncpoint.video/dl/rebin/ccx" data-dl>Try it free</a>
 </div></header>
 
 <main id="main">
@@ -141,11 +146,11 @@
 
 <div class="wrap hero">
   <div class="hero-name">
-    <h1><svg viewBox="0 0 48 48" fill="none" stroke="#f4f4f5" stroke-width="4" aria-hidden="true"><path d="M4 40V8h13l5 7h22v25z" fill="#4b9cf5" stroke="#4b9cf5" stroke-linejoin="round"/><path d="M14 23h20M14 31h12" stroke="#fff" stroke-width="5"/></svg>ReBin <small>by Figure 5</small></h1>
-    <p class="tagline">Every clip in its bin. One click.</p>
+    <h1><svg viewBox="0 0 48 48" fill="none" stroke="#f4f4f5" stroke-width="4" aria-hidden="true"><path d="M4 40V8h13l5 7h22v25z" fill="#4b9cf5" stroke="#4b9cf5" stroke-linejoin="round"/><path d="M14 23h20M14 31h12" stroke="#fff" stroke-width="5"/></svg>ReBin</h1>
+    <p class="tagline">Any project, sorted your way.</p>
   </div>
   <div class="hero-buy">
-    <div class="cta-row"><a class="btn gold" href="#pricing" data-dl>Try it free</a><span class="soon">Download opens soon</span></div>
+    <div class="cta-row"><a class="btn gold" href="https://count.syncpoint.video/dl/rebin/ccx" data-dl>Try it free</a></div>
     <p class="fine">$9.99 once · 3 free runs · Premiere 2026 and 2027, Mac and Windows</p>
   </div>
 </div>
@@ -153,76 +158,27 @@
 <nav class="wrap f5-onpage f5-under-hero" aria-label="On this page"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">On this page</span><a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Price</a><a href="#faq">Questions</a></div></nav>
 
 <div class="wrap demo-wrap">
-  <div class="demo ob-demo" id="ob-demo" role="img" aria-label="A messy Premiere project. Unpack takes three camera clips out of nested bins, then Sort puts everything into Footage, Graphics, Music, Photos, Sequences and SFX.">
-    <div class="pn proj" aria-hidden="true">
-      <div class="ptabs"><span class="on">Project: Spring Film <i class="hb">≡</i></span></div>
-      <div class="proj-file"><svg class="ic"><use href="#i-proj"/></svg>Spring Film.prproj</div>
-      <div class="proj-search"><span><svg class="ic"><use href="#i-find"/></svg></span></div>
-      <div class="proj-cols"><span>Name</span><span>Frame Rate</span><span>Duration</span></div>
-      <div class="ob-rows">
-          <div class="proj-row" data-k="foot" style="--at:0;--in:0"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Footage</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="c1" style="--at:1;--in:1"><span><i class="tw"></i><i class="lb vid"></i><svg class="ic" aria-hidden="true"><use href="#i-film"/></svg>A001_C001.R3D</span><span class="num">23.976 fps</span><span class="num">00:01:12:10</span></div>
-          <div class="proj-row" data-k="c2" style="--at:2;--in:1"><span><i class="tw"></i><i class="lb vid"></i><svg class="ic" aria-hidden="true"><use href="#i-film"/></svg>A001_C002.R3D</span><span class="num">23.976 fps</span><span class="num">00:00:38:21</span></div>
-          <div class="proj-row" data-k="c3" style="--at:3;--in:1"><span><i class="tw"></i><i class="lb vid"></i><svg class="ic" aria-hidden="true"><use href="#i-film"/></svg>A001_C003.R3D</span><span class="num">23.976 fps</span><span class="num">00:02:05:16</span></div>
-          <div class="proj-row" data-k="gfx" style="--at:4;--in:0"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Graphics</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="lower" style="--at:5;--in:1"><span><i class="tw"></i><i class="lb img"></i><svg class="ic" aria-hidden="true"><use href="#i-pic"/></svg>Lower Third.png</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="music" style="--at:6;--in:0"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Music</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="drift" style="--at:7;--in:1"><span><i class="tw"></i><i class="lb aud"></i><svg class="ic" aria-hidden="true"><use href="#i-wave"/></svg>Drift (Instrumental).mp3</span><span class="num"></span><span class="num">00:03:20:00</span></div>
-          <div class="proj-row" data-k="stills" style="--at:8;--in:0"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Photos</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="beach" style="--at:9;--in:1"><span><i class="tw"></i><i class="lb img"></i><svg class="ic" aria-hidden="true"><use href="#i-pic"/></svg>Beach.jpg</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="seqs" style="--at:10;--in:0"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Sequences</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="arch" style="--at:11;--in:1"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Archive</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="v1" style="--at:12;--in:2"><span><i class="tw"></i><i class="lb sq"></i><svg class="ic" aria-hidden="true"><use href="#i-seq"/></svg>Spring Film V1</span><span class="num">23.976 fps</span><span class="num">00:02:41:08</span></div>
-          <div class="proj-row" data-k="nest" style="--at:13;--in:1"><span><i class="tw">▸</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Nested Sequences</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="drone" style="--at:14;--in:1"><span><i class="tw"></i><i class="lb sq"></i><svg class="ic" aria-hidden="true"><use href="#i-seq"/></svg>Drone Selects</span><span class="num">23.976 fps</span><span class="num">00:04:52:03</span></div>
-          <div class="proj-row" data-k="v2" style="--at:15;--in:1"><span><i class="tw"></i><i class="lb sq"></i><svg class="ic" aria-hidden="true"><use href="#i-seq"/></svg>Spring Film V2</span><span class="num">23.976 fps</span><span class="num">00:02:18:15</span></div>
-          <div class="proj-row" data-k="sound" style="--at:16;--in:0"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>SFX</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row" data-k="whoosh" style="--at:17;--in:1"><span><i class="tw"></i><i class="lb aud"></i><svg class="ic" aria-hidden="true"><use href="#i-wave"/></svg>Whoosh 04.wav</span><span class="num"></span><span class="num">00:00:01:12</span></div>
-          <div class="proj-row gone" data-k="day" style="--at:0;--in:0"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Day 1</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row gone" data-k="f1" style="--at:1;--in:1"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>A001_C001.RDC</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row gone" data-k="f2" style="--at:3;--in:1"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>A001_C002.RDC</span><span class="num"></span><span class="num"></span></div>
-          <div class="proj-row gone" data-k="f3" style="--at:5;--in:1"><span><i class="tw">▾</i><i class="lb bin"></i><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>A001_C003.RDC</span><span class="num"></span><span class="num"></span></div>
-      </div>
-    </div>
-    <div class="pn ob-panel" aria-hidden="true">
-      <div class="ptabs"><span class="on">ReBin <i class="hb">≡</i></span></div>
-      <div class="ob-top"><span class="ob-drop"><span><small>Template</small>My bins</span><svg width="9" height="6" viewBox="0 0 9 6"><path d="M0 0h9L4.5 5.5z" fill="#9A9A9A"/></svg></span></div>
-      <div class="ob-tree">
-          <div><u></u><svg width="16" height="13" viewBox="0 0 18 15" aria-hidden="true"><path d="M1 13V2h5l1.5 2H17v9z" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg>Footage<em>Video</em><i></i></div>
-          <div><u></u><svg width="16" height="13" viewBox="0 0 18 15" aria-hidden="true"><path d="M1 13V2h5l1.5 2H17v9z" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg>Graphics<em>Graphics</em><i></i></div>
-          <div><u></u><svg width="16" height="13" viewBox="0 0 18 15" aria-hidden="true"><path d="M1 13V2h5l1.5 2H17v9z" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg>Music<em>Music</em><i></i></div>
-          <div><u></u><svg width="16" height="13" viewBox="0 0 18 15" aria-hidden="true"><path d="M1 13V2h5l1.5 2H17v9z" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg>Photos<em>Stills</em><i></i></div>
-          <div><u>▾</u><svg width="16" height="13" viewBox="0 0 18 15" aria-hidden="true"><path d="M1 13V2h5l1.5 2H17v9z" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg>Sequences<em>Sequences</em><i></i></div>
-          <div class="in"><u></u><svg width="16" height="13" viewBox="0 0 18 15" aria-hidden="true"><path d="M1 13V2h5l1.5 2H17v9z" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg>Archive<em>Older versions</em><i></i></div>
-          <div class="in"><u></u><svg width="16" height="13" viewBox="0 0 18 15" aria-hidden="true"><path d="M1 13V2h5l1.5 2H17v9z" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg>Nested Sequences<em>Nested</em><i></i></div>
-          <div><u></u><svg width="16" height="13" viewBox="0 0 18 15" aria-hidden="true"><path d="M1 13V2h5l1.5 2H17v9z" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg>SFX<em>Sound effects</em><i></i></div>
-      </div>
-      <div class="ob-under"><span class="ob-back">Undo</span>
-        <svg width="18" height="15" viewBox="0 0 18 15"><path d="M1 13V2h5l1.5 2H17v9z M9 6.2v4.6 M6.7 8.5h4.6" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg>
-        <svg width="13" height="15" viewBox="0 0 13 15"><path d="M1 3.5h11 M4.5 3.5V1.5h4v2 M2.3 3.5l.7 10h7l.7-10 M5.2 6v5 M7.8 6v5" stroke="#A8A8A8" stroke-width="1.2" fill="none"/></svg></div>
-      <div class="ob-bar"><span class="ob-pill off" id="ob-unpack">Unpack</span><span class="ob-pill side">Re-sort all</span><span class="ob-pill main" id="ob-organize">Sort</span>
-        <svg width="19" height="17" viewBox="0 0 20 18" stroke="#A8A8A8" stroke-width="1.4" fill="none"><path d="M1 3h9.8 M15.2 3H19 M1 9h2.8 M8.2 9H19 M1 15h7.8 M13.2 15H19"/><circle cx="13" cy="3" r="2.2"/><circle cx="6" cy="9" r="2.2"/><circle cx="11" cy="15" r="2.2"/></svg></div>
-    </div>
-  </div>
+  <iframe class="ob-live" id="ob-live" src="rebin-demo.html" title="ReBin beside a messy Premiere project. Press ReBin and every item lands in a bin of the template you pick."></iframe>
+  <p class="ob-try"><span class="ob-hand">Try it. Press ReBin.</span> <button type="button" id="ob-again">Start over</button></p>
 </div>
 
 <div class="wrap" id="how">
   <div class="promises steps">
-      <div class="lit"><b>Set up your bins once</b><span>Start with Premiere’s standard bins, build your own, or copy them from a project you like.</span></div>
-      <div class="lit"><b>Press Sort</b><span>Every loose item goes to its bin. Missing bins are made.</span></div>
-      <div class="lit"><b>Keep pressing it</b><span>New footage, new cuts, new music: one press puts them away.</span></div>
+      <div class="lit"><b>Press Unpack</b><span>Media is unpacked from any highlighted bin.</span></div>
+      <div class="lit"><b>Press ReBin</b><span>All media is sorted according to the chosen template, regardless of its original bin.</span></div>
+      <div class="lit"><b>Press Sort</b><span>Loose media is sorted and missing bins are created. Media already in a bin stays put.</span></div>
   </div>
 </div>
 
 <section id="features">
   <div class="wrap">
-    <div class="head"><h2>Your bins, <em>your rules</em></h2><p>Set it up once. Use it on every project after that.</p></div>
+    <div class="head"><h2>Your bins, <em>your rules</em></h2></div>
     <div class="promises">
-      <div class="lit"><b>It listens</b><span>Songs, voices and sound effects go to different bins, even when the names say nothing.</span></div>
-      <div class="lit"><b>Any bins, any rules</b><span>By type, file format, words in the name, or folder on your drive.</span></div>
-      <div class="lit"><b>Older versions step aside</b><span>V3 stays up front. V1 and V2 go to your archive bin.</span></div>
-      <div class="lit"><b>Unpack</b><span>Empties the bins you highlight, camera folders included.</span></div>
-      <div class="lit"><b>Re-sort all</b><span>Takes a whole messy project apart and files it your way.</span></div>
+      <div class="lit"><b>Smart sorting</b><span>Tells music, voice and sound effects apart, listening when the name doesn’t say.</span></div>
+      <div class="lit"><b>Highly customizable</b><span>By type, file format, or words in the name.</span></div>
+      <div class="lit"><b>Older versions step aside</b><span>V3 stays up front. V1 and V2 go to an archive bin.</span></div>
+      <div class="lit"><b>Build your templates</b><span>Your bins and what goes in each. Make as many as you like, change them any time.</span></div>
+      <div class="lit"><b>Keep pressing Sort</b><span>You set it up once. New footage, cuts and music go where they belong.</span></div>
       <div class="lit"><b>Undo</b><span>One press puts everything back.</span></div>
   </div>
   </div>
@@ -231,22 +187,22 @@
 <section id="pricing"><div class="wrap">
   <div class="head center"><h2>Free for <em>3 runs</em></h2><p>Try it on a real project before you pay.</p></div>
   <div class="price-card lit edge" id="buy">
-    <div class="price"><b>$9.99</b><div class="price-tag"><span>one time</span><em>No subscription</em></div></div>
+    <div class="price"><b>$9.99</b><div class="price-tag"><span>One time</span><em>No subscription</em></div></div>
     <ul><li>Unlimited runs</li><li>As many templates as you like</li><li>Use it on 2 computers</li></ul>
-    <div class="cta-row"><a class="btn gold" href="#pricing" data-dl>Try it free</a><a class="btn" href="#buy" data-buy>Buy for $9.99</a><span class="soon">Download opens soon</span></div>
+    <div class="cta-row"><a class="btn gold" href="https://count.syncpoint.video/dl/rebin/ccx" data-dl>Try it free</a><a class="btn ghost" href="#buy" data-buy>Buy for $9.99</a></div>
     <p class="fine">Premiere 2026 and 2027, Mac and Windows</p>
     <p class="fine" id="buy-note" role="status" hidden></p>
   </div>
 </div></section>
 
 <section id="faq"><div class="wrap faq-grid"><h2>Questions</h2><div class="faq">
-  <details><summary>How do I organize a Project panel in Premiere Pro?</summary><p>Set up your bins in ReBin, then press Sort. It makes any bin that is missing and files every loose clip, sequence, still, graphic and sound.</p></details>
+  <details><summary>How do I organize a Project panel in Premiere Pro?</summary><p>Pick a template in ReBin, then press Sort. It makes any bin that is missing and files every loose clip, sequence, still, graphic and sound.</p></details>
   <details><summary>Does it move files on my drive?</summary><p>No. It only moves items between bins inside your Premiere project.</p></details>
-  <details><summary>Will it change bins I already made?</summary><p>ReBin never moves your bins. Inside a bin, items can go deeper, into its own sub-bins. Only Unpack and Re-sort all take bins apart, and Undo brings them back.</p></details>
-  <details><summary>How does it tell music from sound effects?</summary><p>If the name or folder says what a sound is, that decides. If not, Premiere listens to it. A very short piece of music can be taken for an effect.</p></details>
-  <details><summary>Can I use it on another editor’s project?</summary><p>Yes. Re-sort all takes the project apart and files everything in your bins.</p></details>
+  <details><summary>Will it change bins I already made?</summary><p>Sort never moves your bins. Inside a bin, items can go deeper, into its own sub-bins. Only Unpack and ReBin take bins apart, and Undo brings them back.</p></details>
+  <details><summary>How does it tell music from sound effects?</summary><p>If the name or folder says what a sound is, that decides. If not, Premiere listens to it while Smart sorting is on, as it is from the start. A very short piece of music can be taken for an effect.</p></details>
+  <details><summary>Can I use it on another editor’s project?</summary><p>Yes. ReBin takes the project apart and files it in your bins.</p></details>
   <details><summary>What counts as a free run?</summary><p>A press that changes something. Undo is always free. You get 3 free runs on each computer, and they need an internet connection. Once activated, ReBin works offline.</p></details>
-  <details><summary>Which version of Premiere does it need?</summary><p>Premiere 2026 or 2027, on Mac or Windows.</p></details>
+  <details><summary>Which version of Premiere does it need?</summary><p>Premiere 26.5 or later, which is an up-to-date Premiere 2026, or 2027. Mac or Windows.</p></details>
   <details><summary>How many computers can I use it on?</summary><p>Two for each copy you buy.</p></details>
 </div></div></section>
 </main>
@@ -256,7 +212,6 @@
   <nav aria-label="Footer"><a href="./">Figure 5</a><a href="guides">Guides</a><a href="https://syncpoint.video/">Syncpoint</a><a href="pullquote">Pullquote</a><a href="legacy-color">Legacy Color</a><a href="mailto:support@figure5media.com">support@figure5media.com</a><a href="privacy">Privacy</a><a href="rebin-license">License Agreement</a><a href="terms">Terms of Sale</a><a href="refunds">Refund Policy</a></nav>
 </div></footer>
 <script src="demos.js" defer></script>
-<script src="rebin.js" defer></script>
 <script src="rebin-shop.js" defer></script>
 <script src="rebin-buy.js" defer></script>
 <!-- f5-count: page count, no cookies, nothing personal. Sends only this page's path and the NAME of the site the visitor came from to count.syncpoint.video. Not sent under Do Not Track or Global Privacy Control, or with ?nocount in the address (?nocount=always remembers that in this browser; ?nocount=off forgets it). Fails silently and never holds up the page. -->
@@ -269,5 +224,6 @@ if(!r&&(m=/[?&]utm_source=([a-z0-9.-]{1,60})(&|$)/i.exec(s)))r=m[1];
 var u="https://count.syncpoint.video/hit?p="+encodeURIComponent(l.pathname)+"&r="+encodeURIComponent(r);
 if(n.sendBeacon)n.sendBeacon(u);else if(window.fetch)fetch(u,{method:"POST",keepalive:true,mode:"no-cors"})}catch(e){}})();
 </script>
+<script>document.getElementById("ob-again").addEventListener("click", function () { document.getElementById("ob-live").contentWindow.postMessage("rebin-again", location.origin); });</script>
 </body>
 </html>
