@@ -1,1 +1,1 @@
-{ "version": "1.0.0", "url": "https://figure5media.com/rebin", "message": { "id": "hello-2026-12-28", "text": "Thanks for trying ReBin.", "link": "https://figure5media.com/rebin", "linkText": "See it" } }
+{ "version": "1.0.0", "url": "https://figure5media.com/rebin", "message": { "id": "ad-syncpoint-1", "style": "card", "title": "Syncpoint", "text": "Syncs multicam footage by timecode and audio.", "link": "https://syncpoint.video", "linkText": "See it", "color": "#70abf7", "unless": ["syncpoint"], "audience": "trial" } }
