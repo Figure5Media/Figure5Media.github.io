@@ -64,7 +64,7 @@ About a minute. You need Premiere 26.5 or later and the Creative Cloud app.
 
 Creative Cloud keeps Pullquote up to date. Rather use the file? [Download Pullquote.ccx](https://figure5media.com/downloads/Pullquote.ccx), double-click it and click Install when Creative Cloud asks about a plugin from outside its store. To remove Pullquote, use Manage Plugins in the Creative Cloud app.
 
-**Current version: 1.0.4** (December 24, 2026). **New in 1.0.3** (December 11, 2026): Repeated lines and retakes are matched better: when part of a paragraph is said again, that part gets its own takes, and a line said several times in a row lists every take. New setting, Fewer cuts: prefers one complete take of each paragraph, for when there is no B-roll to cover a cut (off unless you turn it on). The transcript status no longer says ready while new footage is still being transcribed. New: Send feedback in Settings. Optional; sent only when you press Send.
+**Current version: 1.0.5** (December 31, 2026). **New in 1.0.5**: Interviews that already have cuts in them build cleanly. One-word soundbites at the end of a clip are no longer left out. Pullquote waits while Premiere is still transcribing, and names a clip that has no transcript.
 
 ## Questions
 
