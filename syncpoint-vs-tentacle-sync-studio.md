@@ -49,6 +49,6 @@ Yes. Tentacle Sync Studio can prepare synced dailies on a Mac, and Syncpoint can
 
 ## Try Syncpoint on your own footage
 
-Download Syncpoint, open a sequence with two or more cameras or recorders, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund.
+Download Syncpoint, open a sequence with two or more cameras or recorders, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund. Needs Premiere 26.0 or later, Mac or Windows.
 
 [Download free trial](https://figure5media.com/syncpoint-start) [See pricing](https://figure5media.com/syncpoint#pricing)

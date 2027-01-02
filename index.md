@@ -1,4 +1,4 @@
-<!-- Figure 5 · Premiere tools to make life easier · https://figure5media.com/ -->
+<!-- Premiere Pro plugins for editors · Figure 5 · https://figure5media.com/ -->
 
 # Premiere tools to make life easier.
 

@@ -431,6 +431,9 @@
   .price-card li { display: flex; align-items: baseline; gap: 10px; color: var(--text-strong); }
   .price-card li::before { content: ""; flex: none; width: 14px; height: 8px; border-left: 2px solid var(--dim); border-bottom: 2px solid var(--dim); transform: translateY(-3px) rotate(-45deg); }
   .price-card .cta-row { justify-content: flex-start; }
+  /* What each button needs, in plain sight under the two of them */
+  .buy-facts { display: grid; gap: 4px; font-size: 0.9375rem; color: var(--text); }
+  .buy-facts b { color: var(--text-strong); font-weight: 600; margin-right: 6px; }
 
   /* FAQ: the heading beside the questions on a wide screen */
   .faq-grid { display: grid; grid-template-columns: 1fr 2fr; gap: clamp(24px, 5vw, 64px); align-items: start; }
@@ -498,7 +501,8 @@
         <a class="btn ghost" href="#buy" data-buy>Buy · $49</a>
         <span class="soon"></span>
       </div>
-      <p class="fine">3 free syncs · Mac and Windows · Pay once, no subscription</p>
+      <p class="fine">3 free syncs · Premiere 26.0 or later, Mac and Windows</p>
+      <p class="fine">Pay once · <span style="white-space: nowrap">14-day refund</span>, no questions asked</p>
     </div>
   </div>
   <nav class="wrap f5-onpage f5-under-hero" aria-label="On this page"><div class="f5-onpage-row"><span class="f5-onpage-label" aria-hidden="true">On this page</span><a href="#handles">What it handles</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/guides">Guides</a></div></nav>
@@ -642,14 +646,13 @@
           <li>3 free syncs to try it; after that, see what would sync, free</li>
           <li>One-time purchase, no subscription</li>
           <li>One activation code works on 2 computers</li>
-          <li>14-day refund, no questions asked</li>
         </ul>
         <div class="cta-row">
           <a class="btn gold" href="/syncpoint-start">Download free trial</a>
           <a class="btn ghost" href="#buy" data-buy>Buy now</a>
           <span class="soon"></span>
         </div>
-        <p class="fine">Mac and Windows · Adobe Premiere 26.0 or later</p>
+        <div class="buy-facts"><p><b>Download</b> Premiere 26.0 or later, Mac and Windows</p><p><b>Buy</b> 14-day refund, no questions asked</p></div>
       </div>
     </div>
   </section>

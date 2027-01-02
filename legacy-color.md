@@ -33,6 +33,10 @@ Free. No trial, no account, no subscription. Every control, no limits. Nothing i
   https://figure5media.com/downloads/LegacyColor-Uninstaller.pkg
 - Windows: https://figure5media.com/downloads/LegacyColor-Windows.zip (version 1.0.8; the uninstaller is in the zip)
 
+## Also from Figure 5
+
+[Syncpoint](https://figure5media.com/syncpoint) syncs a whole shoot inside Premiere with one click. 3 free syncs, then $49 once.
+
 ## Install
 
 ### On Mac

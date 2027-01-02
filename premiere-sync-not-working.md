@@ -68,6 +68,6 @@ No. Clips whose waveforms aren't ready are placed by their timecode or go to the
 
 ## Sync the whole shoot in one press
 
-Download Syncpoint, open the sequence that wouldn't sync, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund.
+Download Syncpoint, open the sequence that wouldn't sync, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund. Needs Premiere 26.0 or later, Mac or Windows.
 
 [Download free trial](https://figure5media.com/syncpoint-start) [See pricing](https://figure5media.com/syncpoint#pricing)

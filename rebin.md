@@ -27,6 +27,8 @@ $9.99 once · 3 free runs · Premiere 2026 and 2027, Mac and Windows
 
 $9.99 one time. No subscription. Unlimited runs, as many templates as you like, on 2 computers.
 
+Cameras and audio still to sync? [Syncpoint](https://figure5media.com/syncpoint) does the whole shoot in one click.
+
 ## Questions
 
 **Does it move files on my drive?** No. It only moves items between bins inside your Premiere project.

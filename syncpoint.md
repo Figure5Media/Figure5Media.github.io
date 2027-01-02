@@ -6,7 +6,9 @@ Sync your whole Premiere project with one click.
 
 [Try it free](https://figure5media.com/syncpoint-start) Buy · $49
 
-3 free syncs · Mac and Windows · Pay once, no subscription
+3 free syncs · Premiere 26.0 or later, Mac and Windows
+
+Pay once · 14-day refund, no questions asked
 
 What it handlesPricingFAQ [Guides](https://figure5media.com/guides)
 
@@ -39,11 +41,12 @@ One-time price *No subscription*
 - 3 free syncs to try it; after that, see what would sync, free
 - One-time purchase, no subscription
 - One activation code works on 2 computers
-- 14-day refund, no questions asked
 
 [Download free trial](https://figure5media.com/syncpoint-start) Buy now
 
-Mac and Windows · Adobe Premiere 26.0 or later
+**Download** Premiere 26.0 or later, Mac and Windows
+
+**Buy** 14-day refund, no questions asked
 
 ## Before you press *Sync.*
 

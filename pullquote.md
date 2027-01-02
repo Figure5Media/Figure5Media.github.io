@@ -1,4 +1,4 @@
-<!-- Pullquote · Free Premiere Pro plugin: turn a script into a soundbite sequence (paper edit) · https://figure5media.com/pullquote -->
+<!-- Turn a script into a cut in Premiere Pro, free · Pullquote · https://figure5media.com/pullquote -->
 
 # Pullquote
 

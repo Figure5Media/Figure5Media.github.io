@@ -56,6 +56,6 @@ Yes. Turn off Fewest video tracks in Syncpoint's settings before you sync, then 
 
 ## Sync a whole podcast session in one press
 
-Download Syncpoint, open a sequence with the session's cameras and recorder, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund.
+Download Syncpoint, open a sequence with the session's cameras and recorder, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund. Needs Premiere 26.0 or later, Mac or Windows.
 
 [Download free trial](https://figure5media.com/syncpoint-start) [See pricing](https://figure5media.com/syncpoint#pricing)

@@ -52,6 +52,6 @@ Syncpoint gives refunds within 14 days, no questions asked. Syncaila's site says
 
 ## Try Syncpoint on your own footage
 
-Download Syncpoint, open a sequence with two or more cameras or recorders, and press Sync. Your first 3 syncs are free.
+Download Syncpoint, open a sequence with two or more cameras or recorders, and press Sync. Your first 3 syncs are free. Needs Premiere 26.0 or later, Mac or Windows.
 
 [Download free trial](https://figure5media.com/syncpoint-start) [See pricing](https://figure5media.com/syncpoint#pricing)

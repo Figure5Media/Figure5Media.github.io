@@ -62,6 +62,6 @@ Yes. In Premiere, keep it on its own track, muted. In Syncpoint, turn off "Repla
 
 ## Sync your next shoot in one press
 
-Download Syncpoint, open a sequence with your camera clips and audio files, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund.
+Download Syncpoint, open a sequence with your camera clips and audio files, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund. Needs Premiere 26.0 or later, Mac or Windows.
 
 [Download free trial](https://figure5media.com/syncpoint-start) [See pricing](https://figure5media.com/syncpoint#pricing)
