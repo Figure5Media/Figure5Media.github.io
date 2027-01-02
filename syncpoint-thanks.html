@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Thank You · Syncpoint</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/syncpoint-logo.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/syncpoint-fonts.css">
+<link rel="stylesheet" href="/syncpoint-legal.css">
+<style>
+  /* The code is the page: big, monospaced, one click to copy. */
+  .code { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin: 8px 0 28px; }
+  .code b { font: 500 clamp(1.25rem, 4.5vw, 1.75rem) var(--mono); letter-spacing: 0.06em; color: var(--text-strong); overflow-wrap: anywhere; min-width: 0; }
+  .code .wait { color: var(--dim); }
+  button { font: 600 0.95rem var(--body); color: var(--bg); background: var(--text-strong); border: 0; border-radius: 8px; padding: 10px 16px; cursor: pointer; }
+  ol { margin: 0 0 14px; padding-left: 1.3em; }
+  ol li { margin-bottom: 10px; }
+  .fine { color: var(--dim); font-size: 0.9rem; }
+</style>
+<link rel="stylesheet" href="/f5-header.css" data-f5-header>
+</head>
+<body>
+<header class="top f5h">
+  <div class="wrap f5h-row">
+    <a class="mark" href="/" aria-label="Figure 5, home">FIGURE<sup>5</sup></a>
+    <nav class="f5h-nav" aria-label="Figure 5 plugins">
+      <a data-p="sp" href="/syncpoint" aria-current="page"><img src="/syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
+      <a data-p="pq" href="/pullquote"><img src="/pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="/legacy-color"><img src="/legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+      <a data-p="ob" href="/rebin"><img src="/rebin-logo.svg" alt="" width="16" height="16"><span>ReBin</span></a>
+    </nav>
+    <a class="f5h-contact" href="/syncpoint#ask">Contact</a>
+  </div>
+</header>
+<main><div class="wrap">
+<h1>Thank you</h1>
+<p class="meta">Your activation code</p>
+<div class="code" aria-live="polite"><b id="code" class="wait">Making your code…</b><button id="copy" type="button" hidden>Copy</button></div>
+<p>It works on 2 computers. A copy is on its way to your email, and you'll need it again on a new computer.</p>
+<h2>Activate Syncpoint</h2>
+<ol>
+  <li>Not installed yet? <a href="/syncpoint-start">Download Syncpoint</a> and double-click the file: Creative Cloud installs it.</li>
+  <li>In Premiere, open Syncpoint from the Window menu.</li>
+  <li>Paste the code in the welcome window and click <strong>Activate</strong>. Already using the free trial? Click <strong>Activate</strong> at the bottom of the panel.</li>
+</ol>
+<p class="fine">Our reseller has emailed your receipt. For a refund within 14 days, or any question, use the question form at the bottom of <a href="/syncpoint#ask">Syncpoint’s page</a>.</p>
+</div></main>
+<footer><div class="wrap">
+<nav aria-label="Legal"><a href="/terms">Terms of Sale</a><a href="/syncpoint-license">License Agreement</a><a href="/syncpoint-privacy">Privacy Policy</a><a href="/refunds">Refund Policy</a><a href="/syncpoint#ask">Support</a></nav>
+<p>© 2026 Figure 5 LLC. Adobe, Premiere and Premiere Pro are trademarks of Adobe. Syncpoint is not affiliated with or endorsed by Adobe.</p>
+</div></footer>
+<script>
+  /* The sale reaches the license service from the seller a few seconds after the
+     checkout closes, so the code is asked for every 2 s, for up to 2 minutes. */
+  (function () {
+    var txn = new URLSearchParams(location.search).get("txn") || "";
+    try { if (txn) sessionStorage.setItem("txn", txn); else txn = sessionStorage.getItem("txn") || ""; } catch (e) {}
+    var code = document.getElementById("code"), copy = document.getElementById("copy"), tries = 0;
+    function say(t) { code.textContent = t; }
+    if (!/^txn_[a-z0-9]+$/.test(txn)) { say("No purchase found on this page."); return; }
+    history.replaceState(null, "", "/syncpoint-thanks");          // the purchase number leaves the address bar; a reload still finds it
+    function ask() {
+      fetch("https://license.syncpoint.video/code?txn=" + encodeURIComponent(txn))
+        .then(function (r) { return r.json(); })
+        .then(function (a) {
+          if (a && a.code) { say(a.code); code.classList.remove("wait"); copy.hidden = false; return; }
+          later();
+        })
+        .catch(later);
+    }
+    function later() {
+      if (++tries < 60) { setTimeout(ask, 2000); return; }
+      say("Still on its way. Purchase " + txn + ": send it through the question form below and the code will be sent to you.");
+    }
+    copy.addEventListener("click", function () {
+      var done = function () { copy.textContent = "Copied"; };
+      if (navigator.clipboard) navigator.clipboard.writeText(code.textContent).then(done, select); else select();
+    });
+    function select() { var r = document.createRange(); r.selectNodeContents(code); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+    ask();
+  })();
+</script>
+</body>
+</html>

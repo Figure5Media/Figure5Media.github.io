@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How to Sync a Multicam Video Podcast in Premiere Pro · Syncpoint</title>
+<meta name="description" content="How to sync a video podcast's cameras and mics in Adobe Premiere Pro: a podcast recorder with one file per mic, cameras that split long recordings into several files, several episodes in one session.">
+<link rel="canonical" href="https://figure5media.com/sync-video-podcast-premiere">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://figure5media.com/sync-video-podcast-premiere">
+<meta property="og:title" content="How to sync a video podcast in Premiere Pro">
+<meta property="og:description" content="Two to four cameras and a podcast recorder, lined up in Premiere.">
+<meta property="og:site_name" content="Syncpoint">
+<meta property="og:image" content="https://figure5media.com/og-syncpoint.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/syncpoint-logo.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/syncpoint-fonts.css">
+<link rel="stylesheet" href="/syncpoint-legal.css">
+<link rel="stylesheet" href="/syncpoint-guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I sync several cameras for a video podcast in Premiere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "By audio, against the podcast recorder. For one episode where every camera rolled as one file, use Create Multi-Camera Source Sequence with Audio as the synchronize point. For a session of split files, restarts and several episodes, Syncpoint syncs every file at once."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I sync a podcast recorder's separate mic tracks with the video?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Put the mic tracks and the camera clips in one sequence and sync by audio. Syncpoint keeps a recorder's files from one take together, lined up with each other, and lines them up with the cameras."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My camera split the recording into several files. Can I still sync it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Syncpoint places every file where it belongs in time, with the rest of the session."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use Premiere's Multi-Camera view after syncing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Turn off Fewest video tracks in Syncpoint's settings before you sync, then put the synced sequence in a new sequence, right-click it and choose Multi-Camera > Enable. Each video track becomes an angle."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/f5-header.css" data-f5-header>
+</head>
+<body>
+<header class="top f5h">
+  <div class="wrap f5h-row">
+    <a class="mark" href="/" aria-label="Figure 5, home">FIGURE<sup>5</sup></a>
+    <nav class="f5h-nav" aria-label="Figure 5 plugins">
+      <a data-p="sp" href="/syncpoint" aria-current="page"><img src="/syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
+      <a data-p="pq" href="/pullquote"><img src="/pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="/legacy-color"><img src="/legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+      <a data-p="ob" href="/rebin"><img src="/rebin-logo.svg" alt="" width="16" height="16"><span>ReBin</span></a>
+    </nav>
+    <a class="f5h-contact" href="/syncpoint#ask">Contact</a>
+  </div>
+</header>
+<main><div class="wrap">
+<h1>How to sync a video podcast in Premiere</h1>
+<p class="meta">Updated November 2026 · Figure 5 LLC</p>
+
+<div class="short">
+<p><strong>The short answer:</strong> sync it by audio, against the podcast recorder: every camera's microphone hears the same conversation the podcast mics do. For one episode where each camera rolled as one file, Premiere's <strong>multicam source sequence</strong> does it. When cameras split their recordings into several files, stopped and started again, or recorded several episodes in one session, <strong>Syncpoint</strong> lines up every file in one press.</p>
+</div>
+
+<h2>Why a podcast is harder than it looks</h2>
+<ul>
+<li><strong>Long recordings come in pieces.</strong> Many cameras split a long recording into several files, and some stop after half an hour or when they overheat, so one camera's hour arrives as several clips.</li>
+<li><strong>One file per microphone.</strong> Podcast recorders often write a file for each mic, plus a mix.</li>
+<li><strong>Several episodes in one session</strong>, with the cameras stopped and started between them.</li>
+<li><strong>No shared timecode.</strong> Many podcast recorders and cameras don't record timecode, or each keeps its own.</li>
+</ul>
+
+<h2>Method 1: A multicam source sequence, for one unbroken episode</h2>
+<ol class="steps">
+<li>In the Project panel, select each camera's clip of the episode and the recorder's files.</li>
+<li>Right-click and choose <strong>Create Multi-Camera Source Sequence</strong>.</li>
+<li>Choose <strong>Audio</strong> as the synchronize point and click OK.</li>
+<li>Put the new multicam sequence in a sequence and switch angles in the Multi-Camera view.</li>
+</ol>
+<p>It works best when each camera rolled through the episode as one file. Recordings split into several files, or cameras stopped and started between episodes, mean sorting the clips into takes and making one for each.</p>
+
+<h2>Method 2: Syncpoint, every file at once</h2>
+<ol class="steps">
+<li>Put every file from the session into one sequence, in any order: each camera's clips, the recorder's tracks and its mix. Several episodes can go in together.</li>
+<li>Open Syncpoint from <strong>Window &gt; UXP Plugins</strong> and press <strong>Sync</strong>.</li>
+<li>A new sequence ending in "_synced" appears beside yours, with the cameras stacked and the recorder's tracks under them.</li>
+</ol>
+<p>The recorder's files from one take stay together, lined up with each other. Where the recorder rolled, its sound replaces the cameras' scratch audio; to keep both, turn off <strong>Replace camera audio with external audio</strong> in Syncpoint's settings. Your own sequence stays exactly as it was. Syncpoint runs on Mac and Windows.</p>
+
+<h2>Cutting between angles</h2>
+<p>Syncpoint builds a regular sequence, not a multicam source sequence, so you can cut it on the timeline as it is. To switch angles in Premiere's Multi-Camera view instead, turn off <strong>Fewest video tracks</strong> in Syncpoint's settings before you sync, so each camera keeps a track of its own. Then put the synced sequence inside a new sequence, right-click it and choose <strong>Multi-Camera &gt; Enable</strong>. Each video track becomes an angle.</p>
+
+<h2>Tips for a podcast that syncs on its own</h2>
+<ul>
+<li><strong>Keep every camera's microphone on.</strong> Its scratch audio is what lines it up with the podcast mics.</li>
+<li><strong>Start the recorder first and stop it last.</strong> A recording that covers the whole episode is the anchor every camera lines up to.</li>
+<li><strong>Check the end of long takes.</strong> Two devices' clocks run at very slightly different speeds, so over an hour the sound can drift a frame or two by the end. If it does, cut the audio at a pause and nudge the rest back into line.</li>
+</ul>
+
+<h2>Questions</h2>
+<div class="faq">
+<h3>How do I sync several cameras for a video podcast in Premiere?</h3>
+<p>By audio, against the podcast recorder. For one episode where every camera rolled as one file, use Create Multi-Camera Source Sequence with Audio as the synchronize point. For a session of split files, restarts and several episodes, Syncpoint syncs every file at once.</p>
+<h3>How do I sync a podcast recorder's separate mic tracks with the video?</h3>
+<p>Put the mic tracks and the camera clips in one sequence and sync by audio. Syncpoint keeps a recorder's files from one take together, lined up with each other, and lines them up with the cameras.</p>
+<h3>My camera split the recording into several files. Can I still sync it?</h3>
+<p>Yes. Syncpoint places every file where it belongs in time, with the rest of the session.</p>
+<h3>Can I use Premiere's Multi-Camera view after syncing?</h3>
+<p>Yes. Turn off Fewest video tracks in Syncpoint's settings before you sync, then put the synced sequence in a new sequence, right-click it and choose Multi-Camera &gt; Enable. Each video track becomes an angle.</p>
+</div>
+
+<div class="try">
+<h2>Sync a whole podcast session in one press</h2>
+<p>Download Syncpoint, open a sequence with the session's cameras and recorder, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund.</p>
+<div class="row"><a class="btn solid" href="/syncpoint-start">Download free trial</a><a class="btn ghost" href="/syncpoint#pricing">See pricing</a></div>
+</div>
+</div></main>
+<footer><div class="wrap">
+<nav aria-label="Guides"><a href="/syncpoint">Syncpoint</a><a href="/guides">Guides</a></nav>
+<nav aria-label="Legal"><a href="/terms">Terms of Sale</a><a href="/syncpoint-license">License Agreement</a><a href="/syncpoint-privacy">Privacy Policy</a><a href="/refunds">Refund Policy</a><a href="/syncpoint#ask">Support</a></nav>
+<p>Also from Figure 5, free for Premiere Pro: <a href="/pullquote">Pullquote</a>, which turns a script into a soundbite sequence, and <a href="/legacy-color">Legacy Color</a>, the classic color panel layout.</p>
+<p>© 2026 Figure 5 LLC. Adobe, Premiere and Premiere Pro are trademarks of Adobe. Syncpoint is not affiliated with or endorsed by Adobe.</p>
+</div></footer>
+<!-- f5-count: page count, no cookies, nothing personal. Sends only this page's path and the NAME of the site the visitor came from to count.syncpoint.video. Not sent under Do Not Track or Global Privacy Control, or with ?nocount in the address (?nocount=always remembers that in this browser; ?nocount=off forgets it). Fails silently and never holds up the page. -->
+<script>
+(function(){try{var n=navigator,l=location,s=l.search,k="f5-nocount",m,r="";
+try{if(/[?&]nocount=always/.test(s))localStorage.setItem(k,"1");if(/[?&]nocount=off/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k))return}catch(e){}
+if(n.doNotTrack=="1"||window.doNotTrack=="1"||n.globalPrivacyControl||n.webdriver||/[?&#]nocount/.test(s+l.hash))return;
+try{r=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+if(!r&&(m=/[?&]utm_source=([a-z0-9.-]{1,60})(&|$)/i.exec(s)))r=m[1];
+var u="https://count.syncpoint.video/hit?p="+encodeURIComponent(l.pathname)+"&r="+encodeURIComponent(r);
+if(n.sendBeacon)n.sendBeacon(u);else if(window.fetch)fetch(u,{method:"POST",keepalive:true,mode:"no-cors"})}catch(e){}})();
+</script>
+</body>
+</html>

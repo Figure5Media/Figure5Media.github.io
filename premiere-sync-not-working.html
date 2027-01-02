@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Premiere Pro "Could Not Synchronize" or Sync Not Working? Causes and Fixes · Syncpoint</title>
+<meta name="description" content="Premiere Pro says &quot;could not synchronize one or more clips because a match could not be found&quot;? What the message means, the real causes (no overlap, too little shared sound, the wrong channel, unfinished waveforms, timecode) and the fix for each.">
+<link rel="canonical" href="https://figure5media.com/premiere-sync-not-working">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://figure5media.com/premiere-sync-not-working">
+<meta property="og:title" content="Premiere Pro &quot;could not synchronize&quot;? Why audio sync fails, and what to do">
+<meta property="og:description" content="What Premiere&#x27;s &quot;a match could not be found&quot; sync message means, and the fix for each cause.">
+<meta property="og:site_name" content="Syncpoint">
+<meta property="og:image" content="https://figure5media.com/og-syncpoint.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/syncpoint-logo.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/syncpoint-fonts.css">
+<link rel="stylesheet" href="/syncpoint-legal.css">
+<link rel="stylesheet" href="/syncpoint-guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does \"a match could not be found\" mean when syncing in Premiere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Premiere compared the selected clips' audio and found no point where they agree well enough. Usually the clips weren't recording at the same moment, share too little clear sound, the wrong audio channel is compared, or Premiere hasn't finished reading the audio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I fix \"could not synchronize one or more clips\" in Premiere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Select only clips that overlap, try Track Channel: Mixdown or the channel with clear sound, make sure the recorder's audio is in the selection, wait for waveforms to finish, and check that timecode was set the same way on every device. As a last resort, mark the clap in each clip and synchronize by clip marker."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my sync right at the start but off by the end?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The camera and the recorder count time at very slightly different speeds, so the sound drifts over a long take. Cut the audio at a pause and line up the rest, or keep takes shorter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why won't a clip sync by audio at all?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually it has no sound (a drone or a muted camera), nothing else was recording at that moment, it's very short, or Premiere hasn't finished its waveform yet. Clips with neither shared sound nor timecode can only be placed by eye."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Syncpoint sync clips Premiere couldn't?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It sorts the clips itself and checks timecode against the audio, so it isn't thrown by clips grouped the wrong way. Clips with no shared sound and no timecode can't be synced by any tool: Syncpoint moves them to the end and says why."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to wait for waveforms before using Syncpoint?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Clips whose waveforms aren't ready are placed by their timecode or go to the end, and pressing Sync again once they're ready checks them by audio."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/f5-header.css" data-f5-header>
+</head>
+<body>
+<header class="top f5h">
+  <div class="wrap f5h-row">
+    <a class="mark" href="/" aria-label="Figure 5, home">FIGURE<sup>5</sup></a>
+    <nav class="f5h-nav" aria-label="Figure 5 plugins">
+      <a data-p="sp" href="/syncpoint" aria-current="page"><img src="/syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
+      <a data-p="pq" href="/pullquote"><img src="/pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="/legacy-color"><img src="/legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+      <a data-p="ob" href="/rebin"><img src="/rebin-logo.svg" alt="" width="16" height="16"><span>ReBin</span></a>
+    </nav>
+    <a class="f5h-contact" href="/syncpoint#ask">Contact</a>
+  </div>
+</header>
+<main><div class="wrap">
+<h1>Premiere says it "could not synchronize"? Why audio sync fails, and what to do</h1>
+<p class="meta">Updated December 2026 · Figure 5 LLC</p>
+
+<div class="short">
+<p><strong>The short answer:</strong> Premiere's audio sync fails most often because the selected clips weren't recording at the same moment, they share too little sound, the wrong audio channel is being compared, or Premiere hasn't finished reading the audio yet. Check those first. If the real problem is a whole shoot to sync group by group, <strong>Syncpoint</strong> sorts the clips and syncs the entire timeline in one press.</p>
+</div>
+
+<h2>The message, word for word</h2>
+<p>When Synchronize can't line clips up by their sound, editors report Premiere saying: <em>Could not synchronize one or more clips because a match could not be found.</em> Some report it as <em>Cannot synchronize one or more clips in the current selection because a match could not be found</em>; the wording has varied between versions. Both mean the same thing: Premiere compared the clips' audio and found no point where they agree well enough to trust. Editors report the same message when syncing by timecode.</p>
+<p>Try these first, quickest first. Most come from editors' fixes in <a href="https://community.adobe.com/questions-729/could-not-synchronize-one-or-more-clips-pp-13-1-1352472">Adobe's community</a>:</p>
+<ol>
+<li><strong>Change Track Channel.</strong> In the Synchronize dialog, with Audio chosen, try <strong>Mixdown</strong>, or the one channel that carries clear sound, instead of an empty or noisy first channel.</li>
+<li><strong>Select only clips that overlap,</strong> one take at a time. A clip recorded at another moment has nothing to match.</li>
+<li><strong>Use the clean recording.</strong> Camera sound that is far away, heavily limited or clipped gives a poor waveform; make sure the recorder's track, not only the camera's guide sound, is part of the selection.</li>
+<li><strong>Leave the sound around the moment.</strong> Clips trimmed down to a few seconds sync less reliably than clips with plenty of shared sound either side.</li>
+<li><strong>Wait for the waveforms.</strong> If Premiere is still reading audio after import, sync again when it has finished.</li>
+<li><strong>Timecode not matching either?</strong> The devices' timecode has to have been set the same way when you shot (for example all free run, or all record run).</li>
+<li><strong>Last resort: a marker.</strong> Put a marker on the clap or another sharp sound in each clip, then Synchronize by Clip Marker.</li>
+</ol>
+<p>Merge Clips and Create Multi-Camera Source Sequence can also line clips up by audio, and the same causes apply when their result is off or a clip won't line up. We could not confirm the exact messages those two give when they fail.</p>
+
+<h2>The common causes, and the fix for each</h2>
+<ul>
+<li><strong>The clips weren't recording at the same time.</strong> Synchronize lines up only the clips you select, as one group. If one of them was recorded at another moment, there's nothing to match, and it lands in the wrong place or doesn't move. Fix: select only clips that overlap, one take at a time.</li>
+<li><strong>Too little shared sound.</strong> A camera far from the speaker, wind, loud music or a muted microphone leaves audio sync little to work with. Fix: compare the clearest channel (next point), or sync by timecode or by a clap marked in each clip.</li>
+<li><strong>The wrong channel is compared.</strong> Synchronizing by Audio compares one track channel. If the camera's first channel is empty or only noise, choose the channel that carries its sound.</li>
+<li><strong>Premiere is still reading the audio.</strong> After import, Premiere builds waveforms in the background, with its progress at the bottom right. Syncing before it finishes can fail. Fix: wait, then sync again. If waveforms never appear, turn on <strong>Automatic audio waveform generation</strong> in Premiere's Audio preferences.</li>
+<li><strong>The clip is very short.</strong> A few seconds of sound may not be enough for a confident match. Sync it by timecode or by a marker instead.</li>
+<li><strong>The same sound happens twice.</strong> A song played in two takes, or a line said again in a retake, can pull any audio sync to the wrong spot. Check takes that repeat.</li>
+<li><strong>It's right at the start and off by the end.</strong> Two devices' clocks run at very slightly different speeds, so a long take can drift a frame or two. Fix: cut at a pause and line the rest up again.</li>
+</ul>
+
+<h2>A multicam source sequence that won't line up</h2>
+<p>Create Multi-Camera Source Sequence has the same needs: every clip in it must have been recording during the same take and share sound with the others. It makes one multicam clip per take, so a day of many takes means sorting the clips into takes first, then making one for each.</p>
+
+<h2>When the problem is the size of the job</h2>
+<p>Premiere's tools sync one group at a time, and you decide which clips belong together. On a shoot with many starts and stops, several cameras, audio recorders and days, that sorting is where the hours go, and where mistakes slip in.</p>
+<p>Syncpoint takes the whole timeline at once. It works out which clips belong together, uses timecode where clips have it and checks it against the audio, syncs the rest by audio alone, and builds a new synced sequence beside yours. Clips it can't sync go to the end under a red Unsynced marker, each with its reason (no sound, nothing else recording then, too little sound, waveform not ready), so you know exactly what to look at. Your original sequence stays as it was. It runs on Mac and Windows, and the first 3 syncs are free. See <a href="/sync-multicam-footage-premiere">all the ways to sync multicam footage in Premiere</a>.</p>
+
+<h2>Questions</h2>
+<div class="faq">
+<h3>What does "a match could not be found" mean when syncing in Premiere?</h3>
+<p>Premiere compared the selected clips' audio and found no point where they agree well enough. Usually the clips weren't recording at the same moment, share too little clear sound, the wrong audio channel is compared, or Premiere hasn't finished reading the audio.</p>
+<h3>How do I fix "could not synchronize one or more clips" in Premiere?</h3>
+<p>Select only clips that overlap, try Track Channel: Mixdown or the channel with clear sound, make sure the recorder's audio is in the selection, wait for waveforms to finish, and check that timecode was set the same way on every device. As a last resort, mark the clap in each clip and synchronize by clip marker.</p>
+<h3>Why is my sync right at the start but off by the end?</h3>
+<p>The camera and the recorder count time at very slightly different speeds, so the sound drifts over a long take. Cut the audio at a pause and line up the rest, or keep takes shorter.</p>
+<h3>Why won't a clip sync by audio at all?</h3>
+<p>Usually it has no sound (a drone or a muted camera), nothing else was recording at that moment, it's very short, or Premiere hasn't finished its waveform yet. Clips with neither shared sound nor timecode can only be placed by eye.</p>
+<h3>Does Syncpoint sync clips Premiere couldn't?</h3>
+<p>It sorts the clips itself and checks timecode against the audio, so it isn't thrown by clips grouped the wrong way. Clips with no shared sound and no timecode can't be synced by any tool: Syncpoint moves them to the end and says why.</p>
+<h3>Do I have to wait for waveforms before using Syncpoint?</h3>
+<p>No. Clips whose waveforms aren't ready are placed by their timecode or go to the end, and pressing Sync again once they're ready checks them by audio.</p>
+</div>
+
+<div class="try">
+<h2>Sync the whole shoot in one press</h2>
+<p>Download Syncpoint, open the sequence that wouldn't sync, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund.</p>
+<div class="row"><a class="btn solid" href="/syncpoint-start">Download free trial</a><a class="btn ghost" href="/syncpoint#pricing">See pricing</a></div>
+</div>
+</div></main>
+<footer><div class="wrap">
+<nav aria-label="Guides"><a href="/syncpoint">Syncpoint</a><a href="/guides">Guides</a></nav>
+<nav aria-label="Legal"><a href="/terms">Terms of Sale</a><a href="/syncpoint-license">License Agreement</a><a href="/syncpoint-privacy">Privacy Policy</a><a href="/refunds">Refund Policy</a><a href="/syncpoint#ask">Support</a></nav>
+<p>Also from Figure 5, free for Premiere Pro: <a href="/pullquote">Pullquote</a>, which turns a script into a soundbite sequence, and <a href="/legacy-color">Legacy Color</a>, the classic color panel layout.</p>
+<p>© 2026 Figure 5 LLC. Adobe, Premiere and Premiere Pro are trademarks of Adobe. Syncpoint is not affiliated with or endorsed by Adobe.</p>
+</div></footer>
+<!-- f5-count: page count, no cookies, nothing personal. Sends only this page's path and the NAME of the site the visitor came from to count.syncpoint.video. Not sent under Do Not Track or Global Privacy Control, or with ?nocount in the address (?nocount=always remembers that in this browser; ?nocount=off forgets it). Fails silently and never holds up the page. -->
+<script>
+(function(){try{var n=navigator,l=location,s=l.search,k="f5-nocount",m,r="";
+try{if(/[?&]nocount=always/.test(s))localStorage.setItem(k,"1");if(/[?&]nocount=off/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k))return}catch(e){}
+if(n.doNotTrack=="1"||window.doNotTrack=="1"||n.globalPrivacyControl||n.webdriver||/[?&#]nocount/.test(s+l.hash))return;
+try{r=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+if(!r&&(m=/[?&]utm_source=([a-z0-9.-]{1,60})(&|$)/i.exec(s)))r=m[1];
+var u="https://count.syncpoint.video/hit?p="+encodeURIComponent(l.pathname)+"&r="+encodeURIComponent(r);
+if(n.sendBeacon)n.sendBeacon(u);else if(window.fetch)fetch(u,{method:"POST",keepalive:true,mode:"no-cors"})}catch(e){}})();
+</script>
+</body>
+</html>

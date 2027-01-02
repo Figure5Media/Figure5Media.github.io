@@ -52,7 +52,7 @@ From Adobe's marketplace: Creative Cloud installs it and keeps it up to date. Or
 
 Free under the [license agreement](https://figure5media.com/pullquote-license), the same one the panel shows the first time it opens.
 
-Pullquote works best on a sequence where the cameras and recorder are already lined up. [Syncpoint](https://syncpoint.video/) does that in one click.
+Pullquote works best on a sequence where the cameras and recorder are already lined up. [Syncpoint](https://figure5media.com/syncpoint) does that in one click.
 
 ## Install
 
@@ -106,4 +106,4 @@ Clips with a speed change aren't read yet. Your sequence's own markers don't car
 Yes. Pullquote runs the same on Mac and Windows.
 
 ### Why is it free?
-We built it for our own edits and it saved us hours, so we're sharing it. If it's useful to you, have a look at [Syncpoint](https://syncpoint.video/), which is how we pay for the time.
+We built it for our own edits and it saved us hours, so we're sharing it. If it's useful to you, have a look at [Syncpoint](https://figure5media.com/syncpoint), which is how we pay for the time.

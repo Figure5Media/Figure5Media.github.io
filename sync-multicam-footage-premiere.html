@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How to Sync Multicam Footage in Premiere Pro · Syncpoint</title>
+<meta name="description" content="Three ways to sync cameras and audio recorders in Adobe Premiere Pro: Synchronize, a multicam source sequence, and Syncpoint for a whole shoot in one press. With timecode or without.">
+<link rel="canonical" href="https://figure5media.com/sync-multicam-footage-premiere">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://figure5media.com/sync-multicam-footage-premiere">
+<meta property="og:title" content="How to sync multicam footage in Premiere Pro">
+<meta property="og:description" content="Three ways to line up cameras and audio recorders in Premiere, and which one fits your shoot.">
+<meta property="og:site_name" content="Syncpoint">
+<meta property="og:image" content="https://figure5media.com/og-syncpoint.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/syncpoint-logo.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/syncpoint-fonts.css">
+<link rel="stylesheet" href="/syncpoint-legal.css">
+<link rel="stylesheet" href="/syncpoint-guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do I sync multicam footage in Premiere?",
+      "acceptedAnswer": { "@type": "Answer", "text": "For a few clips recorded at the same time, put them in a sequence, select them, right-click and choose Synchronize, by Timecode or Audio. For one take filmed by several cameras, Create Multi-Camera Source Sequence. For a whole shoot with many clips, several cameras and recorders or several days, a sync plugin such as Syncpoint syncs the entire timeline in one press and builds a new synced sequence." } },
+    { "@type": "Question", "name": "Can Premiere sync clips without timecode?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, by audio, as long as each camera recorded sound. Premiere's Synchronize and multicam source sequences both offer Audio as the sync point, and Syncpoint syncs by audio alone when there is no timecode." } },
+    { "@type": "Question", "name": "Why won't my clips sync by audio?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Usually the clip has no sound (a drone or a muted camera), it is very short, nothing else was recording at that moment, or Premiere has not finished building its waveform yet." } },
+    { "@type": "Question", "name": "Does syncing change my original sequence?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Premiere's Synchronize moves the clips in the sequence you run it on. Syncpoint never changes your sequence: it builds a new one beside it, ending in _synced." } }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/f5-header.css" data-f5-header>
+</head>
+<body>
+<header class="top f5h">
+  <div class="wrap f5h-row">
+    <a class="mark" href="/" aria-label="Figure 5, home">FIGURE<sup>5</sup></a>
+    <nav class="f5h-nav" aria-label="Figure 5 plugins">
+      <a data-p="sp" href="/syncpoint" aria-current="page"><img src="/syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
+      <a data-p="pq" href="/pullquote"><img src="/pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="/legacy-color"><img src="/legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+      <a data-p="ob" href="/rebin"><img src="/rebin-logo.svg" alt="" width="16" height="16"><span>ReBin</span></a>
+    </nav>
+    <a class="f5h-contact" href="/syncpoint#ask">Contact</a>
+  </div>
+</header>
+<main><div class="wrap">
+<h1>How to sync multicam footage in Premiere</h1>
+<p class="meta">Updated November 2026 · Figure 5 LLC</p>
+
+<div class="short">
+<p><strong>The short answer:</strong> for a few clips recorded at the same time, select them in a sequence and use <strong>Synchronize</strong>. For one take filmed by several cameras, make a <strong>multicam source sequence</strong>. For a whole shoot, with many clips, several cameras and audio recorders, or several days, use a sync plugin: <strong>Syncpoint</strong> syncs the entire timeline in one press, by timecode and audio, and builds a new synced sequence.</p>
+</div>
+
+<h2>Before you sync</h2>
+<ul>
+<li><strong>Every camera needs sound to sync by audio.</strong> Even a camera's built-in microphone is enough. A camera with its audio turned off can only be placed by timecode.</li>
+<li><strong>Timecode helps, but it isn't required.</strong> Cameras and recorders jammed to the same timecode line up fastest. Without it, audio does the work.</li>
+<li><strong>Let Premiere finish its waveforms.</strong> Audio sync reads the waveforms Premiere builds after import. On a big shoot, that can take a while.</li>
+</ul>
+
+<h2>Method 1: Synchronize, for a few clips</h2>
+<ol class="steps">
+<li>Put the clips recorded at the same time on separate tracks of a sequence: each camera on its own video track, the recorder on its own audio track.</li>
+<li>Select them all, right-click one and choose <strong>Synchronize</strong>.</li>
+<li>Choose <strong>Timecode</strong> if the devices share timecode, or <strong>Audio</strong> if they don't, then click OK.</li>
+</ol>
+<p>This works one group at a time: the clips you select must have been recording at the same moment. For a shoot with many starts and stops, you repeat it for every group and check each one.</p>
+
+<h2>Method 2: A multicam source sequence, for one take</h2>
+<ol class="steps">
+<li>In the Project panel, select the clips of one take: each camera's clip and the recorder's file.</li>
+<li>Right-click and choose <strong>Create Multi-Camera Source Sequence</strong>.</li>
+<li>Under the synchronize point, choose <strong>Timecode</strong> or <strong>Audio</strong>.</li>
+<li>Put the new multicam sequence in a sequence and switch angles with the Multi-Camera view.</li>
+</ol>
+<p>This is best for one continuous take: an interview, a song, a speech. A day of many takes means one multicam sequence per take.</p>
+
+<h2>Method 3: Syncpoint, for a whole shoot at once</h2>
+<ol class="steps">
+<li>Put every clip from the shoot into one sequence, in any order: cameras, phones, drones, audio recorders, every day.</li>
+<li>Open Syncpoint from <strong>Window &gt; UXP Plugins</strong>. Press <strong>Sync</strong>.</li>
+<li>A new sequence ending in "_synced" appears beside yours, with every camera and recorder lined up in time and each shoot day marked. Your original sequence and media stay as they were.</li>
+</ol>
+<p>Syncpoint uses timecode where clips have it, checks it against the audio and corrects it where it's off, and syncs clips with no timecode by audio alone. Clips it can't sync go to the end under a red Unsynced marker, each with its reason, so nothing is lost. It runs on Mac and Windows, Premiere 26.0 or later, and the first 3 syncs are free. Coming from PluralEyes? See <a href="/pluraleyes-alternative">how Syncpoint compares</a>.</p>
+
+<h2>When a clip won't sync</h2>
+<ul>
+<li><strong>No sound on it.</strong> Drones, gimbals and muted cameras can only sync by timecode.</li>
+<li><strong>Nothing else was recording.</strong> B-roll shot on its own has nothing to match. It belongs in the edit, just not in sync with anything.</li>
+<li><strong>Very short clips.</strong> A few seconds of sound may not be enough to match with confidence.</li>
+<li><strong>The waveform isn't ready.</strong> Wait for Premiere to finish building waveforms, then sync again.</li>
+</ul>
+
+<h2>Questions</h2>
+<div class="faq">
+<h3>Can Premiere sync clips without timecode?</h3>
+<p>Yes, by audio, as long as each camera recorded sound. Synchronize and multicam source sequences both offer Audio, and Syncpoint syncs by audio alone when there's no timecode.</p>
+<h3>Does syncing change my original sequence?</h3>
+<p>Premiere's Synchronize moves the clips in the sequence you run it on. Syncpoint never changes your sequence: it builds a new one beside it.</p>
+<h3>Can I replace the camera audio with the recorder's audio?</h3>
+<p>Yes. In Syncpoint's settings, "Replace camera audio with external audio" leaves out camera audio wherever a recorder covers it.</p>
+</div>
+
+<div class="try">
+<h2>Sync your next shoot in one press</h2>
+<p>Download Syncpoint, open a sequence with two or more cameras or recorders, and press Sync. Your first 3 syncs are free, and if you buy, you have 14 days to get a refund.</p>
+<div class="row"><a class="btn solid" href="/syncpoint-start">Download free trial</a><a class="btn ghost" href="/syncpoint#pricing">See pricing</a></div>
+</div>
+</div></main>
+<footer><div class="wrap">
+<nav aria-label="Guides"><a href="/syncpoint">Syncpoint</a><a href="/guides">Guides</a></nav>
+<nav aria-label="Legal"><a href="/terms">Terms of Sale</a><a href="/syncpoint-license">License Agreement</a><a href="/syncpoint-privacy">Privacy Policy</a><a href="/refunds">Refund Policy</a><a href="/syncpoint#ask">Support</a></nav>
+<p>Also from Figure 5, free for Premiere Pro: <a href="/pullquote">Pullquote</a>, which turns a script into a soundbite sequence, and <a href="/legacy-color">Legacy Color</a>, the classic color panel layout.</p>
+<p>© 2026 Figure 5 LLC. Adobe, Premiere and Premiere Pro are trademarks of Adobe. Syncpoint is not affiliated with or endorsed by Adobe.</p>
+</div></footer>
+<!-- f5-count: page count, no cookies, nothing personal. Sends only this page's path and the NAME of the site the visitor came from to count.syncpoint.video. Not sent under Do Not Track or Global Privacy Control, or with ?nocount in the address (?nocount=always remembers that in this browser; ?nocount=off forgets it). Fails silently and never holds up the page. -->
+<script>
+(function(){try{var n=navigator,l=location,s=l.search,k="f5-nocount",m,r="";
+try{if(/[?&]nocount=always/.test(s))localStorage.setItem(k,"1");if(/[?&]nocount=off/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k))return}catch(e){}
+if(n.doNotTrack=="1"||window.doNotTrack=="1"||n.globalPrivacyControl||n.webdriver||/[?&#]nocount/.test(s+l.hash))return;
+try{r=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+if(!r&&(m=/[?&]utm_source=([a-z0-9.-]{1,60})(&|$)/i.exec(s)))r=m[1];
+var u="https://count.syncpoint.video/hit?p="+encodeURIComponent(l.pathname)+"&r="+encodeURIComponent(r);
+if(n.sendBeacon)n.sendBeacon(u);else if(window.fetch)fetch(u,{method:"POST",keepalive:true,mode:"no-cors"})}catch(e){}})();
+</script>
+</body>
+</html>

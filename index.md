@@ -4,7 +4,7 @@
 
 ## Syncpoint
 
-[Try free](https://syncpoint.video/download)
+[Try free](https://figure5media.com/syncpoint-start)
 
 Sync your whole Premiere project with one click.
 

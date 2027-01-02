@@ -1,0 +1,21 @@
+/* The guides: legal.css for reading, plus what a guide adds - a comparison table,
+   numbered steps, questions and a way to try it. */
+.short p:last-child { margin-bottom: 0; }
+ol.steps { margin: 0 0 14px; padding-left: 1.4em; }
+ol.steps li { margin-bottom: 10px; max-width: 68ch; }
+.table-scroll { overflow-x: auto; margin: 8px 0 10px; border: 1px solid var(--line); border-radius: 10px; }
+table.compare { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 0.9375rem; line-height: 1.45; }
+table.compare th, table.compare td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+table.compare thead th { font: 700 0.9375rem var(--display); color: var(--text-strong); background: var(--panel); }
+table.compare tbody th { font-weight: 600; color: var(--text-strong); width: 15%; }
+table.compare tr:last-child th, table.compare tr:last-child td { border-bottom: 0; }
+table.compare .us { background: color-mix(in srgb, var(--blue) 8%, transparent); }
+.note { font-size: 0.875rem; color: var(--dim); }
+.faq h3 { font: 600 1.0625rem/1.4 var(--body); color: var(--text-strong); margin: 22px 0 4px; }
+.try { margin-top: 40px; background: var(--panel); border: 1px solid color-mix(in srgb, var(--blue) 40%, var(--line)); border-radius: 12px; padding: 22px 24px; }
+.try h2 { margin-top: 0; }
+.try .row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.btn { display: inline-flex; align-items: center; font-weight: 600; font-size: 0.9375rem; padding: 10px 18px; border-radius: 6px; border: 1px solid var(--blue); text-decoration: none; }
+.btn.solid { background: var(--blue); color: #0b1220; }
+.btn.ghost { color: var(--blue); }
+.btn:hover { filter: brightness(1.08); }

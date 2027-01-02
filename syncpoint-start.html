@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Install Syncpoint · Syncpoint</title>
+<meta name="description" content="Download Syncpoint and install it in Adobe Premiere in three steps.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://figure5media.com/syncpoint-start">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/syncpoint-logo.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/syncpoint-fonts.css">
+<link rel="stylesheet" href="/syncpoint-legal.css">
+<link rel="stylesheet" href="/syncpoint-guide.css">
+<link rel="stylesheet" href="/f5-header.css" data-f5-header>
+</head>
+<body>
+<header class="top f5h">
+  <div class="wrap f5h-row">
+    <a class="mark" href="/" aria-label="Figure 5, home">FIGURE<sup>5</sup></a>
+    <nav class="f5h-nav" aria-label="Figure 5 plugins">
+      <a data-p="sp" href="/syncpoint" aria-current="page"><img src="/syncpoint-logo.svg" alt="" width="16" height="16"><span>Syncpoint</span></a>
+      <a data-p="pq" href="/pullquote"><img src="/pullquote-logo.svg" alt="" width="16" height="16"><span>Pullquote</span></a>
+      <a data-p="lc" href="/legacy-color"><img src="/legacy-color-logo.svg" alt="" width="16" height="16"><span>Legacy Color</span></a>
+      <a data-p="ob" href="/rebin"><img src="/rebin-logo.svg" alt="" width="16" height="16"><span>ReBin</span></a>
+    </nav>
+    <a class="f5h-contact" href="/syncpoint#ask">Contact</a>
+  </div>
+</header>
+<main><div class="wrap">
+<h1 id="head">Your download is starting</h1>
+<p class="meta">Syncpoint for Adobe Premiere 26.0 or later · Mac and Windows · 3 free syncs</p>
+
+<div id="computer">
+<p>If it has not started in a few seconds: <a href="https://syncpoint.video/download/latest">download Syncpoint</a>.</p>
+
+<h2>Install it in three steps</h2>
+<ol class="steps">
+<li><strong>Open the file you downloaded.</strong> Its name starts with "Syncpoint" and ends in ".ccx". Creative Cloud opens and asks whether to install the plugin. Confirm.</li>
+<li><strong>Open the panel in Premiere.</strong> In the Window menu, choose UXP Plugins, then Syncpoint. Dock it like any other panel.</li>
+<li><strong>Press Sync.</strong> Put your clips in a timeline, in any order, and press Sync. Syncpoint builds a new synced sequence and leaves yours untouched.</li>
+</ol>
+<p>Your first 3 syncs are free. After them, pressing Sync still shows what would sync.</p>
+
+<h2>If the file does not open</h2>
+<p>Open the Creative Cloud app first, then open the file again. Or install Syncpoint from inside Creative Cloud: Stock &amp; Marketplace, then Plugins, and search for "Syncpoint", or use <a href="https://exchange.adobe.com/apps/cc/6d7b077e">its page on Adobe's marketplace</a>. Syncpoint needs Premiere 26.0 or later.</p>
+
+<h2>Have an activation code?</h2>
+<p>Paste it on the welcome screen the first time the panel opens. Already trying it for free? Choose Activate at the bottom of the panel.</p>
+</div>
+
+<div id="phone" hidden>
+<p>Syncpoint runs inside Adobe Premiere on a Mac or a PC, so there is nothing to install on a phone. Send this page to yourself and open it on the computer you edit on.</p>
+<div class="try"><div class="row"><a class="btn solid" id="mail" href="mailto:?subject=Syncpoint%20for%20Premiere&amp;body=Download%20and%20install%20Syncpoint%3A%20https%3A%2F%2Ffigure5media.com%2Fsyncpoint-start">Email me the link</a><a class="btn ghost" id="share" href="/syncpoint-start" hidden>Share it</a></div></div>
+<p class="note">On the computer: figure5media.com/syncpoint-start</p>
+</div>
+
+<p>A question before you start? <a href="/syncpoint#ask">Ask here</a>.</p>
+</div></main>
+<footer><div class="wrap">
+<nav aria-label="Guides"><a href="/syncpoint">Syncpoint</a><a href="/guides">Guides</a></nav>
+<nav aria-label="Legal"><a href="/terms">Terms of Sale</a><a href="/syncpoint-license">License Agreement</a><a href="/syncpoint-privacy">Privacy Policy</a><a href="/refunds">Refund Policy</a><a href="/syncpoint#ask">Support</a></nav>
+<p>© 2026 Figure 5 LLC. Adobe, Premiere and Premiere Pro are trademarks of Adobe. Syncpoint is not affiliated with or endorsed by Adobe.</p>
+</div></footer>
+<script>
+  /* On a computer the newest file starts downloading; on a phone there is nothing to install,
+     so the page offers to send itself to the computer. No address is asked for or kept. */
+  (function () {
+    if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+      document.getElementById("head").textContent = "Syncpoint installs on your computer";
+      document.getElementById("computer").hidden = true;
+      document.getElementById("phone").hidden = false;
+      var share = document.getElementById("share");
+      if (navigator.share) {
+        share.hidden = false;
+        share.addEventListener("click", function (e) { e.preventDefault(); navigator.share({ title: "Syncpoint for Premiere", url: "https://figure5media.com/syncpoint-start" }); });
+      }
+      return;
+    }
+    setTimeout(function () { location.href = "https://count.syncpoint.video/dl/syncpoint/ccx"; }, 900);
+  })();
+</script>
+<!-- f5-count: page count, no cookies, nothing personal. Sends only this page's path and the NAME of the site the visitor came from to count.syncpoint.video. Not sent under Do Not Track or Global Privacy Control, or with ?nocount in the address (?nocount=always remembers that in this browser; ?nocount=off forgets it). Fails silently and never holds up the page. -->
+<script>
+(function(){try{var n=navigator,l=location,s=l.search,k="f5-nocount",m,r="";
+try{if(/[?&]nocount=always/.test(s))localStorage.setItem(k,"1");if(/[?&]nocount=off/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k))return}catch(e){}
+if(n.doNotTrack=="1"||window.doNotTrack=="1"||n.globalPrivacyControl||n.webdriver||/[?&#]nocount/.test(s+l.hash))return;
+try{r=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+if(!r&&(m=/[?&]utm_source=([a-z0-9.-]{1,60})(&|$)/i.exec(s)))r=m[1];
+var u="https://count.syncpoint.video/hit?p="+encodeURIComponent(l.pathname)+"&r="+encodeURIComponent(r);
+if(n.sendBeacon)n.sendBeacon(u);else if(window.fetch)fetch(u,{method:"POST",keepalive:true,mode:"no-cors"})}catch(e){}})();
+</script>
+</body>
+</html>
